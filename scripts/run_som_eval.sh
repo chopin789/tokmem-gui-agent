@@ -6,7 +6,7 @@
 #   D bank12_lora : experiments/som/bank12_lora/checkpoint
 # Each (config, split) is sharded across GPU 0-3. Configs run sequentially to share the 4 GPUs.
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 cd "$ROOT/scripts"
@@ -33,7 +33,7 @@ run_cfg bank12_lora som_D_bank12_lora "$SOM/bank12_lora/checkpoint"
 echo "=== [SOM EVAL DONE] 2x2 main table ($(date)) ==="
 $PY - <<'PY'
 import json, pathlib
-base=pathlib.Path("/gfs/space/private/xb/gui/gui-agent/experiments")
+base=pathlib.Path.cwd().parent/"experiments"
 rows=[("A base","som_A_base"),("B bank-12","som_B_bank12"),
       ("C LoRA","som_C_lora"),("D bank-12+LoRA","som_D_bank12_lora")]
 print(f"{'config':16s} {'LL Step-SR':>11s} {'LL clean':>9s} {'HL Step-SR':>11s} {'HL clean':>9s} {'LL sel|type':>11s}")

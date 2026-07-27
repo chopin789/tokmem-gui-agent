@@ -1,9 +1,10 @@
 """Analyze the guided-prompt fix: clean-subset table + HL scroll/back recovery + click-bias check."""
 import json, glob, re, collections, sys, pathlib
-sys.path.insert(0, "/gfs/space/private/xb/gui/gui-agent/scripts")
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 import clean_subset as cs
 
-E = pathlib.Path("/gfs/space/private/xb/gui/gui-agent/experiments")
+E = ROOT / "experiments"
 
 
 def coord(tag, sp):

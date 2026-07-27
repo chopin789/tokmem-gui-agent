@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import ast
 import json
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -15,7 +16,12 @@ from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BACKBONE_PATH = Path("/gfs/space/private/xb/gui-agent/model_vl/Qwen3-VL-4B-Instruct")
+BACKBONE_PATH = Path(
+    os.environ.get(
+        "TOKMEM_BACKBONE",
+        ROOT / "workspace/models/Qwen3-VL-4B-Instruct",
+    )
+)
 BASE_TRAIN_JSONL = ROOT / "OS-Genesis-mobile-data/os_genesis_ac_training_data.jsonl"
 TOKMEM_TRAIN_JSONL = ROOT / "OS-Genesis-mobile-data/train_ac_tokmem.jsonl"
 TRAIN_IMAGE_DIR = ROOT / "OS-Genesis-mobile-data/os_genesis_mobile_screenshots"

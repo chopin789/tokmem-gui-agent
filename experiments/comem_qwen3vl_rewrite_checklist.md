@@ -2,7 +2,7 @@
 
 > 源：`CoMEM-Agent/CoMEM-Agent-train/src_agent/training/{qwenVL_compressor,qwenVL_inference,qformer,train,data}.py`
 > 目标 API：`transformers==5.5.0` `transformers/models/qwen3_vl/modeling_qwen3_vl.py`
-> Backbone：`/gfs/space/private/xb/gui-agent/model_vl/Qwen3-VL-4B-Instruct`（text hidden=2560）
+> Backbone：`/gfs/space/private/xb/gui-agent/workspace/models/Qwen3-VL-4B-Instruct`（text hidden=2560）
 
 ## 0. 结构性差异（最关键）
 

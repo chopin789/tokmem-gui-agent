@@ -1,0 +1,91 @@
+Picked sample idx=0, id=aw_stage1_task1_1, image=4e511f56-33f9-49bd-8138-ceb5552412d6.png
+raw_uid=0, conversations[0].from=human
+
+============================================================================
+=== RAW gpt value (what preprocess_tokmem.py writes into JSONL) ===
+============================================================================
+<MEM_open_app>Low-level thought: To set a task due date in the Tasks app, the first step is to open the Tasks app.
+action: {"action_type":"open_app", "app_name":"Tasks"}
+
+============================================================================
+=== CHAT TEMPLATE (user + assistant turn, no tokenize) ===
+============================================================================
+<|im_start|>user
+<|vision_start|><|image_pad|><|vision_end|>You are a GUI task expert, I will provide you with a high-level instruction, an action history, a screenshot with its corresponding accessibility tree.
+
+High-level instruction: Set a task due date to any date in November 2023 within the Tasks app.
+
+Action history: 
+
+Accessibility tree: {"com.google.android.apps.nexuslauncher": "(540.0, 1200.0)", "Home": "(540.0, 1232.5)", "Phone": "(162.5, 1970.5)", "Messages": "(414.5, 1970.5)", "Chrome": "(666.5, 1970.5)", "Settings": "(918.0, 1970.5)", "Search": "(539.5, 2207.5)", "2:43:21": "(221.0, 323.5)", "Gmail": "(414.0, 1615.0)", "Photos": "(666.0, 1615.0)", "YouTube": "(918.0, 1615.0)", "Google app": "(149.0, 2207.0)", "Voice search": "(804.0, 2207.5)", "Google Lens": "(930.0, 2207.5)", "15:34": "(99.0, 64.5)", "SMS Messenger notification: ": "(177.0, 64.5)", "Android System notification: Data warning": "(235.0, 64.5)", "Clock notification: ": "(293.0, 64.5)", "Phone signal full.": "(810.5, 64.0)", "Battery 100 percent.": "(945.5, 64.5)", "No internet": "(791.0, 64.0)"}
+
+Please generate the low-level thought and action for the next step.<|im_end|>
+<|im_start|>assistant
+<MEM_open_app>Low-level thought: To set a task due date in the Tasks app, the first step is to open the Tasks app.
+action: {"action_type":"open_app", "app_name":"Tasks"}<|im_end|>
+
+
+============================================================================
+=== TOKENIZED layout (prefix = user, masked with -100; rest = assistant)===
+============================================================================
+  len(prefix_ids) = 487  ← label=-100 for these
+  len(full_ids)   = 530
+  assistant tokens (trained): 43
+
+  mem_token positions in full_ids:
+    pos=487  token_id=151672  token='<MEM_open_app>'  (offset from assistant start = 0)
+
+  First 40 assistant tokens (id — decoded):
+    [  0]  151672  '<MEM_open_app>'  ← MEM TOKEN
+    [  1]   24187  'Low'
+    [  2]   11591  '-level'
+    [  3]    3381  ' thought'
+    [  4]      25  ':'
+    [  5]    2014  ' To'
+    [  6]     738  ' set'
+    [  7]     264  ' a'
+    [  8]    3383  ' task'
+    [  9]    4152  ' due'
+    [ 10]    2400  ' date'
+    [ 11]     304  ' in'
+    [ 12]     279  ' the'
+    [ 13]   46471  ' Tasks'
+    [ 14]     906  ' app'
+    [ 15]      11  ','
+    [ 16]     279  ' the'
+    [ 17]    1156  ' first'
+    [ 18]    3019  ' step'
+    [ 19]     374  ' is'
+    [ 20]     311  ' to'
+    [ 21]    1787  ' open'
+    [ 22]     279  ' the'
+    [ 23]   46471  ' Tasks'
+    [ 24]     906  ' app'
+    [ 25]     624  '.\n'
+    [ 26]    1311  'action'
+    [ 27]      25  ':'
+    [ 28]    5212  ' {"'
+    [ 29]    1311  'action'
+    [ 30]    1819  '_type'
+    [ 31]    3252  '":"'
+    [ 32]    2508  'open'
+    [ 33]    8191  '_app'
+    [ 34]     497  '",'
+    [ 35]     330  ' "'
+    [ 36]     676  'app'
+    [ 37]    1269  '_name'
+    [ 38]    3252  '":"'
+    [ 39]   25449  'Tasks'
+
+  Assistant header neighborhood (±5 tokens around first mem token):
+    [ 482] (user)   151645  '<|im_end|>'
+    [ 483] (user)      198  '\n'
+    [ 484] (user)   151644  '<|im_start|>'
+    [ 485] (user)    77091  'assistant'
+    [ 486] (user)      198  '\n'
+    [ 487] (assistant)   151672  '<MEM_open_app>'  ← MEM TOKEN
+    [ 488] (assistant)    24187  'Low'
+    [ 489] (assistant)    11591  '-level'
+    [ 490] (assistant)     3381  ' thought'
+    [ 491] (assistant)       25  ':'
+    [ 492] (assistant)     2014  ' To'

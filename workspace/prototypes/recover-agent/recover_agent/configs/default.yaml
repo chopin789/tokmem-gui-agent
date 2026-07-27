@@ -1,0 +1,110 @@
+# RecoverAgent Default Configuration
+# ====================================
+
+# --- Base Agent ---
+base_agent:
+  model: "qwen2.5-vl-7b"
+  model_path: "/gfs/space/private/xb/gui-agent/workspace/models/qwen2.5-vl-7b"
+  vllm_port: 8008
+  max_steps: 50
+  temperature: 0.3
+
+# --- Oracle (Teacher) ---
+oracle:
+  model: "qwen2.5-vl-7b"
+  beam_width: 2            # reduced from 4 → halves oracle cost
+  max_recovery_steps: 8
+  clone_env: true
+
+# --- Mistake Mining ---
+mining:
+  # Sources (env_perturbations disabled for pilot — too expensive)
+  use_weak_agent_errors: true
+  use_counterfactual_branches: true
+  use_env_perturbations: false   # re-enable for full run
+
+  # Counterfactual branching
+  top_k_alternatives: 2          # reduced from 4 → halves branching cost
+  branch_every_n_steps: 4        # less frequent branching
+
+  # Differential solvability filter
+  nominal_success_threshold: 0.7
+  oracle_success_threshold: 0.5
+
+  # Target counts (pilot scale)
+  target_repairable_states: 500  # reduced from 2000; ~170 per benchmark
+  states_per_benchmark: 170
+
+# --- Triage Detector ---
+triage:
+  model_base: "qwen2.5-vl-7b"
+  lora_rank: 8               # reduced from 16
+  num_classes: 3
+
+  tau_repairable: 0.7
+  tau_nominal: 0.8
+  tau_irrecoverable: 0.6
+
+  hysteresis: true
+  min_repair_steps: 2
+  max_repair_steps: 8
+
+# --- Repair Policy ---
+repair_policy:
+  model_base: "qwen2.5-vl-7b"
+  lora_rank: 16              # reduced from 32
+
+  # Training — SFT only for pilot; DPO added in M4
+  stage1_sft:
+    epochs: 2                # reduced from 3
+    lr: 2.0e-4
+    batch_size: 4
+    gradient_accumulation: 8
+
+  stage2_dpo:                # skipped in pilot (M0-M2); run in M4
+    enabled: false
+    epochs: 2
+    lr: 5.0e-5
+    beta: 0.1
+    batch_size: 2
+    gradient_accumulation: 16
+
+# --- RepairBench ---
+repairbench:
+  recovery_budgets: [5, 8]   # removed K=3 (too tight for meaningful signal)
+  num_eval_states: 200        # reduced from 500 for pilot
+
+  stratify_by_error_type: true
+  stratify_by_error_depth: false  # re-enable for full run
+  error_types:
+    - wrong_click
+    - wrong_input
+    - navigation_error
+    - premature_submit
+    - settings_misconfiguration
+
+# --- Evaluation ---
+evaluation:
+  # Pilot: Mind2Web only (data already available, no extra env setup)
+  # Full run: add mmina, osworld, androidworld
+  benchmarks:
+    - name: "mind2web"
+      data_path: "/gfs/space/private/xb/gui-agent/workspace/references/repos/comem-agent/CoMEM-Agent-Inference/Mind2Web/evaluation_data"
+      split: "test"
+
+  # Pilot baselines (M0-M2): base_continuation, backtracking, reflection
+  # Full baselines (M4-M5): + equal_data_sft, oracle_trigger, avoidance_only
+  pilot_baselines:
+    - base_continuation
+    - backtracking
+    - reflection
+
+  metrics:
+    - recovery_at_k
+    - progress_retained
+    - task_success_rate
+    - extra_steps_after_mistake
+    - triage_precision_recall
+
+  seeds: [42]                # single seed for pilot; [42, 123, 456] for full run
+  save_format: "json"

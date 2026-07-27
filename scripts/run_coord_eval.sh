@@ -1,7 +1,7 @@
 #!/bin/bash
 # Task 1: base + bank-12 coord eval on the clean subset, 3-shard over GPU 0,1,2 (GPU3 = lora retrain).
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 cd "$ROOT/scripts"

@@ -35,5 +35,5 @@
       "SR": 0.19
     }
   },
-  "predictions": "/gfs/space/private/xb/gui/gui-agent/experiments/comem/predictions/ac_low_predictions.jsonl"
+  "predictions": "/gfs/space/private/xb/gui-agent/experiments/comem/predictions/ac_low_predictions.jsonl"
 }

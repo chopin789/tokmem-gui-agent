@@ -1,6 +1,6 @@
 # CoMEM 核心实现分析与 TokMem 集成方案草案
 
-> 源码：`/gfs/space/private/xb/gui-agent/CoMEM-Agent`
+> 源码：`/gfs/space/private/xb/gui-agent/workspace/references/repos/comem-agent`
 > 论文：Auto-Scaling Continuous Memory For GUI Agent (arXiv 2510.09038)
 > 目标：把 CoMEM 的「连续记忆（24 episodic token）」集成进现有 TokMem（bank-12 procedural token）框架
 

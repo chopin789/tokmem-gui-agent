@@ -8,9 +8,10 @@ Runs in tfparse_env. Saves per-step screenshots to data/android_control_raw/trai
 `image_dir / st["image"]` resolves to the absolute path regardless of image_dir).
 """
 import os, json, glob
+from pathlib import Path
 import tensorflow as tf
 
-ROOT = "/gfs/space/private/xb/gui/gui-agent"
+ROOT = str(Path(__file__).resolve().parents[1])
 RAW = os.path.join(ROOT, "data/android_control_raw")
 TRAJ_SCREENS = os.path.join(RAW, "train_traj_screens")
 METAS = os.path.join(ROOT, "data/trajectory_db/ac_train.metas.json")

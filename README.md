@@ -1,4 +1,4 @@
-# gui-agent
+# TokMem GUI Agent
 
 `gui-agent` 是一个面向移动端 GUI Agent 的研究代码库，主要围绕 Android
 Control 风格的动作预测、Token Memory 路由、离线多步评测，以及从 TokMem
@@ -45,11 +45,14 @@ Teacher 到无 mem token Student 的 Online Policy Distillation（OPD）展开�
 |   |-- odyssey/                      # GUI-Odyssey 结果摘要
 |   `-- sop/                          # SOP 结果摘要
 |-- OS-Genesis/                       # OS-Genesis 上游代码快照
+|-- OS-Genesis-mobile-data/           # 本地 AC 训练数据（Git 忽略）
 |-- GUI-Odyssey/                      # GUI-Odyssey 上游代码快照
 |-- MobiBench/                        # MobiBench 上游代码快照
 |-- MobileBench-v2/                   # Mobile-Bench-v2 数据探查工作区
 |-- CoAT/                             # 相关 baseline / 参考代码
-`-- android_world/                    # Android World 代码快照
+|-- android_world/                    # Android World 代码快照
+|-- WORKSPACE_LAYOUT.md               # 本地研究资产迁移与清理说明
+`-- workspace/                        # 模型、旧原型和参考实现
 ```
 
 ## 数据和模型资产
@@ -58,7 +61,9 @@ Teacher 到无 mem token Student 的 Online Policy Distillation（OPD）展开�
 
 | 资产 | 用途 |
 |---|---|
-| Qwen3-VL-4B-Instruct backbone | AC、Odyssey、MobiBench 和 OPD 的基础模型 |
+| `workspace/models/Qwen3-VL-4B-Instruct` | AC、Odyssey、MobiBench 和 OPD 的基础模型 |
+| `workspace/models/Qwen2-VL-7B-Instruct` | 早期 Android Control 实验 |
+| `workspace/models/qwen2.5-vl-7b` | TokMem、CoMEM 和 recoverability 原型 |
 | OS-Genesis AC 训练 JSONL | AC 监督训练和 OPD 训练 |
 | OS-Genesis mobile screenshots | AC 训练图片输入 |
 | Android Control 评测 JSONL | `ac_high` 和 `ac_low` 评测 prompt |
@@ -66,8 +71,16 @@ Teacher 到无 mem token Student 的 Online Policy Distillation（OPD）展开�
 | GUI-Odyssey screenshots 和 annotations | GUI-Odyssey 离线评测 |
 | MobiBench rawdata | MobiBench FSM 风格离线评测 |
 
-原始实验使用 `scripts/data_utils.py` 中定义的实验室路径。若在其他环境运行，
-需要修改 `ROOT` 和 `BACKBONE_PATH`，或用 symlink 复刻相同目录结构。
+核心脚本会从自身位置推导仓库根目录。默认 backbone 为
+`workspace/models/Qwen3-VL-4B-Instruct`，也可以通过环境变量覆盖：
+
+```bash
+export TOKMEM_BACKBONE=/path/to/Qwen3-VL-4B-Instruct
+```
+
+其中源码和文档可进入 Git，模型、数据、checkpoint、完整输出与本地参考论文仍被
+忽略。历史研究原型、参考实现和本地模型的详细位置见
+[`WORKSPACE_LAYOUT.md`](WORKSPACE_LAYOUT.md)。
 
 `.gitignore` 默认排除以下大文件或本地产物：
 

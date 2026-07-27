@@ -40,5 +40,5 @@
       "SR": 1.52
     }
   },
-  "predictions": "/gfs/space/private/xb/gui/gui-agent/experiments/comem_bank12/predictions/ac_low_predictions.jsonl"
+  "predictions": "/gfs/space/private/xb/gui-agent/experiments/comem_bank12/predictions/ac_low_predictions.jsonl"
 }

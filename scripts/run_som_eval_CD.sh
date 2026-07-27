@@ -1,7 +1,7 @@
 #!/bin/bash
 # Eval configs C (lora) and D (bank12_lora) on GPUs 1,2 (in parallel with A/B on 0,3).
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 cd "$ROOT/scripts"

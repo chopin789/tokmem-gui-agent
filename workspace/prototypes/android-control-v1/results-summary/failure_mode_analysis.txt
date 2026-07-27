@@ -1,0 +1,108 @@
+Coord tolerance: 368.45 px (14% of 1080x2400 diagonal)
+  coord_imprecise: TOL < d ≤ 2·TOL  (368.5 < d ≤ 736.9)
+  coord_far      : d > 2·TOL        (d > 736.9)
+GT samples: 7708
+
+============================================================================================================
+  HL (soft)  —  failure-mode bucketing
+============================================================================================================
+bucket                          Base         NoAdapt       LoRA-only      Base→NoAdapt      NoAdapt→LoRA
+--------------------------------------------------------------------------------------------------------
+Total samples                   7708            7708            7708                                    
+correct                980  (12.71%)  3372  (43.75%)  4227  (54.84%)+             2392+              855
+parse_fail            5650  (73.30%)  1290  (16.74%)   106  ( 1.38%)+             4360+             1184
+action_type_wrong      404  ( 5.24%)  1592  (20.65%)  2120  (27.50%)            -1188             -528
+coord_imprecise        232  ( 3.01%)   521  ( 6.76%)   407  ( 5.28%)             -289+              114
+coord_far              409  ( 5.31%)   755  ( 9.80%)   531  ( 6.89%)             -346+              224
+arg_wrong               33  ( 0.43%)   178  ( 2.31%)   317  ( 4.11%)             -145             -139
+other                    0  ( 0.00%)     0  ( 0.00%)     0  ( 0.00%)                0                0
+
+------------------------------------------------------------------------------------------------------------
+  HL:  Base → NoAdapt  (per-sample bucket transitions)
+------------------------------------------------------------------------------------------------------------
+from / to             correct parse_fa action_t coord_im coord_fa arg_wron    other   total
+correct                   822       34       60       25       31        8        0     980
+parse_fail               2193     1202     1227      350      540      138        0    5650
+action_type_wrong          71       36      280        2        9        6        0     404
+coord_imprecise            86        4       10      116       16        0        0     232
+coord_far                 195       12       15       28      159        0        0     409
+arg_wrong                   5        2        0        0        0       26        0      33
+
+------------------------------------------------------------------------------------------------------------
+  HL:  NoAdapt → LoRA-only  (per-sample bucket transitions)
+------------------------------------------------------------------------------------------------------------
+from / to             correct parse_fa action_t coord_im coord_fa arg_wron    other   total
+correct                  2734       39      385       83       84       47        0    3372
+parse_fail                583       11      491       47       83       75        0    1290
+action_type_wrong         461       21      989       30       25       66        0    1592
+coord_imprecise           166       13       93      205       44        0        0     521
+coord_far                 245       21      152       42      295        0        0     755
+arg_wrong                  38        1       10        0        0      129        0     178
+
+
+============================================================================================================
+  LL (soft)  —  failure-mode bucketing
+============================================================================================================
+bucket                          Base         NoAdapt       LoRA-only      Base→NoAdapt      NoAdapt→LoRA
+--------------------------------------------------------------------------------------------------------
+Total samples                   7708            7708            7708                                    
+correct               2491  (32.32%)  5435  (70.51%)  6027  (78.19%)+             2944+              592
+parse_fail            3237  (42.00%)   338  ( 4.39%)    49  ( 0.64%)+             2899+              289
+action_type_wrong      746  ( 9.68%)  1041  (13.51%)   794  (10.30%)             -295+              247
+coord_imprecise        411  ( 5.33%)   354  ( 4.59%)   304  ( 3.94%)+               57+               50
+coord_far              788  (10.22%)   407  ( 5.28%)   304  ( 3.94%)+              381+              103
+arg_wrong               35  ( 0.45%)   133  ( 1.73%)   230  ( 2.98%)              -98              -97
+other                    0  ( 0.00%)     0  ( 0.00%)     0  ( 0.00%)                0                0
+
+------------------------------------------------------------------------------------------------------------
+  LL:  Base → NoAdapt  (per-sample bucket transitions)
+------------------------------------------------------------------------------------------------------------
+from / to             correct parse_fa action_t coord_im coord_fa arg_wron    other   total
+correct                  2326       10       74       28       47        6        0    2491
+parse_fail               2036      314      442      155      205       85        0    3237
+action_type_wrong         220        8      506        0        1       11        0     746
+coord_imprecise           235        2        7      142       25        0        0     411
+coord_far                 616        4       10       29      129        0        0     788
+arg_wrong                   2        0        2        0        0       31        0      35
+
+------------------------------------------------------------------------------------------------------------
+  LL:  NoAdapt → LoRA-only  (per-sample bucket transitions)
+------------------------------------------------------------------------------------------------------------
+from / to             correct parse_fa action_t coord_im coord_fa arg_wron    other   total
+correct                  5220       33       53       50       48       31        0    5435
+parse_fail                215        4       39       12       13       55        0     338
+action_type_wrong         274        4      687       12        9       55        0    1041
+coord_imprecise           127        4        6      190       27        0        0     354
+coord_far                 148        4        8       40      207        0        0     407
+arg_wrong                  43        0        1        0        0       89        0     133
+
+============================================================================================================
+  Expectation verification
+============================================================================================================
+  [PASS] [HL] Base→NoAdapt: ≥75% of Base's parse_fail samples stop parse-failing
+         → 4448/5650 = 78.7% resolved; 2193 of them (38.8%) become correct
+  [PASS] [HL] NoAdapt→LoRA: more gains come from fixing parseable-but-wrong samples than from fixing parse_fail
+         → parseable-but-wrong → correct: 910; parse_fail → correct: 583
+  [PASS] [HL] NoAdapt→LoRA: ≥20% of parseable-but-wrong → correct gains come from coord fixes
+         → coord_imprecise+coord_far → correct: 411/910 = 45.2%
+  [PASS] [HL] coord issue rate: LoRA < NoAdapt (grounding improves)
+         → NoAdapt=16.55%, LoRA=12.17%
+  [PASS] [HL] NoAdapt→LoRA rescues ≥20% of NoAdapt's action_type_wrong (routing fixes beyond mem)
+         → 461/1592 = 29.0% rescued to correct
+  [PASS] [HL] Parse-fail share of rescue-to-correct: Base→NoAdapt heavier than NoAdapt→LoRA
+         → Base→NoAdapt: 2193/2550=86.0% from parse_fail; NoAdapt→LoRA: 583/1493=39.0% from parse_fail
+  [PASS] [LL] Base→NoAdapt: ≥75% of Base's parse_fail samples stop parse-failing
+         → 2923/3237 = 90.3% resolved; 2036 of them (62.9%) become correct
+  [PASS] [LL] NoAdapt→LoRA: more gains come from fixing parseable-but-wrong samples than from fixing parse_fail
+         → parseable-but-wrong → correct: 592; parse_fail → correct: 215
+  [PASS] [LL] NoAdapt→LoRA: ≥20% of parseable-but-wrong → correct gains come from coord fixes
+         → coord_imprecise+coord_far → correct: 275/592 = 46.5%
+  [PASS] [LL] coord issue rate: LoRA < NoAdapt (grounding improves)
+         → NoAdapt=9.87%, LoRA=7.89%
+  [PASS] [LL] NoAdapt→LoRA rescues ≥20% of NoAdapt's action_type_wrong (routing fixes beyond mem)
+         → 274/1041 = 26.3% rescued to correct
+  [PASS] [LL] Parse-fail share of rescue-to-correct: Base→NoAdapt heavier than NoAdapt→LoRA
+         → Base→NoAdapt: 2036/3109=65.5% from parse_fail; NoAdapt→LoRA: 215/807=26.6% from parse_fail
+
+  => All expectations confirmed: NoAdapt ≈ format/routing fix; LoRA ≈ visual grounding fix.
+

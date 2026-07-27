@@ -1,0 +1,173 @@
+
+######################################################################
+# HL (ac_high) — LoRA-only vs v2 Adapt
+######################################################################
+Total: 7708
+  Both correct:  3439 (44.62%)
+  Both wrong:    3077 (39.92%)
+  LoRA✓ Adapt✗:  708 (9.19%)
+  LoRA✗ Adapt✓:  484 (6.28%)
+  Net (Adapt−LoRA): -224
+
+--- LoRA✓ Adapt✗ (LoRA wins): action_type distribution (GT) ---
+  click             382  (54.0%)
+  scroll            152  (21.5%)
+  wait               86  (12.1%)
+  open_app           39  (5.5%)
+  navigate_back      25  (3.5%)
+  type               24  (3.4%)
+
+--- LoRA✓ Adapt✗ (LoRA wins): 5 example cases ---
+
+[case 1]  qid=19  GT action_type=open_app
+  GT action:   {"action_type": "open_app", "app_name": "PocketBook"}
+  LoRA pred:   'Low-level thought: To share the book with Natalie Larson, I need to first open the PocketBook app.\naction: {"action_type":"open_app","app_name":"PocketBook"}'
+  Adapt pred:  'Low-level thought: To share the book with Natalie Larson, I need to first access the options menu to find the share option.\naction: {action_type: "click", "x": 934, "y": 683}'
+  LoRA reason/action_type: ok / open_app
+  Adapt reason/action_type: parse_fail / None
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 2]  qid=347  GT action_type=click
+  GT action:   {"action_type": "click", "x": 786, "y": 419}
+  LoRA pred:   'Low-level thought: The current unit is set to "Gigawatt," but the conversion is not yet performed. I will click the "Convert" button to perform the conversion.\naction: {"action_type":"click","x":540.0,"y":595.5}'
+  Adapt pred:  'Low-level thought: The current unit is set to "Watt[w]", and I need to change it to "Gigawatt" to convert 1 GigaWatt into all other power units.\naction: {"action_type":"click","x":798.0,"y":2029.0}'
+  LoRA reason/action_type: ok / click
+  Adapt reason/action_type: coords_miss / click
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 3]  qid=349  GT action_type=click
+  GT action:   {"action_type": "click", "x": 540, "y": 595}
+  LoRA pred:   'Low-level thought: Click the "Convert" button to convert the 1 Gigawatt unit into all other power units.\naction: {"action_type": "click", "x": 540.0, "y": 595.5}'
+  Adapt pred:  'Low-level thought: The conversion results are displayed, and the ad is visible at the bottom. I will skip the ad to proceed.\naction: {"action_type":"click","x":825.5,"y":2271.0}'
+  LoRA reason/action_type: ok / click
+  Adapt reason/action_type: coords_miss / click
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 4]  qid=350  GT action_type=wait
+  GT action:   {"action_type": "wait"}
+  LoRA pred:   'Low-level thought: The conversion is currently loading. I will wait for the conversion to complete before proceeding with any further actions.\naction: {"action_type":"wait"}'
+  Adapt pred:  'Low-level thought: The conversion is still loading. I will wait for the conversion to complete before proceeding.\n.'
+  LoRA reason/action_type: ok / wait
+  Adapt reason/action_type: parse_fail / None
+  Adapt routing (emitted mem): <MEM_wait>
+
+[case 5]  qid=384  GT action_type=scroll
+  GT action:   {"action_type": "scroll", "direction": "down"}
+  LoRA pred:   'Low-level thought: Scroll down to read more of the article.\naction: {"action_type":"scroll","direction":"down"}'
+  Adapt pred:  'Low-level thought: The article has been read, and the user\'s request to read any news article on The CNN News app has been fulfilled.\naction: {"action_type":"click","x":542.0,"y":293.5}'
+  LoRA reason/action_type: ok / scroll
+  Adapt reason/action_type: wrong_type / click
+  Adapt routing (emitted mem): <MEM_click>
+
+--- LoRA✗ Adapt✓ (Adapt wins): action_type distribution (GT) ---
+  click             345  (71.3%)
+  scroll             50  (10.3%)
+  navigate_back      34  (7.0%)
+  open_app           33  (6.8%)
+  type               18  (3.7%)
+  wait                3  (0.6%)
+  long_press          1  (0.2%)
+
+--- LoRA✗ Adapt✓ (Adapt wins): 5 example cases ---
+
+[case 1]  qid=27  GT action_type=click
+  GT action:   {"action_type": "click", "x": 890, "y": 218}
+  LoRA pred:   'Low-level thought: Click on the "Natalie Larson" suggestion to select the recipient for the email.\naction: {"action_type":"click","x":327.0,"y":644.0}'
+  Adapt pred:  'Low-level thought: The email address is correctly entered. Now, I need to send the email to Natalie Larson.\naction: {"action_type":"click","x":890.5,"y":219.0}'
+  LoRA reason/action_type: coords_miss / click
+  Adapt reason/action_type: ok / click
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 2]  qid=162  GT action_type=click
+  GT action:   {"action_type": "click", "x": 605, "y": 772}
+  LoRA pred:   'Low-level thought: The search results are not showing the specific painting. I will scroll down to see if more relevant results appear.\naction: {"action_type":"scroll","direction":"down"}'
+  Adapt pred:  'Low-level thought: The search results are displayed, and the "Artworks" button is visible. Clicking it will likely show the specific artworks related to Leonardo da Vinci\'s Mona Lisa.\naction: {"action_type":"click","x":346.5,"y":863.5}'
+  LoRA reason/action_type: wrong_type / scroll
+  Adapt reason/action_type: ok / click
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 3]  qid=341  GT action_type=click
+  GT action:   {"action_type": "click", "x": 73, "y": 226}
+  LoRA pred:   'Low-level thought: To access the podcasts section, I need to first navigate to the "Briefs" section, which likely contains the podcasts.\naction: {"action_type":"click","x":972.0,"y":2295.0}'
+  Adapt pred:  'Low-level thought: To navigate to the podcasts section, I need to first access the main menu by clicking on the menu icon.\naction: {"action_type":"click","x":75.5,"y":68.5}'
+  LoRA reason/action_type: coords_miss / click
+  Adapt reason/action_type: ok / click
+  Adapt routing (emitted mem): <MEM_click>
+
+[case 4]  qid=345  GT action_type=navigate_back
+  GT action:   {"action_type": "navigate_back"}
+  LoRA pred:   'Low-level thought: To convert the 1 GigaWatt unit into all other power units, I need to first navigate to the Power section.\naction: {"action_type":"open_app","app_name":"Power Converter"}'
+  Adapt pred:  'Low-level thought: To convert the 1 GigaWatt unit into all other power units, I need to first navigate to the "Power" section.\naction: {"action_type":"navigate_back"}'
+  LoRA reason/action_type: wrong_type / open_app
+  Adapt reason/action_type: ok / navigate_back
+  Adapt routing (emitted mem): <MEM_open_app>
+
+[case 5]  qid=437  GT action_type=scroll
+  GT action:   {"action_type": "scroll", "direction": "down"}
+  LoRA pred:   'Low-level thought: The information about the Crab Nebula is now visible on the screen. The task of viewing the information related to the Crab Nebula has been completed.\naction: {"action_type":"navigate_back"}'
+  Adapt pred:  'Low-level thought: The information about the Crab Nebula is now visible on the screen. I will scroll down to view more details about the nebula.\naction: {"action_type":"scroll","direction":"down"}'
+  LoRA reason/action_type: wrong_type / navigate_back
+  Adapt reason/action_type: ok / scroll
+  Adapt routing (emitted mem): <MEM_scroll>
+
+######################################################################
+# LL (ac_low) — LoRA-only vs v2 Adapt (brief)
+######################################################################
+Total: 7708
+  Both correct:  5839 (75.75%)
+  Both wrong:    1550 (20.11%)
+  LoRA✓ Adapt✗:  147 (1.91%)
+  LoRA✗ Adapt✓:  172 (2.23%)
+  Net (Adapt−LoRA): +25
+
+--- LoRA✓ Adapt✗ (LoRA wins): action_type distribution (GT) ---
+  click              99  (67.3%)
+  scroll             27  (18.4%)
+  open_app           17  (11.6%)
+  type                3  (2.0%)
+  wait                1  (0.7%)
+
+--- LoRA✗ Adapt✓ (Adapt wins): action_type distribution (GT) ---
+  click              94  (54.7%)
+  scroll             53  (30.8%)
+  open_app           12  (7.0%)
+  type                9  (5.2%)
+  navigate_back       4  (2.3%)
+
+######################################################################
+# Routing analysis: v2 Adapt soft HL
+######################################################################
+Total samples:  7708
+Mem emitted:    7705 (99.96%)
+No emit:        3 (0.04%)
+Routing acc (| emitted): 5361/7705 = 69.58%
+Routing acc (| all):     5361/7708 = 69.55%
+
+Confusion (rows=GT, cols=emitted mem token → action_type):
+                         click          type        scroll      open_app navigate_back    long_press          wait     (no_emit)     (unknown)
+  click                   3578           337           245           269           150             9             9             1             0
+  type                      65           496             4             0             2             1             1             0             0
+  scroll                   365             7           604            17           143             1             1             0             0
+  open_app                  29             4             2           457            61             1             0             0             0
+  navigate_back             74             4            22            95           117             0             2             1             0
+  long_press                 4             1             0             1             0             1             0             0             0
+  wait                     237            26            95            13            46             1           108             1             0
+
+######################################################################
+# Routing analysis: v2 Adapt soft LL
+######################################################################
+Total samples:  7708
+Mem emitted:    7706 (99.97%)
+No emit:        2 (0.03%)
+Routing acc (| emitted): 7051/7706 = 91.50%
+Routing acc (| all):     7051/7708 = 91.48%
+
+Confusion (rows=GT, cols=emitted mem token → action_type):
+                         click          type        scroll      open_app navigate_back    long_press          wait     (no_emit)     (unknown)
+  click                   4519            50             1            24             1             3             0             0             0
+  type                       4           565             0             0             0             0             0             0             0
+  scroll                    34             0          1102             0             0             2             0             0             0
+  open_app                   3             0             0           551             0             0             0             0             0
+  navigate_back              4             0             1             2           307             0             0             1             0
+  long_press                 1             0             0             0             0             6             0             0             0
+  wait                     388            30             6            91             9             1             1             1             0

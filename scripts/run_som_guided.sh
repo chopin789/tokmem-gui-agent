@@ -2,7 +2,7 @@
 # Fix attempt A (prompt guidance): retrain bank-12 SoM + bank-12+LoRA SoM on guided data,
 # then eval (guided prompts) and score on the clean subset. GPU0=B_g train, GPU1=D_g train.
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 cd "$ROOT"

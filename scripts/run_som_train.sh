@@ -4,7 +4,7 @@
 #   C lora        : train_ac_som_plain lr 2e-4            GPU1
 #   D bank12_lora : train_ac_som       lr 1e-3 / 2e-4     GPU2
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 cd "$ROOT"

@@ -2,7 +2,7 @@
 # Wait for LoRA-coord retrain to finish (loss_curve has 3 epochs), then eval on the clean subset
 # (3-shard GPU 0,1,2) and print the FULL coord-vs-SoM clean-subset table.
 set -u
-ROOT=/gfs/space/private/xb/gui/gui-agent
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
 SOM=$ROOT/experiments/som
 LC=$ROOT/experiments/lora_coord/checkpoint
@@ -28,8 +28,9 @@ done
 echo "=== [FULL CLEAN-SUBSET TABLE] ($(date)) ==="
 $PY - <<'PY'
 import json,pathlib,sys
-sys.path.insert(0,"/gfs/space/private/xb/gui/gui-agent/scripts"); import clean_subset as cs
-E=pathlib.Path("/gfs/space/private/xb/gui/gui-agent/experiments")
+ROOT=pathlib.Path.cwd().parent
+sys.path.insert(0,str(ROOT/"scripts")); import clean_subset as cs
+E=ROOT/"experiments"
 def cd(tag,sp):
     p=E/tag/"eval"/f"{sp}_metrics.json"; return json.load(open(p)) if p.exists() else {}
 rows=[("base","coord_base","som_A_base"),("bank-12","coord_bank12","som_B_bank12"),

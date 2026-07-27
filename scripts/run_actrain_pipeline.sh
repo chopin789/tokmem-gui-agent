@@ -3,10 +3,11 @@
 #   train (single-GPU, frozen bank-12, AC-train bank) -> 4-GPU sharded eval -> merge -> ablation.
 set -u
 PY=/gfs/space/private/xb/miniconda3/envs/tokmem_env/bin/python
-SC=/gfs/space/private/xb/gui/gui-agent/scripts
-CKPT=/gfs/space/private/xb/gui/gui-agent/experiments/comem_bank12_actrain/checkpoint
-DB=/gfs/space/private/xb/gui/gui-agent/data/trajectory_db/ac_train
-LOG=/gfs/space/private/xb/gui/gui-agent/experiments/comem_bank12_actrain
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SC="$ROOT/scripts"
+CKPT="$ROOT/experiments/comem_bank12_actrain/checkpoint"
+DB="$ROOT/data/trajectory_db/ac_train"
+LOG="$ROOT/experiments/comem_bank12_actrain"
 FINAL=$CKPT/final/qformer.pt
 cd "$SC"
 

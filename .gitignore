@@ -28,12 +28,22 @@ OS-Genesis-7B-AC/
 # 第三方大仓库 / 外部源码快照
 google-research/
 
+# 合并后的研究工作区：保留源码和文档，忽略本地大资产
+workspace/models/
+workspace/**/data/
+workspace/**/outputs/
+workspace/**/log_files/
+workspace/**/workspace/
+workspace/references/papers/
+
 # Python 缓存 / 环境
 __pycache__/
 *.pyc
 .venv/
 venv/
 gui_env/
+.claude/
+.codex/
 *.egg-info/
 .DS_Store
 

@@ -1,0 +1,43 @@
+{
+  "round": 5,
+  "loop": 3,
+  "threadId": "019dd35f-56f8-78d3-9b8a-8a7c93974d2c",
+  "status": "completed",
+  "difficulty": "medium",
+  "last_score": 7.0,
+  "last_verdict": "Yes for workshop. Stop the loop.",
+  "score_trajectory_loop2_loop3": [
+    {"loop": 2, "round": 1, "score": 3.0, "verdict": "not ready — uncovered evaluator bugs and templatic memorization"},
+    {"loop": 2, "round": 2, "score": 4.0, "verdict": "not ready (main); workshop path defined"},
+    {"loop": 2, "round": 3, "score": 6.0, "verdict": "almost / yes for workshop"},
+    {"loop": 3, "round": 4, "score": 6.5, "verdict": "workshop after claim tightening"},
+    {"loop": 3, "round": 5, "score": 7.0, "verdict": "yes for workshop, stop the loop"}
+  ],
+  "termination_reason": "reviewer explicitly said 'Stop the loop.'; positive threshold met (7.0 >= 6, verdict contains 'yes')",
+  "pending_experiments": [],
+  "actions_completed_loop3": [
+    "ensemble analysis: union8(SFT+trivial) strict@8=0.257, target_overlap@8=0.544; per-state head-to-head 24 SFT-wins / 57 trivial-wins / 20 ties; oracle-select ceiling 0.386",
+    "second-auditor pass (Claude Opus 4.7 vs Codex gpt-5.4): 98.9% axis-level agreement on 30 audited states; 1 borderline disagreement (Vehicle Registration / 'Register' verb-sense)",
+    "leakage-clean LOTO router (11 task-id folds, 10 cheap features, logreg + class-balance + threshold sweep): NO config beats always-trivial; precision on SFT-wins class < 0.30",
+    "bootstrap 95% CI on union8 vs trivial: strict Δ=+0.010 (P=0.528, n.s.); target_overlap Δ=+0.018 (P=0.738, n.s.) — overselling caution confirmed",
+    "claim tightening across proposal and AUTO_REVIEW for workshop framing"
+  ],
+  "submission_targets_ranked": [
+    "NeurIPS 2026 Workshop on Foundation Agents / GUI Agents (primary)",
+    "NeurIPS 2026 Workshop on Evaluation of Foundation Models",
+    "ICLR 2027 Workshop on Agentic ML / Embodied Web Agents",
+    "ML Reproducibility Workshop"
+  ],
+  "submission_revision_todos": [
+    "title: 'Auditing Synthetic GUI-Repair Benchmarks with Compositional Baselines and Routing Tests'",
+    "clarify task/task-id/fold unit (Mind2Web 11 task-ids across ~8 base tasks)",
+    "phrase audit uniquely_justified as '0/30 task-specific; 30/30 generic'",
+    "bound router negative: 'cheap-feature LOTO routing does not extract the oracle-select ceiling here' (not 'routing is impossible')",
+    "audit transparency: release prompts/labels/comments/disagreement; no human-validation claim",
+    "report exact counts + bootstrap CIs for all headline comparisons",
+    "make 'always-trivial remains unbeaten' explicit in router section",
+    "conclusion = recommendations for future synthetic GUI-repair benchmark builders (same-episode recovery, page-conditioned oracle generator, strict parser-fair eval, cheap baselines as gate)",
+    "optional: real human adjudication pass on 30 audited states"
+  ],
+  "timestamp": "2026-04-28T17:00:00"
+}

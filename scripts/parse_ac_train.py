@@ -10,10 +10,11 @@ Outputs:
   data/trajectory_db/ac_train.meta.jsonl   (one json per episode)
 """
 import os, json, glob, sys
+from pathlib import Path
 
 import tensorflow as tf
 
-ROOT = "/gfs/space/private/xb/gui/gui-agent"
+ROOT = str(Path(__file__).resolve().parents[1])
 RAW = os.path.join(ROOT, "data/android_control_raw")
 SCREENS = os.path.join(RAW, "train_first_screens")
 SPLITS = "/tmp/ac_splits.json"
