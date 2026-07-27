@@ -1,0 +1,2895 @@
+[
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 0,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Open the Bing app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_0.png",
+    "screenshot": "9559278787293973_0.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\nNone\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (148, 391)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        123,
+        373,
+        184,
+        415
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":146, \"y\":394}<|im_end|>",
+    "pred_action": "CLICK: (146, 394)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 146,
+      "y": 394
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 1,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Tap on the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_1.png",
+    "screenshot": "9559278787293973_1.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (148, 391)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (296, 369)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        36,
+        343,
+        950,
+        398
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 940}<|im_end|>",
+    "pred_action": "CLICK: (499, 940)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 940.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 2,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Type 'fitness class' in the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_2.png",
+    "screenshot": "9559278787293973_2.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (148, 391)\n2. CLICK: (296, 369)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: fitness class",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":74}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 74
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 3,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Select the first search suggestion.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_3.png",
+    "screenshot": "9559278787293973_3.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (148, 391)\n2. CLICK: (296, 369)\n3. TYPE: fitness class\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (254, 143)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        241,
+        130,
+        276,
+        141
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499,135}<|im_end|>",
+    "pred_action": "CLICK: (499, 135)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 135.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 4,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Scroll down the search results.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_4.png",
+    "screenshot": "9559278787293973_4.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (148, 391)\n2. CLICK: (296, 369)\n3. TYPE: fitness class\n4. CLICK: (254, 143)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: UP",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":285,732}<|im_end|>",
+    "pred_action": "CLICK: (285, 732)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 285.0,
+      "y": 732.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 5,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Click on the link to view details about JR Fitness classes.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_5.png",
+    "screenshot": "9559278787293973_5.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (296, 369)\n2. TYPE: fitness class\n3. CLICK: (254, 143)\n4. SCROLL: UP\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (350, 533)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        321,
+        525,
+        361,
+        538
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":377, 530}<|im_end|>",
+    "pred_action": "CLICK: (377, 530)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 377.0,
+      "y": 530.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 6,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Go to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_6.png",
+    "screenshot": "9559278787293973_6.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. TYPE: fitness class\n2. CLICK: (254, 143)\n3. SCROLL: UP\n4. CLICK: (350, 533)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 533}<|im_end|>",
+    "pred_action": "CLICK: (499, 533)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 533.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 7,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Open the AliExpress app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_7.png",
+    "screenshot": "9559278787293973_7.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (254, 143)\n2. SCROLL: UP\n3. CLICK: (350, 533)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (140, 143)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        95,
+        122,
+        212,
+        161
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":146, 394}<|im_end|>",
+    "pred_action": "CLICK: (146, 394)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 146.0,
+      "y": 394.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 8,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Select the search bar to edit or enter a search term.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_8.png",
+    "screenshot": "9559278787293973_8.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. SCROLL: UP\n2. CLICK: (350, 533)\n3. PRESS_HOME\n4. CLICK: (140, 143)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (293, 78)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        82,
+        70,
+        340,
+        83
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":350,533}<|im_end|>",
+    "pred_action": "CLICK: (350, 533)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 350.0,
+      "y": 533.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 9,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Type 'dumbbell' in the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_9.png",
+    "screenshot": "9559278787293973_9.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (350, 533)\n2. PRESS_HOME\n3. CLICK: (140, 143)\n4. CLICK: (293, 78)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: dumbbell",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\": 499, \"y\": 78}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 78
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 10,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Tap the search button to execute the search query.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_10.png",
+    "screenshot": "9559278787293973_10.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (140, 143)\n3. CLICK: (293, 78)\n4. TYPE: dumbbell\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (930, 914)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        899,
+        906,
+        938,
+        924
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":917, 917}<|im_end|>",
+    "pred_action": "CLICK: (917, 917)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 917.0,
+      "y": 917.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 11,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_11.png",
+    "screenshot": "9559278787293973_11.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (140, 143)\n2. CLICK: (293, 78)\n3. TYPE: dumbbell\n4. CLICK: (930, 914)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":930,914}<|im_end|>",
+    "pred_action": "CLICK: (930, 914)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 930.0,
+      "y": 914.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 12,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Open the Calendar app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_12.png",
+    "screenshot": "9559278787293973_12.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (293, 78)\n2. TYPE: dumbbell\n3. CLICK: (930, 914)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (622, 523)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        593,
+        514,
+        638,
+        535
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":146, 394}<|im_end|>",
+    "pred_action": "CLICK: (146, 394)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 146.0,
+      "y": 394.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 13,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Tap the circular button located at the bottom right corner of the screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_13.png",
+    "screenshot": "9559278787293973_13.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. TYPE: dumbbell\n2. CLICK: (930, 914)\n3. PRESS_HOME\n4. CLICK: (622, 523)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (894, 930)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        883,
+        923,
+        919,
+        940
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":710,79}<|im_end|>",
+    "pred_action": "CLICK: (710, 79)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 710.0,
+      "y": 79.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 14,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Create a new calendar event.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_14.png",
+    "screenshot": "9559278787293973_14.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (930, 914)\n2. PRESS_HOME\n3. CLICK: (622, 523)\n4. CLICK: (894, 930)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (894, 930)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        883,
+        930,
+        919,
+        940
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":894,930}<|im_end|>",
+    "pred_action": "CLICK: (894, 930)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 894.0,
+      "y": 930.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 15,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Type the event title in the calendar app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_15.png",
+    "screenshot": "9559278787293973_15.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (622, 523)\n3. CLICK: (894, 930)\n4. CLICK: (894, 930)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: fitness class",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":120}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 120
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 16,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Save the calendar event.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_16.png",
+    "screenshot": "9559278787293973_16.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (622, 523)\n2. CLICK: (894, 930)\n3. CLICK: (894, 930)\n4. TYPE: fitness class\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (918, 85)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": [
+        837,
+        70,
+        963,
+        102
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":894,930}<|im_end|>",
+    "pred_action": "CLICK: (894, 930)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 894.0,
+      "y": 930.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "9559278787293973.json",
+    "episode_id": "9559278787293973",
+    "step": 17,
+    "step_length": 18,
+    "category": "Multi_Apps",
+    "apps": [
+      "AliExpress",
+      "Bing: chat with AI & GPT4",
+      "Calendar"
+    ],
+    "instruction": "Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.",
+    "low_level_instruction": "Task completed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/9559278787293973_17.png",
+    "screenshot": "9559278787293973_17.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Find a fitness class using Bing: chat with AI & GPT4, purchase the necessary items for the class on AliExpress, and set a reminder to study in your Calendar.\nPrevious actions:\n1. CLICK: (894, 930)\n2. CLICK: (894, 930)\n3. TYPE: fitness class\n4. CLICK: (918, 85)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "COMPLETE",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 18,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 0,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Open the Maps & Navigation app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_0.png",
+    "screenshot": "2765205357083945_0.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\nNone\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (138, 489)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        93,
+        482,
+        138,
+        516
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":148,500}<|im_end|>",
+    "pred_action": "CLICK: (148, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 148.0,
+      "y": 500.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 1,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Select the 'Navigation' option.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_1.png",
+    "screenshot": "2765205357083945_1.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (138, 489)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (549, 337)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        481,
+        275,
+        597,
+        339
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 2,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Tap on the search bar to enter a destination.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_2.png",
+    "screenshot": "2765205357083945_2.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (138, 489)\n2. CLICK: (549, 337)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (224, 767)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        211,
+        757,
+        241,
+        767
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":760}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 760
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 3,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Type 'grocery store' in the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_3.png",
+    "screenshot": "2765205357083945_3.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (138, 489)\n2. CLICK: (549, 337)\n3. CLICK: (224, 767)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: grocery store",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":166}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 166
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 4,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Tap the search icon to execute the search.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_4.png",
+    "screenshot": "2765205357083945_4.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (138, 489)\n2. CLICK: (549, 337)\n3. CLICK: (224, 767)\n4. TYPE: grocery store\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (938, 873)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        852,
+        851,
+        986,
+        914
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":919, 879}<|im_end|>",
+    "pred_action": "CLICK: (919, 879)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 919.0,
+      "y": 879.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 5,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Select the first grocery store from the search results.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_5.png",
+    "screenshot": "2765205357083945_5.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (549, 337)\n2. CLICK: (224, 767)\n3. TYPE: grocery store\n4. CLICK: (938, 873)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (436, 259)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        59,
+        233,
+        941,
+        309
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 270}<|im_end|>",
+    "pred_action": "CLICK: (499, 270)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 270.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 6,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Go to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_6.png",
+    "screenshot": "2765205357083945_6.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (224, 767)\n2. TYPE: grocery store\n3. CLICK: (938, 873)\n4. CLICK: (436, 259)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":141,278}<|im_end|>",
+    "pred_action": "CLICK: (141, 278)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 141.0,
+      "y": 278.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 7,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Open the Uber app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_7.png",
+    "screenshot": "2765205357083945_7.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. TYPE: grocery store\n2. CLICK: (938, 873)\n3. CLICK: (436, 259)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (849, 514)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        781,
+        459,
+        912,
+        531
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":842, 492}<|im_end|>",
+    "pred_action": "CLICK: (842, 492)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 842.0,
+      "y": 492.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 8,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Tap the \"Ride\" option in the Suggestions section near the bottom left of the screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_8.png",
+    "screenshot": "2765205357083945_8.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (938, 873)\n2. CLICK: (436, 259)\n3. PRESS_HOME\n4. CLICK: (849, 514)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (169, 749)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        45,
+        711,
+        244,
+        862
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":323,243}<|im_end|>",
+    "pred_action": "CLICK: (323, 243)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 323.0,
+      "y": 243.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 9,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Tap the text field labeled \"Where to?\" and type \"Best Market\" in one continuous input.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_9.png",
+    "screenshot": "2765205357083945_9.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (436, 259)\n2. PRESS_HOME\n3. CLICK: (849, 514)\n4. CLICK: (169, 749)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: Best Market",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":377}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 377
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 10,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Select the suggested destination for the ride.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_10.png",
+    "screenshot": "2765205357083945_10.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (849, 514)\n3. CLICK: (169, 749)\n4. TYPE: Best Market\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (511, 467)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        286,
+        465,
+        530,
+        485
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 11,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Tap the large black button labeled \"Choose UberX Share\" near the bottom of the screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_11.png",
+    "screenshot": "2765205357083945_11.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (849, 514)\n2. CLICK: (169, 749)\n3. TYPE: Best Market\n4. CLICK: (511, 467)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (569, 882)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        550,
+        877,
+        573,
+        897
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 467}<|im_end|>",
+    "pred_action": "CLICK: (499, 467)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 467.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 12,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Scroll down to read more about UberX Share.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_12.png",
+    "screenshot": "2765205357083945_12.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (169, 749)\n2. TYPE: Best Market\n3. CLICK: (511, 467)\n4. CLICK: (569, 882)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: UP",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 13,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Acknowledge the ride-sharing information and proceed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_13.png",
+    "screenshot": "2765205357083945_13.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. TYPE: Best Market\n2. CLICK: (511, 467)\n3. CLICK: (569, 882)\n4. SCROLL: UP\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (569, 909)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        44,
+        850,
+        952,
+        937
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 891}<|im_end|>",
+    "pred_action": "CLICK: (499, 891)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 891.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 14,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Confirm the pickup location.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_14.png",
+    "screenshot": "2765205357083945_14.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (511, 467)\n2. CLICK: (569, 882)\n3. SCROLL: UP\n4. CLICK: (569, 909)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (524, 896)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": [
+        526,
+        890,
+        551,
+        910
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":854, \"y\":788}<|im_end|>",
+    "pred_action": "CLICK: (854, 788)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 854,
+      "y": 788
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "2765205357083945.json",
+    "episode_id": "2765205357083945",
+    "step": 15,
+    "step_length": 16,
+    "category": "General_Tool",
+    "apps": [
+      "GPS",
+      "Uber"
+    ],
+    "instruction": "Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.",
+    "low_level_instruction": "Task completed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/2765205357083945_15.png",
+    "screenshot": "2765205357083945_15.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Utilize GPS to locate a nearby grocery store and subsequently use Uber to arrange a ride.\nPrevious actions:\n1. CLICK: (569, 882)\n2. SCROLL: UP\n3. CLICK: (569, 909)\n4. CLICK: (524, 896)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "COMPLETE",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 16,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 0,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_0.png",
+    "screenshot": "6071435662232546_0.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\nNone\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 1,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Open the Chrome browser.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_1.png",
+    "screenshot": "6071435662232546_1.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (644, 815)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        581,
+        805,
+        650,
+        836
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":615,819}<|im_end|>",
+    "pred_action": "CLICK: (615, 819)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 615.0,
+      "y": 819.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 2,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Access the search bar to modify or refine the search query.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_2.png",
+    "screenshot": "6071435662232546_2.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (644, 815)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (482, 57)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        468,
+        54,
+        484,
+        63
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 3,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Type in the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_3.png",
+    "screenshot": "6071435662232546_3.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (644, 815)\n3. CLICK: (482, 57)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: 'The Alchemist' by Paulo Coelho book review",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":59}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 59
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 4,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Perform a Google search.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_4.png",
+    "screenshot": "6071435662232546_4.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (644, 815)\n3. CLICK: (482, 57)\n4. TYPE: 'The Alchemist' by Paulo Coelho book review\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (916, 913)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        896,
+        901,
+        942,
+        915
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 5,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Scroll down the page to view more content.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_5.png",
+    "screenshot": "6071435662232546_5.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (644, 815)\n2. CLICK: (482, 57)\n3. TYPE: 'The Alchemist' by Paulo Coelho book review\n4. CLICK: (916, 913)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: UP",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"scroll\",\"x\":499,\"y\":821}<|im_end|>",
+    "pred_action": "SCROLL: ",
+    "ac_action": {
+      "action_type": "scroll",
+      "x": 499,
+      "y": 821
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 6,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Scroll through the reviews section.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_6.png",
+    "screenshot": "6071435662232546_6.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (482, 57)\n2. TYPE: 'The Alchemist' by Paulo Coelho book review\n3. CLICK: (916, 913)\n4. SCROLL: UP\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: UP",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 680}<|im_end|>",
+    "pred_action": "CLICK: (499, 680)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 680.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 7,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Expand the review to read more.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_7.png",
+    "screenshot": "6071435662232546_7.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. TYPE: 'The Alchemist' by Paulo Coelho book review\n2. CLICK: (916, 913)\n3. SCROLL: UP\n4. SCROLL: UP\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (391, 744)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        392,
+        740,
+        414,
+        747
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 742}<|im_end|>",
+    "pred_action": "CLICK: (499, 742)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 742.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 8,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_8.png",
+    "screenshot": "6071435662232546_8.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (916, 913)\n2. SCROLL: UP\n3. SCROLL: UP\n4. CLICK: (391, 744)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"complete\",\"x\":499,\"y\":749}<|im_end|>",
+    "pred_action": "COMPLETE",
+    "ac_action": {
+      "action_type": "complete",
+      "x": 499,
+      "y": 749
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 9,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Scroll through the home screen to locate the Chrome app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_9.png",
+    "screenshot": "6071435662232546_9.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. SCROLL: UP\n2. SCROLL: UP\n3. CLICK: (391, 744)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: LEFT",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":615, 819}<|im_end|>",
+    "pred_action": "CLICK: (615, 819)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 615.0,
+      "y": 819.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 10,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Open the Play Books app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_10.png",
+    "screenshot": "6071435662232546_10.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. SCROLL: UP\n2. CLICK: (391, 744)\n3. PRESS_HOME\n4. SCROLL: LEFT\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (144, 117)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        112,
+        88,
+        191,
+        128
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":615, 819}<|im_end|>",
+    "pred_action": "CLICK: (615, 819)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 615.0,
+      "y": 819.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 11,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Tap the search icon to start a new search.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_11.png",
+    "screenshot": "6071435662232546_11.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (391, 744)\n2. PRESS_HOME\n3. SCROLL: LEFT\n4. CLICK: (144, 117)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (594, 66)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        587,
+        50,
+        627,
+        69
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":607,58}<|im_end|>",
+    "pred_action": "CLICK: (607, 58)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 607.0,
+      "y": 58.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 12,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Type the following text into the search field labeled \"Search Play Books\" at the top of the screen: 'The Alchemist' by Paulo Coelho",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_12.png",
+    "screenshot": "6071435662232546_12.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. PRESS_HOME\n2. SCROLL: LEFT\n3. CLICK: (144, 117)\n4. CLICK: (594, 66)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: 'The Alchemist' by Paulo Coelho",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":46}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 46
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 13,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Tap the search button to execute the search query.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_13.png",
+    "screenshot": "6071435662232546_13.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. SCROLL: LEFT\n2. CLICK: (144, 117)\n3. CLICK: (594, 66)\n4. TYPE: 'The Alchemist' by Paulo Coelho\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (927, 904)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        898,
+        898,
+        940,
+        917
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":917, 905}<|im_end|>",
+    "pred_action": "CLICK: (917, 905)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 917.0,
+      "y": 905.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 14,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Select 'The Alchemist' to view its details.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_14.png",
+    "screenshot": "6071435662232546_14.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (144, 117)\n2. CLICK: (594, 66)\n3. TYPE: 'The Alchemist' by Paulo Coelho\n4. CLICK: (927, 904)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (231, 240)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        69,
+        200,
+        287,
+        353
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 234}<|im_end|>",
+    "pred_action": "CLICK: (499, 234)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 234.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 15,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Select the option to buy the ebook.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_15.png",
+    "screenshot": "6071435662232546_15.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. CLICK: (594, 66)\n2. TYPE: 'The Alchemist' by Paulo Coelho\n3. CLICK: (927, 904)\n4. CLICK: (231, 240)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (733, 546)",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": [
+        725,
+        544,
+        730,
+        555
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":144, 362}<|im_end|>",
+    "pred_action": "CLICK: (144, 362)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 144.0,
+      "y": 362.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "6071435662232546.json",
+    "episode_id": "6071435662232546",
+    "step": 16,
+    "step_length": 17,
+    "category": "Web_Shopping",
+    "apps": [
+      "Google Play Books & Audiobooks",
+      "Chrome"
+    ],
+    "instruction": "Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.",
+    "low_level_instruction": "Task completed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/6071435662232546_16.png",
+    "screenshot": "6071435662232546_16.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Using Chrome, find and read a book review online for 'The Alchemist' by Paulo Coelho. Once you’ve read the review, decide whether to purchase the ebook through Google Play Books & Audiobooks or to buy a physical copy.\nPrevious actions:\n1. TYPE: 'The Alchemist' by Paulo Coelho\n2. CLICK: (927, 904)\n3. CLICK: (231, 240)\n4. CLICK: (733, 546)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "COMPLETE",
+    "more_info": {
+      "category": "Web_Shopping",
+      "step_length": 17,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 355}<|im_end|>",
+    "pred_action": "CLICK: (499, 355)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 355.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 0,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Open the Bing app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_0.png",
+    "screenshot": "0401351835645192_0.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\nNone\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (145, 372)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        120,
+        353,
+        185,
+        398
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":145, \"y\":377}<|im_end|>",
+    "pred_action": "CLICK: (145, 377)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 145,
+      "y": 377
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 1,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Tap on the search bar to start a search.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_1.png",
+    "screenshot": "0401351835645192_1.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (145, 372)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (308, 386)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        39,
+        348,
+        950,
+        410
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":326,\"y\":377}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 326,
+      "y": 377
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 2,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Type 'knitting class' into the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_2.png",
+    "screenshot": "0401351835645192_2.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (145, 372)\n2. CLICK: (308, 386)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: knitting class",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":540,\"y\":1200}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 540,
+      "y": 1200
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 3,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Select a previous search suggestion.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_3.png",
+    "screenshot": "0401351835645192_3.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (145, 372)\n2. CLICK: (308, 386)\n3. TYPE: knitting class\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (224, 143)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        152,
+        136,
+        260,
+        150
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499,141}<|im_end|>",
+    "pred_action": "CLICK: (499, 141)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 141.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 4,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Select a search result link for more information.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_4.png",
+    "screenshot": "0401351835645192_4.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (145, 372)\n2. CLICK: (308, 386)\n3. TYPE: knitting class\n4. CLICK: (224, 143)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (240, 852)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        222,
+        845,
+        247,
+        858
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":308, 386}<|im_end|>",
+    "pred_action": "CLICK: (308, 386)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 308.0,
+      "y": 386.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 5,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_5.png",
+    "screenshot": "0401351835645192_5.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (308, 386)\n2. TYPE: knitting class\n3. CLICK: (224, 143)\n4. CLICK: (240, 852)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":879, 937}<|im_end|>",
+    "pred_action": "CLICK: (879, 937)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 879.0,
+      "y": 937.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 6,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Open the eBay app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_6.png",
+    "screenshot": "0401351835645192_6.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. TYPE: knitting class\n2. CLICK: (224, 143)\n3. CLICK: (240, 852)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (118, 256)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        76,
+        208,
+        221,
+        275
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":144, \"y\":246}<|im_end|>",
+    "pred_action": "CLICK: (144, 246)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 144,
+      "y": 246
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 7,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Tap the search bar to enter a query.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_7.png",
+    "screenshot": "0401351835645192_7.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (224, 143)\n2. CLICK: (240, 852)\n3. PRESS_HOME\n4. CLICK: (118, 256)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (316, 147)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        172,
+        149,
+        419,
+        162
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":450,\"y\":150}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 450,
+      "y": 150
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 8,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Type 'knitting wool' into the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_8.png",
+    "screenshot": "0401351835645192_8.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (240, 852)\n2. PRESS_HOME\n3. CLICK: (118, 256)\n4. CLICK: (316, 147)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: knitting wool",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":85}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 85
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 9,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Tap the search button to perform the search.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_9.png",
+    "screenshot": "0401351835645192_9.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (118, 256)\n3. CLICK: (316, 147)\n4. TYPE: knitting wool\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (931, 907)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        897,
+        895,
+        938,
+        915
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":540,1200}<|im_end|>",
+    "pred_action": "CLICK: (500, 500)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 540.0,
+      "y": 1200.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 10,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Select a specific product to view its details.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_10.png",
+    "screenshot": "0401351835645192_10.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (118, 256)\n2. CLICK: (316, 147)\n3. TYPE: knitting wool\n4. CLICK: (931, 907)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (720, 444)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        567,
+        385,
+        986,
+        556
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":679, 85}<|im_end|>",
+    "pred_action": "CLICK: (679, 85)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 679.0,
+      "y": 85.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 11,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Scroll through the item details.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_11.png",
+    "screenshot": "0401351835645192_11.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (316, 147)\n2. TYPE: knitting wool\n3. CLICK: (931, 907)\n4. CLICK: (720, 444)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "SCROLL: UP",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":899, 907}<|im_end|>",
+    "pred_action": "CLICK: (899, 907)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 899.0,
+      "y": 907.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 12,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Select 'Buy It Now' to purchase the item.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_12.png",
+    "screenshot": "0401351835645192_12.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. TYPE: knitting wool\n2. CLICK: (931, 907)\n3. CLICK: (720, 444)\n4. SCROLL: UP\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (446, 625)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        427,
+        619,
+        447,
+        630
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, \"y\":621}<|im_end|>",
+    "pred_action": "CLICK: (499, 621)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499,
+      "y": 621
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 13,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_13.png",
+    "screenshot": "0401351835645192_13.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (931, 907)\n2. CLICK: (720, 444)\n3. SCROLL: UP\n4. CLICK: (446, 625)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 800}<|im_end|>",
+    "pred_action": "CLICK: (499, 800)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 800.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 14,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Open the Calendar app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_14.png",
+    "screenshot": "0401351835645192_14.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (720, 444)\n2. SCROLL: UP\n3. CLICK: (446, 625)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (606, 513)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        596,
+        500,
+        631,
+        520
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":144, 377}<|im_end|>",
+    "pred_action": "CLICK: (144, 377)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 144.0,
+      "y": 377.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 15,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Tap the add event button.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_15.png",
+    "screenshot": "0401351835645192_15.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. SCROLL: UP\n2. CLICK: (446, 625)\n3. PRESS_HOME\n4. CLICK: (606, 513)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (916, 914)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        825,
+        892,
+        960,
+        955
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":889, 920}<|im_end|>",
+    "pred_action": "CLICK: (889, 920)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 889.0,
+      "y": 920.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 16,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Select the option to create a new calendar event.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_16.png",
+    "screenshot": "0401351835645192_16.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (446, 625)\n2. PRESS_HOME\n3. CLICK: (606, 513)\n4. CLICK: (916, 914)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (916, 914)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        870,
+        911,
+        915,
+        936
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":888, 914}<|im_end|>",
+    "pred_action": "CLICK: (888, 914)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 888.0,
+      "y": 914.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 17,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Type the event title in the calendar app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_17.png",
+    "screenshot": "0401351835645192_17.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (606, 513)\n3. CLICK: (916, 914)\n4. CLICK: (916, 914)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: knitting class",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":499,\"y\":126}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 499,
+      "y": 126
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 18,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Save the calendar event.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_18.png",
+    "screenshot": "0401351835645192_18.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (606, 513)\n2. CLICK: (916, 914)\n3. CLICK: (916, 914)\n4. TYPE: knitting class\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (881, 90)",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": [
+        875,
+        82,
+        909,
+        91
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":889, 84}<|im_end|>",
+    "pred_action": "CLICK: (889, 84)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 889.0,
+      "y": 84.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "0401351835645192.json",
+    "episode_id": "0401351835645192",
+    "step": 19,
+    "step_length": 20,
+    "category": "Multi_Apps",
+    "apps": [
+      "Bing: chat with AI & GPT4",
+      "Calendar",
+      "Ebay"
+    ],
+    "instruction": "Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.",
+    "low_level_instruction": "Task completed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/0401351835645192_19.png",
+    "screenshot": "0401351835645192_19.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Bing: chat with AI & GPT4 to look up a knitting class, purchase the required materials on Ebay, and set a calendar reminder using the Calendar app to study.\nPrevious actions:\n1. CLICK: (916, 914)\n2. CLICK: (916, 914)\n3. TYPE: knitting class\n4. CLICK: (881, 90)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "COMPLETE",
+    "more_info": {
+      "category": "Multi_Apps",
+      "step_length": 20,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":881,90}<|im_end|>",
+    "pred_action": "CLICK: (881, 90)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 881.0,
+      "y": 90.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 0,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Open the Maps application.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_0.png",
+    "screenshot": "5798535339736875_0.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\nNone\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (429, 242)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        417,
+        228,
+        439,
+        260
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":425,254}<|im_end|>",
+    "pred_action": "CLICK: (425, 254)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 425.0,
+      "y": 254.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 1,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Tap on the search bar to enter a location query.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_1.png",
+    "screenshot": "5798535339736875_1.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (429, 242)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (174, 93)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        18,
+        50,
+        299,
+        110
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":127,\"y\":78}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 127,
+      "y": 78
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 2,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Type 'bank' into the search bar.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_2.png",
+    "screenshot": "5798535339736875_2.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (429, 242)\n2. CLICK: (174, 93)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: bank",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":174,\"y\":120}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 174,
+      "y": 120
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 3,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Press the search button on the keyboard.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_3.png",
+    "screenshot": "5798535339736875_3.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (429, 242)\n2. CLICK: (174, 93)\n3. TYPE: bank\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (898, 698)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        883,
+        678,
+        897,
+        701
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":229, 320}<|im_end|>",
+    "pred_action": "CLICK: (229, 320)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 229.0,
+      "y": 320.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 4,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Select the Chase Bank option from the search results.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_4.png",
+    "screenshot": "5798535339736875_4.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (429, 242)\n2. CLICK: (174, 93)\n3. TYPE: bank\n4. CLICK: (898, 698)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (129, 238)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        0,
+        0,
+        317,
+        490
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":249, 242}<|im_end|>",
+    "pred_action": "CLICK: (249, 242)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 249.0,
+      "y": 242.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 5,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Return to the home screen.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_5.png",
+    "screenshot": "5798535339736875_5.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (174, 93)\n2. TYPE: bank\n3. CLICK: (898, 698)\n4. CLICK: (129, 238)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "PRESS_HOME",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":129,238}<|im_end|>",
+    "pred_action": "CLICK: (129, 238)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 129.0,
+      "y": 238.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 6,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Open the Uber app.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_6.png",
+    "screenshot": "5798535339736875_6.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. TYPE: bank\n2. CLICK: (898, 698)\n3. CLICK: (129, 238)\n4. PRESS_HOME\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (445, 418)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        404,
+        368,
+        451,
+        442
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":425,256}<|im_end|>",
+    "pred_action": "CLICK: (425, 256)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 425.0,
+      "y": 256.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 7,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Select the 'Ride' option.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_7.png",
+    "screenshot": "5798535339736875_7.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (898, 698)\n2. CLICK: (129, 238)\n3. PRESS_HOME\n4. CLICK: (445, 418)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (354, 618)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        319,
+        605,
+        352,
+        634
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":370,192}<|im_end|>",
+    "pred_action": "CLICK: (370, 192)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 370.0,
+      "y": 192.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 8,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Type \"Chase Bank\" into the text field labeled \"Where to?\" located below \"Googleplex 40 - Health & Wellness Center\".",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_8.png",
+    "screenshot": "5798535339736875_8.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (129, 238)\n2. PRESS_HOME\n3. CLICK: (445, 418)\n4. CLICK: (354, 618)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "TYPE: Chase Bank",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"type\",\"x\":540,\"y\":1200}<|im_end|>",
+    "pred_action": "TYPE: ",
+    "ac_action": {
+      "action_type": "type",
+      "x": 540,
+      "y": 1200
+    },
+    "parse_method": "json"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 9,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Select the Chase Bank location from the list.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_9.png",
+    "screenshot": "5798535339736875_9.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. PRESS_HOME\n2. CLICK: (445, 418)\n3. CLICK: (354, 618)\n4. TYPE: Chase Bank\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (423, 274)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        276,
+        20,
+        723,
+        463
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":400,272}<|im_end|>",
+    "pred_action": "CLICK: (400, 272)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 400.0,
+      "y": 272.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 10,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Dismiss the pop-up message.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_10.png",
+    "screenshot": "5798535339736875_10.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (445, 418)\n2. CLICK: (354, 618)\n3. TYPE: Chase Bank\n4. CLICK: (423, 274)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (475, 802)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        446,
+        781,
+        492,
+        827
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":476, 896}<|im_end|>",
+    "pred_action": "CLICK: (476, 896)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 476.0,
+      "y": 896.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 11,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Select the 'Choose UberX Share' button.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_11.png",
+    "screenshot": "5798535339736875_11.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (354, 618)\n2. TYPE: Chase Bank\n3. CLICK: (423, 274)\n4. CLICK: (475, 802)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (468, 894)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        461,
+        890,
+        542,
+        910
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":475,897}<|im_end|>",
+    "pred_action": "CLICK: (475, 897)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 475.0,
+      "y": 897.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 12,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Acknowledge the UberX Share information.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_12.png",
+    "screenshot": "5798535339736875_12.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. TYPE: Chase Bank\n2. CLICK: (423, 274)\n3. CLICK: (475, 802)\n4. CLICK: (468, 894)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (441, 914)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        287,
+        870,
+        712,
+        940
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 894}<|im_end|>",
+    "pred_action": "CLICK: (499, 894)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 894.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 13,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Confirm the pickup location.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_13.png",
+    "screenshot": "5798535339736875_13.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (423, 274)\n2. CLICK: (475, 802)\n3. CLICK: (468, 894)\n4. CLICK: (441, 914)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "CLICK: (491, 896)",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": [
+        287,
+        875,
+        712,
+        945
+      ]
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":684,820}<|im_end|>",
+    "pred_action": "CLICK: (684, 820)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 684.0,
+      "y": 820.0
+    },
+    "parse_method": "regex_action_type+repair"
+  },
+  {
+    "episode_file": "5798535339736875.json",
+    "episode_id": "5798535339736875",
+    "step": 14,
+    "step_length": 15,
+    "category": "General_Tool",
+    "apps": [
+      "Uber",
+      "Google Map"
+    ],
+    "instruction": "Use Google Map to locate a nearby bank and then request an Uber for transportation.",
+    "low_level_instruction": "Task completed.",
+    "image": "/gemini/space/private/xb/gui-agent/GUI-Odyssey/data/screenshots/5798535339736875_14.png",
+    "screenshot": "5798535339736875_14.png",
+    "prompt": "You are controlling an Android phone from the current screenshot.\nTask: Use Google Map to locate a nearby bank and then request an Uber for transportation.\nPrevious actions:\n1. CLICK: (475, 802)\n2. CLICK: (468, 894)\n3. CLICK: (441, 914)\n4. CLICK: (491, 896)\n\nPredict only the next single action. Use Android Control JSON, exactly like:\naction: {\"action_type\":\"click\",\"x\":540,\"y\":1200}\nAllowed action_type values: click, type, scroll, navigate_back, long_press, complete, incomplete.\nDo not use open_app; click the visible app icon instead. Use x in [0,1080] and y in [0,2400]. If the task is done, output action_type complete. If impossible, output incomplete.",
+    "gold_action": "COMPLETE",
+    "more_info": {
+      "category": "General_Tool",
+      "step_length": 15,
+      "sam2_bbox": []
+    },
+    "raw_pred": "action: {\"action_type\":\"click\",\"x\":499, 382}<|im_end|>",
+    "pred_action": "CLICK: (499, 382)",
+    "ac_action": {
+      "action_type": "click",
+      "x": 499.0,
+      "y": 382.0
+    },
+    "parse_method": "regex_action_type+repair"
+  }
+]

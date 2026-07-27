@@ -1,0 +1,45 @@
+{
+  "split": "ac_high",
+  "mode": "bank12",
+  "n": 7651,
+  "Step_SR": 37.41,
+  "Type_SR": 59.76,
+  "parse": 87.95,
+  "elem_n": 4548,
+  "sel_acc_given_type": 58.91,
+  "sel_acc_overall": 49.43,
+  "clean_n": 3037,
+  "clean_Step_SR": 55.88,
+  "clean_sel_given_type": 67.08,
+  "fam_route_acc": 61.85,
+  "per_action": {
+    "open_app": {
+      "total": 554,
+      "SR": 24.7
+    },
+    "click": {
+      "total": 4542,
+      "SR": 49.5
+    },
+    "wait": {
+      "total": 527,
+      "SR": 2.8
+    },
+    "scroll": {
+      "total": 1138,
+      "SR": 37.5
+    },
+    "input_text": {
+      "total": 569,
+      "SR": 0.0
+    },
+    "navigate_back": {
+      "total": 315,
+      "SR": 11.1
+    },
+    "long_press": {
+      "total": 6,
+      "SR": 16.7
+    }
+  }
+}

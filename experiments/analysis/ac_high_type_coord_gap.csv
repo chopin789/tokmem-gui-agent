@@ -1,0 +1,3 @@
+mode,type_correct,full_correct,coord_wrong,type_accuracy,type_accuracy_percent,coord_accuracy_given_type_correct,coord_accuracy_given_type_correct_percent,step_sr,step_sr_percent
+tokmem,5366,3390,1976,0.6961598339387649,69.62%,0.6317554975773388,63.18%,0.439802802283342,43.98%
+lora,5799,4391,1408,0.7523352361183187,75.23%,0.7571995171581307,75.72%,0.5696678775298392,56.97%

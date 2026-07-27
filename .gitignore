@@ -1,0 +1,65 @@
+# 模型权重
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.onnx
+*.gguf
+checkpoints/
+checkpoint/
+weights/
+experiments/**/checkpoint/
+experiments/**/checkpoints/
+
+# 数据集
+data/
+datasets/
+OS-Genesis-mobile-data/
+OS-Genesis/evaluation/
+OS-Genesis-7B-AC/
+*.npy
+*.npz
+*.jsonl
+*.zip
+*.tar.gz
+
+# 第三方大仓库 / 外部源码快照
+google-research/
+
+# Python 缓存 / 环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+gui_env/
+*.egg-info/
+.DS_Store
+
+# 日志 / 输出
+logs/
+log/
+runs/
+wandb/
+output/
+*.log
+*.pid
+experiments/**/pids/
+experiments/**/predictions/
+experiments/**/predictions.json
+experiments/**/details.json
+experiments/**/results.json
+experiments/**/debug_checkpoint*/
+experiments/**/*debug_checkpoint*/
+experiments/**/sanity/
+experiments/**/sanity_run/
+experiments/**/diag_run/
+experiments/**/*smoke*/
+experiments/comem/ac_trajectory_db.*
+
+# 敏感信息（千万别传 token/密钥）
+.env
+*.key
+.github_token
+.github_token.*

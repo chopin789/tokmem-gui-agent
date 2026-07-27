@@ -1,0 +1,38 @@
+{
+  "split": "ac_low",
+  "mode": "bank12",
+  "n": 6140,
+  "Step_SR": 78.89,
+  "Type_SR": 85.54,
+  "parse": 99.12,
+  "per_action": {
+    "click": {
+      "total": 3033,
+      "SR": 89.6
+    },
+    "input_text": {
+      "total": 569,
+      "SR": 96.1
+    },
+    "wait": {
+      "total": 527,
+      "SR": 1.3
+    },
+    "scroll": {
+      "total": 1138,
+      "SR": 85.5
+    },
+    "open_app": {
+      "total": 554,
+      "SR": 59.7
+    },
+    "navigate_back": {
+      "total": 315,
+      "SR": 84.4
+    },
+    "long_press": {
+      "total": 4,
+      "SR": 50.0
+    }
+  }
+}

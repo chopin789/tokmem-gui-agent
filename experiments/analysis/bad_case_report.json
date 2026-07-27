@@ -1,0 +1,172 @@
+{
+  "ac": {
+    "n": 7708,
+    "tokmem_fail_lora_correct": 1529,
+    "tokmem_fail_lora_correct_buckets": {
+      "routing_wrong": 622,
+      "action_type_wrong": 46,
+      "coord_wrong": 746,
+      "parse_fail": 115
+    },
+    "tokmem_correct_lora_fail": 528,
+    "tokmem_unique_success_by_type": {
+      "type": 58,
+      "click": 345,
+      "scroll": 96,
+      "navigate_back": 17,
+      "open_app": 11,
+      "wait": 1
+    },
+    "lowfreq": {
+      "wait": {
+        "total_gold": 527,
+        "tokmem_bad": 524,
+        "routing_wrong": 480,
+        "routing_correct_but_generation_wrong": 44
+      },
+      "long_press": {
+        "total_gold": 7,
+        "tokmem_bad": 7,
+        "routing_wrong": 6,
+        "routing_correct_but_generation_wrong": 1
+      },
+      "navigate_back": {
+        "total_gold": 315,
+        "tokmem_bad": 285,
+        "routing_wrong": 275,
+        "routing_correct_but_generation_wrong": 10
+      }
+    },
+    "coord_stats": {
+      "tokmem_coord_wrong_total": 1976,
+      "coordinate_distance_applicable": 1587,
+      "screen_size_assumption": [
+        1080,
+        2400
+      ],
+      "pred_out_of_screen": 123,
+      "absurd_coord_abs_gt_10000": 1,
+      "pred_in_screen_distance_applicable": 1464,
+      "distance_buckets": {
+        ">300px": 1449,
+        "150-300px": 16,
+        "<50px": 102,
+        "50-150px": 20
+      },
+      "mean_dx_pred_minus_gold": 3603529711111610.0,
+      "mean_dy_pred_minus_gold": -368.0223692501575,
+      "median_dx_pred_minus_gold": -70.0,
+      "median_dy_pred_minus_gold": -327.0,
+      "mean_distance": 3603529711112766.0,
+      "median_distance": 857.1354910397772,
+      "direction_counts": {
+        "pred_right_of_gold": 596,
+        "pred_above_gold": 918,
+        "pred_left_of_gold": 991,
+        "pred_below_gold": 669
+      },
+      "in_screen_mean_dx_pred_minus_gold": -112.20901639344262,
+      "in_screen_mean_dy_pred_minus_gold": -288.01878415300547,
+      "in_screen_median_dx_pred_minus_gold": -51.0,
+      "in_screen_median_dy_pred_minus_gold": -139.25,
+      "in_screen_mean_distance": 958.6143477773031,
+      "in_screen_median_distance": 800.8187120480236,
+      "in_screen_direction_counts": {
+        "pred_right_of_gold": 592,
+        "pred_above_gold": 796,
+        "pred_left_of_gold": 872,
+        "pred_below_gold": 668
+      }
+    }
+  },
+  "mobibench": {
+    "lora_success_ids": [
+      "网易云音乐/type3/0",
+      "酷狗音乐/type2/0",
+      "饿了么/type4/0"
+    ],
+    "lora_near_success_count": 0,
+    "lora_near_success_top3": [],
+    "tokmem_vs_base": {
+      "tokmem_gt_base": 1,
+      "tokmem_lt_base": 3,
+      "equal": 152
+    },
+    "base_action_bias": {
+      "converted_action_counts": {
+        "wait": 264,
+        "click": 426,
+        "input": 48,
+        "swipe": 10,
+        "back": 1
+      },
+      "mem_token_counts": {},
+      "expected_action_type_counts": {
+        "click": 745,
+        "input": 8,
+        "wait": 10,
+        "swipe": 8
+      },
+      "click_when_expected_only_nonclick": 4,
+      "expected_only_nonclick_steps": 4,
+      "click_when_expected_only_nonclick_rate": 1.0
+    },
+    "tokmem_action_bias": {
+      "converted_action_counts": {
+        "wait": 287,
+        "swipe": 375,
+        "input": 21,
+        "click": 105
+      },
+      "mem_token_counts": {
+        "click": 355,
+        "scroll": 375
+      },
+      "expected_action_type_counts": {
+        "click": 788,
+        "wait": 10,
+        "swipe": 10
+      },
+      "click_when_expected_only_nonclick": 0,
+      "expected_only_nonclick_steps": 0,
+      "click_when_expected_only_nonclick_rate": 0.0
+    },
+    "tokmem_worse_task_bias": {
+      "converted_action_counts": {
+        "click": 4,
+        "swipe": 9,
+        "wait": 4
+      },
+      "mem_token_counts": {
+        "click": 6,
+        "scroll": 9
+      },
+      "expected_action_type_counts": {
+        "click": 17
+      },
+      "click_when_expected_only_nonclick": 0,
+      "expected_only_nonclick_steps": 0,
+      "click_when_expected_only_nonclick_rate": 0.0
+    },
+    "tokmem_worse_top3": [
+      {
+        "task_id": "豆包/type2/0",
+        "base_smr": 0.25,
+        "tokmem_smr": 0.0,
+        "gap": 0.25
+      },
+      {
+        "task_id": "爱奇艺/type8/0",
+        "base_smr": 0.125,
+        "tokmem_smr": 0.0,
+        "gap": 0.125
+      },
+      {
+        "task_id": "QQ/type2/0",
+        "base_smr": 0.1,
+        "tokmem_smr": 0.0,
+        "gap": 0.1
+      }
+    ]
+  }
+}

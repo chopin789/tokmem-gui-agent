@@ -1,0 +1,575 @@
+{
+  "ac": {
+    "base": {
+      "ac_high": {
+        "step": 12.597301504929941,
+        "type": 27.270368448365335,
+        "parse": 33.406850025947065,
+        "family_route": null,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      },
+      "ac_low": {
+        "step": 32.84898806434873,
+        "type": 64.16709911779968,
+        "parse": 75.15568240788791,
+        "family_route": null,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      }
+    },
+    "tokmem": {
+      "ac_high": {
+        "step": 43.9802802283342,
+        "type": 69.61598339387649,
+        "parse": 96.7695900363259,
+        "family_route": 71.12091333679295,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      },
+      "ac_low": {
+        "step": 71.43227815256876,
+        "type": 84.15931499740529,
+        "parse": 96.43227815256876,
+        "family_route": 88.2459782044629,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      }
+    },
+    "flat12": {
+      "ac_high": {
+        "step": 40.30877010897769,
+        "type": 71.23767514270888,
+        "parse": 95.71873378308251,
+        "family_route": 71.74364296834457,
+        "role_route": 47.977684797768475,
+        "pair_route": 47.69874476987448,
+        "buckets": {
+          "parse_fail": 330,
+          "action_type_wrong": 1887,
+          "correct": 3107,
+          "coord_wrong": 2384
+        }
+      },
+      "ac_low": {
+        "step": 72.79449922158796,
+        "type": 86.68915412558381,
+        "parse": 99.45511157239231,
+        "family_route": 87.86974571873378,
+        "role_route": 65.74267782426779,
+        "pair_route": 65.5857740585774,
+        "buckets": {
+          "correct": 5611,
+          "coord_wrong": 1071,
+          "action_type_wrong": 984,
+          "parse_fail": 42
+        }
+      }
+    },
+    "bank12": {
+      "ac_high": {
+        "step": 48.07991696938246,
+        "type": 70.64089257913857,
+        "parse": 97.88531395952256,
+        "family_route": 71.23767514270888,
+        "role_route": 53.957461645746164,
+        "pair_route": 53.67852161785216,
+        "buckets": {
+          "parse_fail": 163,
+          "action_type_wrong": 2100,
+          "correct": 3706,
+          "coord_wrong": 1739
+        }
+      },
+      "ac_low": {
+        "step": 74.02698495070057,
+        "type": 87.5454073689673,
+        "parse": 99.11779968863519,
+        "family_route": 88.45355474831345,
+        "role_route": 71.73988842398884,
+        "pair_route": 71.56555090655509,
+        "buckets": {
+          "correct": 5706,
+          "coord_wrong": 1042,
+          "action_type_wrong": 892,
+          "parse_fail": 68
+        }
+      }
+    },
+    "lora": {
+      "ac_high": {
+        "step": 56.96678775298392,
+        "type": 75.23352361183187,
+        "parse": 99.87026466009341,
+        "family_route": null,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      },
+      "ac_low": {
+        "step": 78.20446289569279,
+        "type": 89.51738453554748,
+        "parse": 99.94810586403736,
+        "family_route": null,
+        "role_route": null,
+        "pair_route": null,
+        "buckets": {}
+      }
+    }
+  },
+  "odyssey": {
+    "base": 39.94,
+    "tokmem": 39.94,
+    "lora": 11.2,
+    "flat12_oracle": 36.81,
+    "flat12_logit": 29.3,
+    "bank12_oracle": 35.76,
+    "bank12_logit": 23.66
+  },
+  "params": {
+    "base": "0",
+    "tokmem": "17.9K",
+    "flat12": "30.7K",
+    "bank12": "33.3K",
+    "lora": "2.9M"
+  },
+  "loss": {
+    "flat12": [
+      {
+        "epoch": 1,
+        "global_step": 2905,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.32830879541777624,
+        "dev_loss": 0.22303848146081387
+      },
+      {
+        "epoch": 2,
+        "global_step": 5810,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.20995991873155972,
+        "dev_loss": 0.19113414762321856
+      },
+      {
+        "epoch": 3,
+        "global_step": 8715,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.19376189577266154,
+        "dev_loss": 0.18573912603597667
+      }
+    ],
+    "bank12": [
+      {
+        "epoch": 1,
+        "global_step": 2905,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.2814254296166345,
+        "dev_loss": 0.20362623160350873
+      },
+      {
+        "epoch": 2,
+        "global_step": 5810,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.19139814203411187,
+        "dev_loss": 0.1853493424073046
+      },
+      {
+        "epoch": 3,
+        "global_step": 8715,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.17863492088499244,
+        "dev_loss": 0.17224903420965348
+      }
+    ],
+    "tokmem": [
+      {
+        "epoch": 1,
+        "global_step": 2905,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.27588958775235173,
+        "dev_loss": 0.19668809529293638
+      },
+      {
+        "epoch": 2,
+        "global_step": 5810,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.18696533981711205,
+        "dev_loss": 0.1844582333685116
+      },
+      {
+        "epoch": 3,
+        "global_step": 8715,
+        "optimizer_steps_this_epoch": 2905,
+        "train_loss": 0.17635506979001583,
+        "dev_loss": 0.17486825296861347
+      }
+    ]
+  },
+  "labeling": {
+    "total_records": 23924,
+    "kept_records": 23714,
+    "dropped_non_ac": 210,
+    "family": {
+      "click": 17946,
+      "open_app": 2060,
+      "type": 1510,
+      "scroll": 1228,
+      "navigate_back": 686,
+      "long_press": 212,
+      "wait": 72
+    },
+    "flat_tokens": {
+      "<MEM_click_select>": 8038,
+      "<MEM_click_navigate>": 7328,
+      "<MEM_open_app>": 2060,
+      "<MEM_click_focus_input>": 1465,
+      "<MEM_scroll_explore>": 1228,
+      "<MEM_click_confirm>": 1115,
+      "<MEM_type_form>": 1008,
+      "<MEM_navigate_back>": 686,
+      "<MEM_type_search>": 502,
+      "<MEM_long_press>": 212,
+      "<MEM_wait>": 72
+    },
+    "bank_act_tokens": {
+      "<ACT_click>": 17946,
+      "<ACT_open_app>": 2060,
+      "<ACT_type>": 1510,
+      "<ACT_scroll>": 1228,
+      "<ACT_navigate_back>": 686,
+      "<ACT_long_press>": 212,
+      "<ACT_wait>": 72
+    },
+    "bank_role_tokens": {
+      "<ROLE_select>": 8038,
+      "<ROLE_navigate>": 7328,
+      "<ROLE_enter>": 2473,
+      "<ROLE_explore>": 1228,
+      "<ROLE_confirm>": 1115,
+      "<ROLE_search>": 502
+    },
+    "bank_pairs": {
+      "<ACT_click><ROLE_select>": 8038,
+      "<ACT_click><ROLE_navigate>": 7328,
+      "<ACT_open_app>": 2060,
+      "<ACT_click><ROLE_enter>": 1465,
+      "<ACT_scroll><ROLE_explore>": 1228,
+      "<ACT_click><ROLE_confirm>": 1115,
+      "<ACT_type><ROLE_enter>": 1008,
+      "<ACT_navigate_back>": 686,
+      "<ACT_type><ROLE_search>": 502,
+      "<ACT_long_press>": 212,
+      "<ACT_wait>": 72
+    },
+    "uncertain_role": 0,
+    "reasons": {
+      "default_click_select": 8038,
+      "navigation_keyword": 7328,
+      "next_type_or_input_target": 1465,
+      "consecutive_scroll": 1228,
+      "target_confirm_word": 1115,
+      "default_type_form": 1008,
+      "search_keyword": 502
+    },
+    "examples": {
+      "<MEM_open_app>": [
+        {
+          "id": "aw_stage1_task1_1",
+          "image": "4e511f56-33f9-49bd-8138-ceb5552412d6.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: To set a task due date in the Tasks app, the first step is to open the Tasks app.\naction: {\"action_type\":\"open_app\", \"app_name\":\"Tasks\"}"
+        },
+        {
+          "id": "aw_stage1_task3_1",
+          "image": "4e511f56-33f9-49bd-8138-ceb5552412d6.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "action: {\"action_type\":\"open_app\", \"app_name\":\"Tasks\"}"
+        },
+        {
+          "id": "aw_stage1_task1_8",
+          "image": "6a5ae72d-3e4d-46ae-8fd2-8ad14e397161.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: To search for 'upcoming events', I need to first open the Simple Calendar Pro app.\naction: {\"action_type\":\"open_app\", \"app_name\":\"Simple Calendar Pro\"}"
+        }
+      ],
+      "<MEM_type_form>": [
+        {
+          "id": "aw_stage1_task1_12",
+          "image": "7d7e8159-e24d-4bdc-a2b3-42c51fb9b903.png",
+          "target_text": "First name",
+          "reasons": [
+            "default_type_form"
+          ],
+          "response": "Low-level thought: I will start by entering the first name \"John\" into the appropriate field.\naction: {\"action_type\":\"type\",\"text\":\"John\",\"x\":535.0,\"y\":932.5}"
+        },
+        {
+          "id": "aw_stage1_task3_12",
+          "image": "7d7e8159-e24d-4bdc-a2b3-42c51fb9b903.png",
+          "target_text": "First name",
+          "reasons": [
+            "default_type_form"
+          ],
+          "response": "action: {\"action_type\":\"type\",\"text\":\"John\",\"x\":535.0,\"y\":932.5}"
+        },
+        {
+          "id": "aw_stage1_task1_13",
+          "image": "b8c8bd1c-1c50-46c6-9c7e-9a5ba0e191a5.png",
+          "target_text": "Last name",
+          "reasons": [
+            "default_type_form"
+          ],
+          "response": "Low-level thought: The next step is to enter the last name \"Doe\" into the last name field.\naction: {\"action_type\":\"type\",\"text\":\"Doe\",\"x\":535.0,\"y\":1117.5}"
+        }
+      ],
+      "<MEM_scroll_explore>": [
+        {
+          "id": "aw_stage1_task1_15",
+          "image": "4e3d5ea6-8a16-4216-99e8-1eed8dda7100.png",
+          "target_text": "",
+          "reasons": [
+            "consecutive_scroll"
+          ],
+          "response": "Low-level thought: The email field is not visible on the current screen. I will scroll down to reveal it and enter the email address.\naction: {\"action_type\":\"scroll\",\"direction\":\"down\"}"
+        },
+        {
+          "id": "aw_stage1_task3_15",
+          "image": "4e3d5ea6-8a16-4216-99e8-1eed8dda7100.png",
+          "target_text": "",
+          "reasons": [
+            "consecutive_scroll"
+          ],
+          "response": "action: {\"action_type\":\"scroll\",\"direction\":\"down\"}"
+        },
+        {
+          "id": "aw_stage1_task1_55",
+          "image": "77931811-bd9b-462f-9790-cf398d39b1a2.png",
+          "target_text": "",
+          "reasons": [
+            "consecutive_scroll"
+          ],
+          "response": "Low-level thought: To view the detailed calendar for January 2023, I need to navigate to January. Currently, the calendar is showing December. I will scroll down to move to January 2023.\naction: {\"action_type\":\"scroll\",\"direction\":\"down\"}"
+        }
+      ],
+      "<MEM_type_search>": [
+        {
+          "id": "aw_stage1_task1_51",
+          "image": "a3765b8a-7d3d-4f2b-ac9d-2d8be66291f6.png",
+          "target_text": "",
+          "reasons": [
+            "search_keyword"
+          ],
+          "response": "Low-level thought: To clear the recent search entry for 'project files 2023', I need to input the search term to locate it in the recent searches list. I'll type 'project files 2023' into the search field.\naction: {\"action_type\":\"type\",\"tex"
+        },
+        {
+          "id": "aw_stage1_task3_51",
+          "image": "a3765b8a-7d3d-4f2b-ac9d-2d8be66291f6.png",
+          "target_text": "",
+          "reasons": [
+            "search_keyword"
+          ],
+          "response": "action: {\"action_type\":\"type\",\"text\":\"project files 2023\",\"x\":603.0,\"y\":212.0}"
+        },
+        {
+          "id": "aw_stage1_task1_78",
+          "image": "db83ee41-49ed-442b-82cd-34bfe064d9bb.png",
+          "target_text": "Search…",
+          "reasons": [
+            "search_keyword"
+          ],
+          "response": "Low-level thought: I need to enter the search query 'vacation photos 2023' into the search field to find the relevant files.\naction: {\"action_type\":\"type\",\"text\":\"vacation photos 2023\",\"x\":634.5,\"y\":190.5}"
+        }
+      ],
+      "<MEM_navigate_back>": [
+        {
+          "id": "aw_stage1_task1_74",
+          "image": "a8fecd3a-0b87-485e-b774-5d67e171db83.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: To cancel the creation of a new file and return to the main interface, I will navigate back to the previous screen. This should take us out of the file creation process.\naction: {\"action_type\":\"navigate_back\"}"
+        },
+        {
+          "id": "aw_stage1_task3_74",
+          "image": "a8fecd3a-0b87-485e-b774-5d67e171db83.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "action: {\"action_type\":\"navigate_back\"}"
+        },
+        {
+          "id": "aw_stage1_task1_79",
+          "image": "441013c3-5c50-42e0-b861-15ffecf85dac.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: The search in the Downloads folder returned no matches. I will navigate back to explore other folders for the search.\naction: {\"action_type\":\"navigate_back\"}"
+        }
+      ],
+      "<MEM_wait>": [
+        {
+          "id": "aw_stage1_task1_130",
+          "image": "2f8a3e7f-cb28-4db3-bdc7-98d9c137669f.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: The \"Playlists\" section is currently loading. I will wait for the screen to update to see if the playlists appear.\naction: {\"action_type\":\"wait\"}"
+        },
+        {
+          "id": "aw_stage1_task3_130",
+          "image": "2f8a3e7f-cb28-4db3-bdc7-98d9c137669f.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "action: {\"action_type\":\"wait\"}"
+        },
+        {
+          "id": "aw_stage1_task1_131",
+          "image": "bbdf00af-1b9f-432e-b297-911e95344295.png",
+          "target_text": "",
+          "reasons": [],
+          "response": "Low-level thought: The \"Playlists\" section is still loading, as indicated by the \"Loading\" text. I will wait for the screen to update again to see if the playlists appear.\naction: {\"action_type\":\"wait\"}"
+        }
+      ],
+      "<MEM_long_press>": [
+        {
+          "id": "aw_stage1_task1_168",
+          "image": "2cf5ac88-d80e-4146-931b-ef0b56c170de.png",
+          "target_text": "File LrS9_client_meetings_schedule.md ",
+          "reasons": [],
+          "response": "Low-level thought: To rename the document, I will long press on the file \"LrS9_client_meetings_schedule.md\" to bring up options for renaming.\naction: {\"action_type\":\"long_press\",\"x\":540.0,\"y\":479.0}"
+        },
+        {
+          "id": "aw_stage1_task3_168",
+          "image": "2cf5ac88-d80e-4146-931b-ef0b56c170de.png",
+          "target_text": "File LrS9_client_meetings_schedule.md ",
+          "reasons": [],
+          "response": "action: {\"action_type\":\"long_press\",\"x\":540.0,\"y\":479.0}"
+        },
+        {
+          "id": "aw_stage1_task1_171",
+          "image": "ff9b0157-b34a-4d8f-b646-38994d830381.png",
+          "target_text": "LrS9_client_meeticlient_meetings_schedule_2.mdngs_schedule.md",
+          "reasons": [],
+          "response": "Low-level thought: The file name was incorrectly appended. I need to delete the incorrect text and re-enter the correct file name.\naction: {\"action_type\":\"long_press\",\"x\":540.0,\"y\":828.0}"
+        }
+      ],
+      "<MEM_click_navigate>": [
+        {
+          "id": "aw_stage1_task1_2191",
+          "image": "bd3ed135-e3c9-402f-aee5-476217532662.png",
+          "target_text": "Options",
+          "reasons": [
+            "navigation_keyword"
+          ],
+          "response": "Low-level thought: To access the details menu in the Camera app, I will click on the \"Options\" button, which is typically represented by three dots or a similar icon.\naction: {\"action_type\":\"click\",\"x\":984.5,\"y\":1926.0}"
+        },
+        {
+          "id": "aw_stage1_task1_5709",
+          "image": "7a3c16ff-c818-4988-b8fd-c16d00cdfd29.png",
+          "target_text": "Theme Blue Gray",
+          "reasons": [
+            "navigation_keyword"
+          ],
+          "response": "Low-level thought: The \"Theme Blue Gray\" option is visible, indicating the theme settings. I will click on it to open the theme selection menu.\naction: {\"action_type\":\"click\",\"x\":538.5,\"y\":357.5}"
+        },
+        {
+          "id": "aw_stage1_task3_5918",
+          "image": "e6f0e8d9-f629-422c-aee8-897ba04158a1.png",
+          "target_text": "android.widget.ImageButton com.arduia.expense",
+          "reasons": [
+            "navigation_keyword"
+          ],
+          "response": "action: {\"action_type\":\"click\",\"x\":73.5,\"y\":201.5}"
+        }
+      ],
+      "<MEM_click_select>": [
+        {
+          "id": "aw_stage1_task1_4977",
+          "image": "60471855-1304-4658-b12a-c21e6bfe1f3f.png",
+          "target_text": "New Event",
+          "reasons": [
+            "default_click_select"
+          ],
+          "response": "Low-level thought: To view the events scheduled for October 6, I need to click on the date in the calendar.\naction: {\"action_type\":\"click\",\"x\":964.5,\"y\":2221.5}"
+        },
+        {
+          "id": "aw_stage1_task3_3390",
+          "image": "0d5a487b-60f7-4025-88d5-b4675274a82c.png",
+          "target_text": "Delete",
+          "reasons": [
+            "default_click_select"
+          ],
+          "response": "action: {\"action_type\":\"click\",\"x\":994.5,\"y\":2040.5}"
+        },
+        {
+          "id": "aw_stage1_task1_2400",
+          "image": "b8f1cd9d-aef7-4cd2-9ba4-daea016e85f8.png",
+          "target_text": "Create contact",
+          "reasons": [
+            "default_click_select"
+          ],
+          "response": "Low-level thought: To set a significant date for a contact, I need to first create or edit a contact. Since there are no contacts yet, I'll start by creating a new contact.\naction: {\"action_type\":\"click\",\"x\":943.5,\"y\":2011.5}"
+        }
+      ],
+      "<MEM_click_confirm>": [
+        {
+          "id": "aw_stage1_task3_3738",
+          "image": "2ca2de14-efc3-4e03-a719-1dc758ba17b7.png",
+          "target_text": "OK",
+          "reasons": [
+            "target_confirm_word"
+          ],
+          "response": "action: {\"action_type\":\"click\",\"x\":842.0,\"y\":1512.0}"
+        },
+        {
+          "id": "aw_stage1_task1_2071",
+          "image": "d718bb53-3130-4246-b501-646031d06cce.png",
+          "target_text": "Save",
+          "reasons": [
+            "target_confirm_word"
+          ],
+          "response": "Low-level thought: The task has been set as a yearly recurring event. Now, I need to save the task to complete the process.\naction: {\"action_type\":\"click\",\"x\":1016.5,\"y\":211.0}"
+        },
+        {
+          "id": "aw_stage1_task1_4430",
+          "image": "887759aa-3a5a-4908-8409-74d04cd4c4c7.png",
+          "target_text": "OK",
+          "reasons": [
+            "target_confirm_word"
+          ],
+          "response": "Low-level thought: The due date and time have been successfully set to October 17th at 9:00 AM. Now, I need to confirm the changes by clicking \"OK.\"\naction: {\"action_type\":\"click\",\"x\":964.5,\"y\":2274.0}"
+        }
+      ],
+      "<MEM_click_focus_input>": [
+        {
+          "id": "aw_stage1_task1_5155",
+          "image": "2024c419-f392-44e8-9351-7bd1a579461c.png",
+          "target_text": "EXTEND SEARCH RADIUS TO 10 MI",
+          "reasons": [
+            "next_type_or_input_target"
+          ],
+          "response": "Low-level thought: The option to extend the search radius to 10 miles is visible on the screen. Clicking this option should adjust the search radius as required.\naction: {\"action_type\":\"click\",\"x\":540.0,\"y\":804.0}"
+        },
+        {
+          "id": "aw_stage1_task1_347",
+          "image": "a228d84c-18a3-4225-8a00-1f17890befdc.png",
+          "target_text": "Search",
+          "reasons": [
+            "next_type_or_input_target"
+          ],
+          "response": "Low-level thought: \"Android Setup\" is still not visible. I will use the search function to locate it more efficiently.\naction: {\"action_type\":\"click\",\"x\":912.0,\"y\":201.0}"
+        },
+        {
+          "id": "aw_stage1_task1_311",
+          "image": "1a0b4b2a-1e5d-4ea1-a828-0c0494df921f.png",
+          "target_text": "android.widget.EditText com.google.android.gms identifierId",
+          "reasons": [
+            "next_type_or_input_target"
+          ],
+          "response": "Low-level thought: To sign in, I need to enter the email or phone number associated with the Google account. I'll start by clicking on the \"Email or phone\" text field to input the credentials.\naction: {\"action_type\":\"click\",\"x\":540.5,\"y\":97"
+        }
+      ]
+    }
+  }
+}

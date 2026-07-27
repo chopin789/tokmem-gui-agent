@@ -1,0 +1,442 @@
+{
+  "num_steps": 7708,
+  "bucket_summary": {
+    "base": {
+      "parse_fail": {
+        "count": 5133,
+        "rate": 0.6659314997405293
+      },
+      "action_type_wrong": {
+        "count": 473,
+        "rate": 0.06136481577581733
+      },
+      "coord_wrong": {
+        "count": 1131,
+        "rate": 0.14673066943435392
+      },
+      "correct": {
+        "count": 971,
+        "rate": 0.12597301504929942
+      }
+    },
+    "tokmem": {
+      "parse_fail": {
+        "count": 249,
+        "rate": 0.03230409963674105
+      },
+      "action_type_wrong": {
+        "count": 2093,
+        "rate": 0.271536066424494
+      },
+      "coord_wrong": {
+        "count": 1976,
+        "rate": 0.25635703165542295
+      },
+      "correct": {
+        "count": 3390,
+        "rate": 0.439802802283342
+      }
+    },
+    "lora": {
+      "parse_fail": {
+        "count": 10,
+        "rate": 0.0012973533990659055
+      },
+      "action_type_wrong": {
+        "count": 1899,
+        "rate": 0.24636741048261546
+      },
+      "coord_wrong": {
+        "count": 1408,
+        "rate": 0.1826673585884795
+      },
+      "correct": {
+        "count": 4391,
+        "rate": 0.5696678775298392
+      }
+    }
+  },
+  "base_parsefail_to_tokmem": {
+    "total": 5133,
+    "counts": {
+      "parse_fail": 246,
+      "action_type_wrong": 1531,
+      "correct": 1999,
+      "coord_wrong": 1357
+    },
+    "unlock_count": 4887,
+    "unlock_rate": 0.9520748100526009,
+    "direct_fix_count": 1999,
+    "direct_fix_rate": 0.389440872783947
+  },
+  "type_coord_gap": {
+    "tokmem": {
+      "type_correct": 5366,
+      "full_correct": 3390,
+      "coord_wrong": 1976,
+      "type_accuracy": 0.6961598339387649,
+      "step_sr": 0.439802802283342,
+      "coord_accuracy_given_type_correct": 0.6317554975773388
+    },
+    "lora": {
+      "type_correct": 5799,
+      "full_correct": 4391,
+      "coord_wrong": 1408,
+      "type_accuracy": 0.7523352361183187,
+      "step_sr": 0.5696678775298392,
+      "coord_accuracy_given_type_correct": 0.7571995171581307
+    }
+  },
+  "gap_decomposition_lora_minus_tokmem": {
+    "lora_minus_tokmem_step_sr": 0.12986507524649715,
+    "excess_tokmem_parse_fail_vs_lora": 0.03100674623767514,
+    "excess_tokmem_action_type_wrong_vs_lora": 0.025168655941878566,
+    "excess_tokmem_coord_wrong_vs_lora": 0.07368967306694343
+  },
+  "per_action_step_sr": {
+    "click": {
+      "base": {
+        "correct": 604,
+        "total": 4598,
+        "step_sr": 0.13136146150500216
+      },
+      "tokmem": {
+        "correct": 2261,
+        "total": 4598,
+        "step_sr": 0.49173553719008267
+      },
+      "lora": {
+        "correct": 2844,
+        "total": 4598,
+        "step_sr": 0.6185297955632884
+      }
+    },
+    "type": {
+      "base": {
+        "correct": 232,
+        "total": 569,
+        "step_sr": 0.4077328646748682
+      },
+      "tokmem": {
+        "correct": 432,
+        "total": 569,
+        "step_sr": 0.7592267135325131
+      },
+      "lora": {
+        "correct": 409,
+        "total": 569,
+        "step_sr": 0.718804920913884
+      }
+    },
+    "scroll": {
+      "base": {
+        "correct": 124,
+        "total": 1138,
+        "step_sr": 0.10896309314586995
+      },
+      "tokmem": {
+        "correct": 558,
+        "total": 1138,
+        "step_sr": 0.4903339191564148
+      },
+      "lora": {
+        "correct": 646,
+        "total": 1138,
+        "step_sr": 0.5676625659050967
+      }
+    },
+    "open_app": {
+      "base": {
+        "correct": 0,
+        "total": 554,
+        "step_sr": 0.0
+      },
+      "tokmem": {
+        "correct": 106,
+        "total": 554,
+        "step_sr": 0.19133574007220217
+      },
+      "lora": {
+        "correct": 300,
+        "total": 554,
+        "step_sr": 0.5415162454873647
+      }
+    },
+    "navigate_back": {
+      "base": {
+        "correct": 11,
+        "total": 315,
+        "step_sr": 0.03492063492063492
+      },
+      "tokmem": {
+        "correct": 30,
+        "total": 315,
+        "step_sr": 0.09523809523809523
+      },
+      "lora": {
+        "correct": 69,
+        "total": 315,
+        "step_sr": 0.21904761904761905
+      }
+    },
+    "long_press": {
+      "base": {
+        "correct": 0,
+        "total": 7,
+        "step_sr": 0.0
+      },
+      "tokmem": {
+        "correct": 0,
+        "total": 7,
+        "step_sr": 0.0
+      },
+      "lora": {
+        "correct": 1,
+        "total": 7,
+        "step_sr": 0.14285714285714285
+      }
+    },
+    "wait": {
+      "base": {
+        "correct": 0,
+        "total": 527,
+        "step_sr": 0.0
+      },
+      "tokmem": {
+        "correct": 3,
+        "total": 527,
+        "step_sr": 0.0056925996204933585
+      },
+      "lora": {
+        "correct": 122,
+        "total": 527,
+        "step_sr": 0.2314990512333966
+      }
+    }
+  },
+  "tokmem_routing_confusion_matrix": {
+    "click": {
+      "click": 3973,
+      "type": 370,
+      "scroll": 145,
+      "open_app": 25,
+      "navigate_back": 25,
+      "long_press": 56,
+      "wait": 4
+    },
+    "type": {
+      "click": 51,
+      "type": 514,
+      "scroll": 1,
+      "open_app": 0,
+      "navigate_back": 0,
+      "long_press": 3,
+      "wait": 0
+    },
+    "scroll": {
+      "click": 469,
+      "type": 6,
+      "scroll": 651,
+      "open_app": 0,
+      "navigate_back": 12,
+      "long_press": 0,
+      "wait": 0
+    },
+    "open_app": {
+      "click": 243,
+      "type": 27,
+      "scroll": 18,
+      "open_app": 258,
+      "navigate_back": 8,
+      "long_press": 0,
+      "wait": 0
+    },
+    "navigate_back": {
+      "click": 227,
+      "type": 8,
+      "scroll": 18,
+      "open_app": 21,
+      "navigate_back": 40,
+      "long_press": 0,
+      "wait": 1
+    },
+    "long_press": {
+      "click": 6,
+      "type": 0,
+      "scroll": 0,
+      "open_app": 0,
+      "navigate_back": 0,
+      "long_press": 1,
+      "wait": 0
+    },
+    "wait": {
+      "click": 308,
+      "type": 34,
+      "scroll": 44,
+      "open_app": 29,
+      "navigate_back": 62,
+      "long_press": 5,
+      "wait": 45
+    }
+  },
+  "tokmem_routing_errors": {
+    "click": {
+      "total": 4598,
+      "correct": 3973,
+      "wrong": 625,
+      "route_accuracy": 0.8640713353632014,
+      "route_error_rate": 0.13592866463679862,
+      "top_wrong": [
+        {
+          "pred_route": "type",
+          "count": 370,
+          "rate": 0.08046976946498477
+        },
+        {
+          "pred_route": "scroll",
+          "count": 145,
+          "rate": 0.03153545019573728
+        },
+        {
+          "pred_route": "long_press",
+          "count": 56,
+          "rate": 0.012179208351457155
+        }
+      ]
+    },
+    "type": {
+      "total": 569,
+      "correct": 514,
+      "wrong": 55,
+      "route_accuracy": 0.9033391915641477,
+      "route_error_rate": 0.09666080843585237,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 51,
+          "rate": 0.08963093145869948
+        },
+        {
+          "pred_route": "long_press",
+          "count": 3,
+          "rate": 0.005272407732864675
+        },
+        {
+          "pred_route": "scroll",
+          "count": 1,
+          "rate": 0.0017574692442882249
+        }
+      ]
+    },
+    "scroll": {
+      "total": 1138,
+      "correct": 651,
+      "wrong": 487,
+      "route_accuracy": 0.5720562390158173,
+      "route_error_rate": 0.4279437609841828,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 469,
+          "rate": 0.4121265377855888
+        },
+        {
+          "pred_route": "navigate_back",
+          "count": 12,
+          "rate": 0.01054481546572935
+        },
+        {
+          "pred_route": "type",
+          "count": 6,
+          "rate": 0.005272407732864675
+        }
+      ]
+    },
+    "open_app": {
+      "total": 554,
+      "correct": 258,
+      "wrong": 296,
+      "route_accuracy": 0.4657039711191336,
+      "route_error_rate": 0.5342960288808665,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 243,
+          "rate": 0.43862815884476536
+        },
+        {
+          "pred_route": "type",
+          "count": 27,
+          "rate": 0.048736462093862815
+        },
+        {
+          "pred_route": "scroll",
+          "count": 18,
+          "rate": 0.032490974729241874
+        }
+      ]
+    },
+    "navigate_back": {
+      "total": 315,
+      "correct": 40,
+      "wrong": 275,
+      "route_accuracy": 0.12698412698412698,
+      "route_error_rate": 0.873015873015873,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 227,
+          "rate": 0.7206349206349206
+        },
+        {
+          "pred_route": "open_app",
+          "count": 21,
+          "rate": 0.06666666666666667
+        },
+        {
+          "pred_route": "scroll",
+          "count": 18,
+          "rate": 0.05714285714285714
+        }
+      ]
+    },
+    "long_press": {
+      "total": 7,
+      "correct": 1,
+      "wrong": 6,
+      "route_accuracy": 0.14285714285714285,
+      "route_error_rate": 0.8571428571428571,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 6,
+          "rate": 0.8571428571428571
+        }
+      ]
+    },
+    "wait": {
+      "total": 527,
+      "correct": 45,
+      "wrong": 482,
+      "route_accuracy": 0.08538899430740038,
+      "route_error_rate": 0.9146110056925996,
+      "top_wrong": [
+        {
+          "pred_route": "click",
+          "count": 308,
+          "rate": 0.5844402277039848
+        },
+        {
+          "pred_route": "navigate_back",
+          "count": 62,
+          "rate": 0.11764705882352941
+        },
+        {
+          "pred_route": "scroll",
+          "count": 44,
+          "rate": 0.08349146110056926
+        }
+      ]
+    }
+  }
+}

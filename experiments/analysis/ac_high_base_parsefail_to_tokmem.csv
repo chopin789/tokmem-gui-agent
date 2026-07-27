@@ -1,0 +1,5 @@
+base_bucket,tokmem_bucket,count,rate_within_base_parse_fail,percent
+parse_fail,parse_fail,246,0.04792518994739918,4.79%
+parse_fail,action_type_wrong,1531,0.29826612117669976,29.83%
+parse_fail,coord_wrong,1357,0.26436781609195403,26.44%
+parse_fail,correct,1999,0.389440872783947,38.94%

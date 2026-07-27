@@ -1,0 +1,54 @@
+{
+  "lora_success_task_ids": [
+    "网易云音乐/type3/0",
+    "酷狗音乐/type2/0",
+    "饿了么/type4/0"
+  ],
+  "base_failure_sample_ids": [
+    "多邻国/type1/0",
+    "bilibili/type3/0",
+    "爱奇艺/type1/0"
+  ],
+  "lora_failure_sample_ids": [
+    "淘宝/type2/0",
+    "携程/type6/0",
+    "小红书/type3/0"
+  ],
+  "failure_categories": {
+    "多邻国/type1/0": {
+      "mode": "base",
+      "category": "action type 错（该 swipe 却 click）",
+      "reason": "第 1 步执行 wait 后无状态变化；该状态需要的动作类型或参数与预测不匹配。"
+    },
+    "bilibili/type3/0": {
+      "mode": "base",
+      "category": "done 时机错误",
+      "reason": "连续重复动作达到阈值后停止，最后状态 START 未到 DONE。"
+    },
+    "爱奇艺/type1/0": {
+      "mode": "base",
+      "category": "action type 错（该 swipe 却 click）",
+      "reason": "第 1 步执行 wait 后无状态变化；该状态需要的动作类型或参数与预测不匹配。"
+    },
+    "淘宝/type2/0": {
+      "mode": "lora",
+      "category": "done 时机错误",
+      "reason": "连续重复动作达到阈值后停止，最后状态 START 未到 DONE。"
+    },
+    "携程/type6/0": {
+      "mode": "lora",
+      "category": "坐标偏移（点错位置）",
+      "reason": "第 1 步 click {'position_x': 258, 'position_y': 419} 后仍停在 START；坐标未命中当前 FSM 的可转移 bbox。"
+    },
+    "小红书/type3/0": {
+      "mode": "lora",
+      "category": "坐标偏移（点错位置）",
+      "reason": "第 1 步 click {'position_x': 966, 'position_y': 456} 后仍停在 START；坐标未命中当前 FSM 的可转移 bbox。"
+    }
+  },
+  "category_counts": {
+    "action type 错（该 swipe 却 click）": 2,
+    "done 时机错误": 2,
+    "坐标偏移（点错位置）": 2
+  }
+}

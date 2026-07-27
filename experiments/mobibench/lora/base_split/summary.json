@@ -1,0 +1,9 @@
+{
+  "num_tasks": 156,
+  "successes": 3,
+  "success_rate": 0.019230769230769232,
+  "average_steps": 6.0,
+  "average_op_times": 5.288461538461538,
+  "state_matching_rate": 0.036743333055833056,
+  "average_state_score": 3.6743333055833056
+}

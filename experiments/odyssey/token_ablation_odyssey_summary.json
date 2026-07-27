@@ -1,0 +1,230 @@
+{
+  "flat12_oracle": {
+    "info": {
+      "AMS": 36.81,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 77.77,
+      "parse_valid_rate": 99.92,
+      "text_acc": 63.19,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.9013414106447425,
+        "exact_acc": 0.36088273474686283
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.061224489795918366,
+        "exact_acc": 0.061224489795918366
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.65625,
+        "exact_acc": 0.03125
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 1.0,
+        "exact_acc": 1.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.8405797101449275,
+        "exact_acc": 0.6173913043478261
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.9629629629629629,
+        "exact_acc": 0.6319444444444444
+      }
+    },
+    "predictions": "experiments/odyssey/flat12/task_split_oracle/predictions.json",
+    "results": "experiments/odyssey/flat12/task_split_oracle/results.json"
+  },
+  "flat12_logit": {
+    "info": {
+      "AMS": 29.3,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 59.12,
+      "parse_valid_rate": 100.0,
+      "text_acc": 60.65,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.7524881003894418,
+        "exact_acc": 0.34314149718736475
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.04591836734693878,
+        "exact_acc": 0.04591836734693878
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.28125,
+        "exact_acc": 0.0
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.005797101449275362,
+        "exact_acc": 0.002898550724637681
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.9027777777777778,
+        "exact_acc": 0.6064814814814815
+      }
+    },
+    "predictions": "experiments/odyssey/flat12/task_split_logit/predictions.json",
+    "results": "experiments/odyssey/flat12/task_split_logit/results.json"
+  },
+  "bank12_oracle": {
+    "info": {
+      "AMS": 35.76,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 78.68,
+      "parse_valid_rate": 99.89,
+      "text_acc": 67.59,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.9013414106447425,
+        "exact_acc": 0.3366508005192557
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.08163265306122448,
+        "exact_acc": 0.08163265306122448
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.6875,
+        "exact_acc": 0.0
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.9101449275362319,
+        "exact_acc": 0.6202898550724638
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.9837962962962963,
+        "exact_acc": 0.6759259259259259
+      }
+    },
+    "predictions": "experiments/odyssey/bank12/task_split_oracle/predictions.json",
+    "results": "experiments/odyssey/bank12/task_split_oracle/results.json"
+  },
+  "bank12_logit": {
+    "info": {
+      "AMS": 23.66,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 52.63,
+      "parse_valid_rate": 100.0,
+      "text_acc": 64.58,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.6330592816962354,
+        "exact_acc": 0.23539593249675464
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.07653061224489796,
+        "exact_acc": 0.07653061224489796
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.28125,
+        "exact_acc": 0.0
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.06376811594202898,
+        "exact_acc": 0.06376811594202898
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.9351851851851852,
+        "exact_acc": 0.6458333333333334
+      }
+    },
+    "predictions": "experiments/odyssey/bank12/task_split_logit/predictions.json",
+    "results": "experiments/odyssey/bank12/task_split_logit/results.json"
+  }
+}

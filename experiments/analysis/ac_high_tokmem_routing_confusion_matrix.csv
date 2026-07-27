@@ -1,0 +1,8 @@
+gold_action_type,click,type,scroll,open_app,navigate_back,long_press,wait
+click,3973,370,145,25,25,56,4
+type,51,514,1,0,0,3,0
+scroll,469,6,651,0,12,0,0
+open_app,243,27,18,258,8,0,0
+navigate_back,227,8,18,21,40,0,1
+long_press,6,0,0,0,0,1,0
+wait,308,34,44,29,62,5,45

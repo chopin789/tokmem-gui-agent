@@ -1,0 +1,459 @@
+{
+  "model_path": "/gemini/space/private/xb/model/Qwen3-VL-4B-Instruct",
+  "checkpoint_dir": "/gemini/space/private/xb/gui-agent/experiments/tokmem/checkpoint",
+  "fresh_token_ids": [
+    151669,
+    151670,
+    151671,
+    151672,
+    151673,
+    151674,
+    151675
+  ],
+  "loaded_token_ids": [
+    151669,
+    151670,
+    151671,
+    151672,
+    151673,
+    151674,
+    151675
+  ],
+  "embedding_report": [
+    {
+      "token": "<MEM_click>",
+      "token_id": 151669,
+      "fresh_norm": 0.3611220717430115,
+      "trained_norm": 1.7407026290893555,
+      "max_abs_delta_from_fresh": 0.099212646484375,
+      "mean_abs_delta_from_fresh": 0.027323463931679726,
+      "first_8_trained_values": [
+        0.061523,
+        0.039551,
+        0.048096,
+        0.026367,
+        -0.043945,
+        -0.026611,
+        -0.028809,
+        0.038086
+      ]
+    },
+    {
+      "token": "<MEM_type>",
+      "token_id": 151670,
+      "fresh_norm": 0.36112210154533386,
+      "trained_norm": 1.6722227334976196,
+      "max_abs_delta_from_fresh": 0.0937957763671875,
+      "mean_abs_delta_from_fresh": 0.0261952243745327,
+      "first_8_trained_values": [
+        0.035889,
+        0.029419,
+        0.025879,
+        -0.012939,
+        -0.03125,
+        -0.008362,
+        -0.0271,
+        0.025024
+      ]
+    },
+    {
+      "token": "<MEM_scroll>",
+      "token_id": 151671,
+      "fresh_norm": 0.3582587242126465,
+      "trained_norm": 1.8503230810165405,
+      "max_abs_delta_from_fresh": 0.11704254150390625,
+      "mean_abs_delta_from_fresh": 0.029031384736299515,
+      "first_8_trained_values": [
+        0.021729,
+        0.05835,
+        0.041504,
+        0.030518,
+        -0.022949,
+        -0.013123,
+        -0.066406,
+        0.00296
+      ]
+    },
+    {
+      "token": "<MEM_open_app>",
+      "token_id": 151672,
+      "fresh_norm": 0.35825878381729126,
+      "trained_norm": 1.9466277360916138,
+      "max_abs_delta_from_fresh": 0.116851806640625,
+      "mean_abs_delta_from_fresh": 0.03085762821137905,
+      "first_8_trained_values": [
+        0.031494,
+        0.047363,
+        -0.002136,
+        0.046387,
+        0.020752,
+        -0.004395,
+        0.014221,
+        0.007416
+      ]
+    },
+    {
+      "token": "<MEM_navigate_back>",
+      "token_id": 151673,
+      "fresh_norm": 0.35825905203819275,
+      "trained_norm": 1.6742057800292969,
+      "max_abs_delta_from_fresh": 0.13226318359375,
+      "mean_abs_delta_from_fresh": 0.025820687413215637,
+      "first_8_trained_values": [
+        0.013123,
+        0.039795,
+        0.008179,
+        -0.007599,
+        0.035156,
+        -0.025635,
+        -0.00325,
+        0.0047
+      ]
+    },
+    {
+      "token": "<MEM_long_press>",
+      "token_id": 151674,
+      "fresh_norm": 0.35825905203819275,
+      "trained_norm": 2.085264205932617,
+      "max_abs_delta_from_fresh": 0.133636474609375,
+      "mean_abs_delta_from_fresh": 0.03251386806368828,
+      "first_8_trained_values": [
+        -0.019653,
+        0.005432,
+        -0.014038,
+        0.043945,
+        0.033691,
+        -0.034912,
+        -0.062988,
+        0.00046
+      ]
+    },
+    {
+      "token": "<MEM_wait>",
+      "token_id": 151675,
+      "fresh_norm": 0.35825878381729126,
+      "trained_norm": 1.7627531290054321,
+      "max_abs_delta_from_fresh": 0.1021881103515625,
+      "mean_abs_delta_from_fresh": 0.027883077040314674,
+      "first_8_trained_values": [
+        -0.010376,
+        0.035645,
+        0.00354,
+        0.032227,
+        0.058838,
+        0.0177,
+        -0.018188,
+        0.026611
+      ]
+    }
+  ],
+  "odyssey_first5": [
+    {
+      "episode_id": "9559278787293973",
+      "step": 0,
+      "screenshot": "9559278787293973_0.png",
+      "gold": "CLICK: (148, 391)",
+      "first_10_ids": [
+        1311,
+        25,
+        5212,
+        1311,
+        1819,
+        3252,
+        3678,
+        2198,
+        87,
+        788
+      ],
+      "first_10_tokens": [
+        "action",
+        ":",
+        "Ġ{\"",
+        "action",
+        "_type",
+        "\":\"",
+        "click",
+        "\",\"",
+        "x",
+        "\":"
+      ],
+      "decoded": "action: {\"action_type\":\"click\",\"x\":146, \"y\":394}<|im_end|>"
+    },
+    {
+      "episode_id": "9559278787293973",
+      "step": 1,
+      "screenshot": "9559278787293973_1.png",
+      "gold": "CLICK: (296, 369)",
+      "first_10_ids": [
+        1311,
+        25,
+        5212,
+        1311,
+        1819,
+        3252,
+        3678,
+        2198,
+        87,
+        788
+      ],
+      "first_10_tokens": [
+        "action",
+        ":",
+        "Ġ{\"",
+        "action",
+        "_type",
+        "\":\"",
+        "click",
+        "\",\"",
+        "x",
+        "\":"
+      ],
+      "decoded": "action: {\"action_type\":\"click\",\"x\":499, 940}<|im_end|>"
+    },
+    {
+      "episode_id": "9559278787293973",
+      "step": 2,
+      "screenshot": "9559278787293973_2.png",
+      "gold": "TYPE: fitness class",
+      "first_10_ids": [
+        1311,
+        25,
+        5212,
+        1311,
+        1819,
+        3252,
+        1313,
+        2198,
+        87,
+        788
+      ],
+      "first_10_tokens": [
+        "action",
+        ":",
+        "Ġ{\"",
+        "action",
+        "_type",
+        "\":\"",
+        "type",
+        "\",\"",
+        "x",
+        "\":"
+      ],
+      "decoded": "action: {\"action_type\":\"type\",\"x\":499,\"y\":74}<|im_end|>"
+    },
+    {
+      "episode_id": "9559278787293973",
+      "step": 3,
+      "screenshot": "9559278787293973_3.png",
+      "gold": "CLICK: (254, 143)",
+      "first_10_ids": [
+        1311,
+        25,
+        5212,
+        1311,
+        1819,
+        3252,
+        3678,
+        2198,
+        87,
+        788
+      ],
+      "first_10_tokens": [
+        "action",
+        ":",
+        "Ġ{\"",
+        "action",
+        "_type",
+        "\":\"",
+        "click",
+        "\",\"",
+        "x",
+        "\":"
+      ],
+      "decoded": "action: {\"action_type\":\"click\",\"x\":499,135}<|im_end|>"
+    },
+    {
+      "episode_id": "9559278787293973",
+      "step": 4,
+      "screenshot": "9559278787293973_4.png",
+      "gold": "SCROLL: UP",
+      "first_10_ids": [
+        1311,
+        25,
+        5212,
+        1311,
+        1819,
+        3252,
+        3678,
+        2198,
+        87,
+        788
+      ],
+      "first_10_tokens": [
+        "action",
+        ":",
+        "Ġ{\"",
+        "action",
+        "_type",
+        "\":\"",
+        "click",
+        "\",\"",
+        "x",
+        "\":"
+      ],
+      "decoded": "action: {\"action_type\":\"click\",\"x\":285,732}<|im_end|>"
+    }
+  ],
+  "ac_high_first5": [
+    {
+      "index": 0,
+      "question_id": 19,
+      "image": "android_control/screenshots/episode_140_screenshot_0.png",
+      "first_10_ids": [
+        151672,
+        24187,
+        11591,
+        3381,
+        25,
+        2014,
+        4332,
+        279,
+        2311,
+        448
+      ],
+      "first_10_tokens": [
+        "<MEM_open_app>",
+        "Low",
+        "-level",
+        "Ġthought",
+        ":",
+        "ĠTo",
+        "Ġshare",
+        "Ġthe",
+        "Ġbook",
+        "Ġwith"
+      ],
+      "decoded": "<MEM_open_app>Low-level thought: To share the book with Natalie Larson, I need to access the sharing options within the PocketBook app.\naction: {\"action\": \"click\", \"target\": \"share_button\"}<|im_end|>"
+    },
+    {
+      "index": 1,
+      "question_id": 20,
+      "image": "android_control/screenshots/episode_140_screenshot_1.png",
+      "first_10_ids": [
+        151669,
+        24187,
+        11591,
+        3381,
+        25,
+        9189,
+        389,
+        279,
+        2311,
+        3421
+      ],
+      "first_10_tokens": [
+        "<MEM_click>",
+        "Low",
+        "-level",
+        "Ġthought",
+        ":",
+        "ĠClick",
+        "Ġon",
+        "Ġthe",
+        "Ġbook",
+        "Ġcover"
+      ],
+      "decoded": "<MEM_click>Low-level thought: Click on the book cover \"The Queen's Gambit\" to open its details.\naction: {\"action_type\": \"click\", \"x\": 200, \"y\": 280}<|im_end|>"
+    },
+    {
+      "index": 2,
+      "question_id": 21,
+      "image": "android_control/screenshots/episode_140_screenshot_2.png",
+      "first_10_ids": [
+        151669,
+        24187,
+        11591,
+        3381,
+        25,
+        9189,
+        279,
+        2326,
+        80902,
+        5022
+      ],
+      "first_10_tokens": [
+        "<MEM_click>",
+        "Low",
+        "-level",
+        "Ġthought",
+        ":",
+        "ĠClick",
+        "Ġthe",
+        "Ġthree",
+        "-dot",
+        "Ġmenu"
+      ],
+      "decoded": "<MEM_click>Low-level thought: Click the three-dot menu icon to access more options for sharing the book.\naction: {\"action_type\": \"click\", \"x\": 1027.5, \"y\": 209.0}<|im_end|>"
+    },
+    {
+      "index": 3,
+      "question_id": 22,
+      "image": "android_control/screenshots/episode_140_screenshot_3.png",
+      "first_10_ids": [
+        151669,
+        24187,
+        11591,
+        3381,
+        25,
+        9189,
+        389,
+        279,
+        364,
+        12115
+      ],
+      "first_10_tokens": [
+        "<MEM_click>",
+        "Low",
+        "-level",
+        "Ġthought",
+        ":",
+        "ĠClick",
+        "Ġon",
+        "Ġthe",
+        "Ġ'",
+        "Share"
+      ],
+      "decoded": "<MEM_click>Low-level thought: Click on the 'Share' option in the pop-up menu to initiate sharing the book.\naction: {\"action_type\": \"click\", \"x\": 844.0, \"y\": 231.0}<|im_end|>"
+    },
+    {
+      "index": 4,
+      "question_id": 23,
+      "image": "android_control/screenshots/episode_140_screenshot_4.png",
+      "first_10_ids": [
+        151669,
+        24187,
+        11591,
+        3381,
+        25,
+        9189,
+        389,
+        279,
+        364,
+        32457
+      ],
+      "first_10_tokens": [
+        "<MEM_click>",
+        "Low",
+        "-level",
+        "Ġthought",
+        ":",
+        "ĠClick",
+        "Ġon",
+        "Ġthe",
+        "Ġ'",
+        "Drive"
+      ],
+      "decoded": "<MEM_click>Low-level thought: Click on the 'Drive' option in the share menu to share the book with Natalie Larson via her Gmail address.\naction: {\"action_type\": \"click\", \"x\": 885.5, \"y\": 357.0}<|im_end|>"
+    }
+  ]
+}

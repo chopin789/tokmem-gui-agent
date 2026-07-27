@@ -1,0 +1,4 @@
+task_id,app,task_type,instruction,success,steps,op_times,state_score,state_matching_rate,final_label,time_sec,error
+QQ/type1/0,QQ,type1,给 xmy 发送一条消息，内容为：你好,False,4,3,0.0,0.0,START,10.966780662536621,
+QQ/type2/0,QQ,type2,在 SJTU正版软件授权交流群 的聊天记录中查找与 vpn 相关的文件,False,5,4,10.0,0.1,input1,2.5861332416534424,
+QQ/type3/0,QQ,type3,打开QQ，查看空间动态,False,4,3,0.0,0.0,START,2.588662624359131,

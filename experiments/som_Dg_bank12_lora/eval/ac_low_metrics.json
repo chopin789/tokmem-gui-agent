@@ -1,0 +1,45 @@
+{
+  "split": "ac_low",
+  "mode": "bank12_lora",
+  "n": 7651,
+  "Step_SR": 70.37,
+  "Type_SR": 83.3,
+  "parse": 99.97,
+  "elem_n": 4548,
+  "sel_acc_given_type": 82.78,
+  "sel_acc_overall": 81.38,
+  "clean_n": 3037,
+  "clean_Step_SR": 94.14,
+  "clean_sel_given_type": 96.07,
+  "fam_route_acc": 83.99,
+  "per_action": {
+    "open_app": {
+      "total": 554,
+      "SR": 72.9
+    },
+    "click": {
+      "total": 4542,
+      "SR": 81.4
+    },
+    "wait": {
+      "total": 527,
+      "SR": 0.2
+    },
+    "scroll": {
+      "total": 1138,
+      "SR": 85.6
+    },
+    "input_text": {
+      "total": 569,
+      "SR": 0.0
+    },
+    "navigate_back": {
+      "total": 315,
+      "SR": 96.5
+    },
+    "long_press": {
+      "total": 6,
+      "SR": 50.0
+    }
+  }
+}

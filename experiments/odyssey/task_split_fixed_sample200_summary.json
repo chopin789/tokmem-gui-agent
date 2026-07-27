@@ -1,0 +1,173 @@
+{
+  "base": {
+    "info": {
+      "AMS": 39.94,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 70.04,
+      "parse_valid_rate": 99.86,
+      "text_acc": 60.19,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.9281696235395932,
+        "exact_acc": 0.5084379056685417
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.05612244897959184,
+        "exact_acc": 0.05612244897959184
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.5625,
+        "exact_acc": 0.1875
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.8611111111111112,
+        "exact_acc": 0.6018518518518519
+      }
+    },
+    "predictions": "experiments/odyssey/base/task_split_fixed/predictions.json",
+    "results": "experiments/odyssey/base/task_split_fixed/results.json"
+  },
+  "lora": {
+    "info": {
+      "AMS": 11.2,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 59.81,
+      "parse_valid_rate": 100.0,
+      "text_acc": 23.61,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.7862397230636088,
+        "exact_acc": 0.1038511466897447
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.29081632653061223,
+        "exact_acc": 0.29081632653061223
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.09375,
+        "exact_acc": 0.0
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.028985507246376812,
+        "exact_acc": 0.02318840579710145
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.6643518518518519,
+        "exact_acc": 0.2361111111111111
+      }
+    },
+    "predictions": "experiments/odyssey/lora/task_split_fixed/predictions.json",
+    "results": "experiments/odyssey/lora/task_split_fixed/results.json"
+  },
+  "tokmem": {
+    "info": {
+      "AMS": 39.94,
+      "SR": 0.0,
+      "episode_success": 0,
+      "episode_total": 200,
+      "total": 3635,
+      "action_type_acc": 69.99,
+      "parse_valid_rate": 99.86,
+      "text_acc": 60.19,
+      "text_total": 432
+    },
+    "per_action": {
+      "CLICK": {
+        "count": 2311,
+        "type_acc": 0.9281696235395932,
+        "exact_acc": 0.508870618779749
+      },
+      "COMPLETE": {
+        "count": 196,
+        "type_acc": 0.05102040816326531,
+        "exact_acc": 0.05102040816326531
+      },
+      "IMPOSSIBLE": {
+        "count": 4,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "LONG_PRESS": {
+        "count": 32,
+        "type_acc": 0.5625,
+        "exact_acc": 0.1875
+      },
+      "PRESS_BACK": {
+        "count": 5,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "PRESS_HOME": {
+        "count": 310,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "SCROLL": {
+        "count": 345,
+        "type_acc": 0.0,
+        "exact_acc": 0.0
+      },
+      "TYPE": {
+        "count": 432,
+        "type_acc": 0.8587962962962963,
+        "exact_acc": 0.6018518518518519
+      }
+    },
+    "predictions": "experiments/odyssey/tokmem/task_split_fixed/predictions.json",
+    "results": "experiments/odyssey/tokmem/task_split_fixed/results.json"
+  }
+}

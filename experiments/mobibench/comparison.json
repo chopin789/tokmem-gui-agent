@@ -1,0 +1,32 @@
+[
+  {
+    "model": "base",
+    "tasks": 156,
+    "successes": 0,
+    "success_rate": 0.0,
+    "average_steps": 4.801282051282051,
+    "average_op_times": 3.967948717948718,
+    "state_matching_rate": 0.009015450361604208,
+    "average_state_score": 0.9015450361604207
+  },
+  {
+    "model": "lora",
+    "tasks": 156,
+    "successes": 3,
+    "success_rate": 0.019230769230769232,
+    "average_steps": 6.0,
+    "average_op_times": 5.288461538461538,
+    "state_matching_rate": 0.036743333055833056,
+    "average_state_score": 3.6743333055833056
+  },
+  {
+    "model": "tokmem",
+    "tasks": 156,
+    "successes": 0,
+    "success_rate": 0.0,
+    "average_steps": 5.051282051282051,
+    "average_op_times": 4.410256410256411,
+    "state_matching_rate": 0.006463675213675213,
+    "average_state_score": 0.6463675213675213
+  }
+]

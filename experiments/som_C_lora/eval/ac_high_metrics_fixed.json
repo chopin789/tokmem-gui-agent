@@ -1,0 +1,42 @@
+{
+  "split": "ac_high",
+  "n": 7651,
+  "Step_SR": 50.97,
+  "Type_SR": 69.0,
+  "parse": 93.05,
+  "elem_n": 4548,
+  "clean_n": 3037,
+  "sel_acc_given_type": 70.6,
+  "sel_acc_overall": 56.18,
+  "clean_Step_SR": 64.67,
+  "per_action": {
+    "open_app": {
+      "total": 554,
+      "SR": 54.3
+    },
+    "click": {
+      "total": 4542,
+      "SR": 56.2
+    },
+    "wait": {
+      "total": 527,
+      "SR": 21.6
+    },
+    "scroll": {
+      "total": 1138,
+      "SR": 52.5
+    },
+    "input_text": {
+      "total": 569,
+      "SR": 47.5
+    },
+    "navigate_back": {
+      "total": 315,
+      "SR": 19.7
+    },
+    "long_press": {
+      "total": 6,
+      "SR": 16.7
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "num_tasks": 39,
+  "successes": 0,
+  "success_rate": 0.0,
+  "average_steps": 4.82051282051282,
+  "average_op_times": 4.0,
+  "state_matching_rate": 0.014316239316239314,
+  "average_state_score": 1.4316239316239314,
+  "by_app": {
+    "高德": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "京东": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "美团": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "淘宝": {
+      "num_tasks": 3,
+      "success_rate": 0.0,
+      "average_steps": 4.666666666666667,
+      "state_matching_rate": 0.0
+    },
+    "网易云音乐": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 4.5,
+      "state_matching_rate": 0.0
+    },
+    "微博": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 4.0,
+      "state_matching_rate": 0.0
+    },
+    "小红书": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "知乎": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "bilibili": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.5,
+      "state_matching_rate": 0.0
+    },
+    "携程": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.5,
+      "state_matching_rate": 0.16666666666666663
+    },
+    "饿了么": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 4.0,
+      "state_matching_rate": 0.0
+    },
+    "同城": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "QQ": {
+      "num_tasks": 1,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.1
+    },
+    "酷狗音乐": {
+      "num_tasks": 3,
+      "success_rate": 0.0,
+      "average_steps": 4.666666666666667,
+      "state_matching_rate": 0.0
+    },
+    "爱奇艺": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 6.0,
+      "state_matching_rate": 0.0625
+    },
+    "抖音": {
+      "num_tasks": 1,
+      "success_rate": 0.0,
+      "average_steps": 5.0,
+      "state_matching_rate": 0.0
+    },
+    "豆包": {
+      "num_tasks": 1,
+      "success_rate": 0.0,
+      "average_steps": 4.0,
+      "state_matching_rate": 0.0
+    },
+    "多邻国": {
+      "num_tasks": 1,
+      "success_rate": 0.0,
+      "average_steps": 6.0,
+      "state_matching_rate": 0.0
+    },
+    "飞书": {
+      "num_tasks": 2,
+      "success_rate": 0.0,
+      "average_steps": 4.5,
+      "state_matching_rate": 0.0
+    },
+    "腾讯会议": {
+      "num_tasks": 3,
+      "success_rate": 0.0,
+      "average_steps": 4.0,
+      "state_matching_rate": 0.0
+    }
+  }
+}

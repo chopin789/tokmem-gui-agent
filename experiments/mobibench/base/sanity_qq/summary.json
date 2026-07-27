@@ -1,0 +1,17 @@
+{
+  "num_tasks": 3,
+  "successes": 0,
+  "success_rate": 0.0,
+  "average_steps": 4.333333333333333,
+  "average_op_times": 3.3333333333333335,
+  "state_matching_rate": 0.03333333333333333,
+  "average_state_score": 3.3333333333333335,
+  "by_app": {
+    "QQ": {
+      "num_tasks": 3,
+      "success_rate": 0.0,
+      "average_steps": 4.333333333333333,
+      "state_matching_rate": 0.03333333333333333
+    }
+  }
+}

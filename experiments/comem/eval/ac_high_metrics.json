@@ -1,0 +1,39 @@
+{
+  "split": "ac_high",
+  "n": 7708,
+  "step_SR": 23.77,
+  "type_SR": 59.37,
+  "parse_valid_rate": 83.71,
+  "samples_with_memory": 7708,
+  "per_action": {
+    "click": {
+      "n": 4598,
+      "SR": 29.1
+    },
+    "long_press": {
+      "n": 7,
+      "SR": 0.0
+    },
+    "navigate_back": {
+      "n": 315,
+      "SR": 6.98
+    },
+    "open_app": {
+      "n": 554,
+      "SR": 0.54
+    },
+    "scroll": {
+      "n": 1138,
+      "SR": 20.56
+    },
+    "type": {
+      "n": 569,
+      "SR": 39.89
+    },
+    "wait": {
+      "n": 527,
+      "SR": 1.52
+    }
+  },
+  "predictions": "/gfs/space/private/xb/gui/gui-agent/experiments/comem/predictions/ac_high_predictions.jsonl"
+}

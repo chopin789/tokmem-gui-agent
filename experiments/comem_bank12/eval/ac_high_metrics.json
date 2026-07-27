@@ -1,0 +1,44 @@
+{
+  "split": "ac_high",
+  "n": 7708,
+  "step_SR": 48.73,
+  "type_SR": 70.2,
+  "parse_valid_rate": 98.91,
+  "family_routing_acc": 71.09,
+  "role_routing_acc": 53.84,
+  "pair_routing_acc": 53.52,
+  "act_emit_rate": 100.0,
+  "coord_acc_within_type": 63.79,
+  "samples_with_memory": 7708,
+  "per_action": {
+    "click": {
+      "n": 4598,
+      "SR": 52.61
+    },
+    "long_press": {
+      "n": 7,
+      "SR": 0.0
+    },
+    "navigate_back": {
+      "n": 315,
+      "SR": 18.73
+    },
+    "open_app": {
+      "n": 554,
+      "SR": 34.84
+    },
+    "scroll": {
+      "n": 1138,
+      "SR": 55.01
+    },
+    "type": {
+      "n": 569,
+      "SR": 78.38
+    },
+    "wait": {
+      "n": 527,
+      "SR": 2.47
+    }
+  },
+  "predictions": "/gfs/space/private/xb/gui/gui-agent/experiments/comem_bank12/predictions/ac_high_predictions.jsonl"
+}

@@ -1,0 +1,43 @@
+{
+  "split": "ac_high",
+  "n": 7708,
+  "step_SR": 46.13,
+  "type_SR": 68.92,
+  "parse_valid_rate": 97.91,
+  "family_routing_acc": 69.24,
+  "role_routing_acc": 49.18,
+  "pair_routing_acc": 48.81,
+  "act_emit_rate": 100.0,
+  "coord_acc_within_type": 60.56,
+  "samples_with_memory": 7708,
+  "per_action": {
+    "click": {
+      "n": 4598,
+      "SR": 48.33
+    },
+    "long_press": {
+      "n": 7,
+      "SR": 14.29
+    },
+    "navigate_back": {
+      "n": 315,
+      "SR": 13.65
+    },
+    "open_app": {
+      "n": 554,
+      "SR": 33.94
+    },
+    "scroll": {
+      "n": 1138,
+      "SR": 57.47
+    },
+    "type": {
+      "n": 569,
+      "SR": 77.5
+    },
+    "wait": {
+      "n": 527,
+      "SR": 1.33
+    }
+  }
+}

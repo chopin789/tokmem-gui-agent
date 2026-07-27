@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="420" viewBox="0 0 1180 420">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:13px;fill:#222}.title{font-size:17px;font-weight:bold}.axis{stroke:#222;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.line{fill:none;stroke-width:2.5}.dot{stroke:white;stroke-width:1.5}</style>
+<text class="title" x="320.0" y="35" text-anchor="middle">AC SOP</text>
+<line class="grid" x1="70" y1="360.0" x2="570" y2="360.0"/>
+<text x="60" y="364.0" text-anchor="end">0</text>
+<line class="grid" x1="70" y1="300.0" x2="570" y2="300.0"/>
+<text x="60" y="304.0" text-anchor="end">9</text>
+<line class="grid" x1="70" y1="240.0" x2="570" y2="240.0"/>
+<text x="60" y="244.0" text-anchor="end">18</text>
+<line class="grid" x1="70" y1="180.0" x2="570" y2="180.0"/>
+<text x="60" y="184.0" text-anchor="end">27</text>
+<line class="grid" x1="70" y1="120.0" x2="570" y2="120.0"/>
+<text x="60" y="124.0" text-anchor="end">36</text>
+<line class="grid" x1="70" y1="60.0" x2="570" y2="60.0"/>
+<text x="60" y="64.0" text-anchor="end">45</text>
+<line class="axis" x1="70" y1="360" x2="570" y2="360"/>
+<line class="axis" x1="70" y1="60" x2="70" y2="360"/>
+<text x="70.0" y="385" text-anchor="middle">1-3</text>
+<text x="236.7" y="385" text-anchor="middle">4-6</text>
+<text x="403.3" y="385" text-anchor="middle">7-10</text>
+<text x="570.0" y="385" text-anchor="middle">11+</text>
+<text x="320.0" y="410" text-anchor="middle">episode length</text>
+<text transform="translate(20,210.0) rotate(-90)" text-anchor="middle">SOP-Progress (%)</text>
+<polyline class="line" stroke="#1f77b4" points="70.0,360.0 236.7,360.0 403.3,360.0 570.0,360.0"/>
+<circle class="dot" cx="70.0" cy="360.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="236.7" cy="360.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="403.3" cy="360.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="570.0" cy="360.0" r="4" fill="#1f77b4"/>
+<polyline class="line" stroke="#2ca02c" points="70.0,153.3 236.7,279.4 403.3,336.8 570.0,339.5"/>
+<circle class="dot" cx="70.0" cy="153.3" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="236.7" cy="279.4" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="403.3" cy="336.8" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="570.0" cy="339.5" r="4" fill="#2ca02c"/>
+<polyline class="line" stroke="#d62728" points="70.0,132.2 236.7,247.5 403.3,317.9 570.0,327.7"/>
+<circle class="dot" cx="70.0" cy="132.2" r="4" fill="#d62728"/>
+<circle class="dot" cx="236.7" cy="247.5" r="4" fill="#d62728"/>
+<circle class="dot" cx="403.3" cy="317.9" r="4" fill="#d62728"/>
+<circle class="dot" cx="570.0" cy="327.7" r="4" fill="#d62728"/>
+<polyline class="line" stroke="#9467bd" points="70.0,92.3 236.7,200.5 403.3,274.6 570.0,300.2"/>
+<circle class="dot" cx="70.0" cy="92.3" r="4" fill="#9467bd"/>
+<circle class="dot" cx="236.7" cy="200.5" r="4" fill="#9467bd"/>
+<circle class="dot" cx="403.3" cy="274.6" r="4" fill="#9467bd"/>
+<circle class="dot" cx="570.0" cy="300.2" r="4" fill="#9467bd"/>
+<line x1="460" y1="72" x2="482" y2="72" stroke="#1f77b4" stroke-width="3"/>
+<text x="488" y="76">base</text>
+<line x1="460" y1="92" x2="482" y2="92" stroke="#2ca02c" stroke-width="3"/>
+<text x="488" y="96">7-token</text>
+<line x1="460" y1="112" x2="482" y2="112" stroke="#d62728" stroke-width="3"/>
+<text x="488" y="116">bank-12</text>
+<line x1="460" y1="132" x2="482" y2="132" stroke="#9467bd" stroke-width="3"/>
+<text x="488" y="136">lora</text>
+<text class="title" x="890.0" y="35" text-anchor="middle">GUI-Odyssey SOP</text>
+<line class="grid" x1="640" y1="360.0" x2="1140" y2="360.0"/>
+<text x="630" y="364.0" text-anchor="end">0</text>
+<line class="grid" x1="640" y1="300.0" x2="1140" y2="300.0"/>
+<text x="630" y="304.0" text-anchor="end">9</text>
+<line class="grid" x1="640" y1="240.0" x2="1140" y2="240.0"/>
+<text x="630" y="244.0" text-anchor="end">18</text>
+<line class="grid" x1="640" y1="180.0" x2="1140" y2="180.0"/>
+<text x="630" y="184.0" text-anchor="end">27</text>
+<line class="grid" x1="640" y1="120.0" x2="1140" y2="120.0"/>
+<text x="630" y="124.0" text-anchor="end">36</text>
+<line class="grid" x1="640" y1="60.0" x2="1140" y2="60.0"/>
+<text x="630" y="64.0" text-anchor="end">45</text>
+<line class="axis" x1="640" y1="360" x2="1140" y2="360"/>
+<line class="axis" x1="640" y1="60" x2="640" y2="360"/>
+<text x="640.0" y="385" text-anchor="middle">1-3</text>
+<text x="806.7" y="385" text-anchor="middle">4-6</text>
+<text x="973.3" y="385" text-anchor="middle">7-10</text>
+<text x="1140.0" y="385" text-anchor="middle">11+</text>
+<text x="890.0" y="410" text-anchor="middle">episode length</text>
+<polyline class="line" stroke="#1f77b4" points="640.0,360.0 806.7,360.0 973.3,274.0 1140.0,312.0"/>
+<circle class="dot" cx="640.0" cy="360.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="806.7" cy="360.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="973.3" cy="274.0" r="4" fill="#1f77b4"/>
+<circle class="dot" cx="1140.0" cy="312.0" r="4" fill="#1f77b4"/>
+<polyline class="line" stroke="#2ca02c" points="640.0,360.0 806.7,360.0 973.3,284.9 1140.0,328.6"/>
+<circle class="dot" cx="640.0" cy="360.0" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="806.7" cy="360.0" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="973.3" cy="284.9" r="4" fill="#2ca02c"/>
+<circle class="dot" cx="1140.0" cy="328.6" r="4" fill="#2ca02c"/>
+<polyline class="line" stroke="#d62728" points="640.0,360.0 806.7,360.0 973.3,279.7 1140.0,329.8"/>
+<circle class="dot" cx="640.0" cy="360.0" r="4" fill="#d62728"/>
+<circle class="dot" cx="806.7" cy="360.0" r="4" fill="#d62728"/>
+<circle class="dot" cx="973.3" cy="279.7" r="4" fill="#d62728"/>
+<circle class="dot" cx="1140.0" cy="329.8" r="4" fill="#d62728"/>
+<polyline class="line" stroke="#9467bd" points="640.0,360.0 806.7,360.0 973.3,334.4 1140.0,349.7"/>
+<circle class="dot" cx="640.0" cy="360.0" r="4" fill="#9467bd"/>
+<circle class="dot" cx="806.7" cy="360.0" r="4" fill="#9467bd"/>
+<circle class="dot" cx="973.3" cy="334.4" r="4" fill="#9467bd"/>
+<circle class="dot" cx="1140.0" cy="349.7" r="4" fill="#9467bd"/>
+<line x1="1030" y1="72" x2="1052" y2="72" stroke="#1f77b4" stroke-width="3"/>
+<text x="1058" y="76">base</text>
+<line x1="1030" y1="92" x2="1052" y2="92" stroke="#2ca02c" stroke-width="3"/>
+<text x="1058" y="96">7-token</text>
+<line x1="1030" y1="112" x2="1052" y2="112" stroke="#d62728" stroke-width="3"/>
+<text x="1058" y="116">bank-12</text>
+<line x1="1030" y1="132" x2="1052" y2="132" stroke="#9467bd" stroke-width="3"/>
+<text x="1058" y="136">lora</text>
+</svg>
