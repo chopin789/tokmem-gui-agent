@@ -1,0 +1,64 @@
+\section{Introduction}
+
+GUI agents increasingly improve an action by generating several alternatives
+and selecting among them. High-resolution visual action models strengthen the
+individual proposals \citep{hong2024cogagent,cheng2024seeclick,gou2025uground,wu2025osatlas};
+memory systems add reusable workflows or past trajectories
+\citep{wang2025awm}; and test-time scaling spends additional inference on
+search or verification \citep{snell2025scaling}. These mechanisms share an
+implicit premise: the candidate bank contains an action worth selecting.
+
+That premise fails in a simple but consequential way. Consider a mobile state
+whose correct action is \textsc{Back}. A frozen policy may produce different
+clicks under null, procedural, episodic, and joint-memory conditions, yet omit
+\textsc{Back} in every draft. A stronger verifier can reorder those clicks but
+cannot recover the missing action. More sampling may eventually repair the
+bank, but it spends model calls without guaranteeing coverage of even the
+small, parameter-free portion of the interface action space.
+
+Candidate support is a stage that precedes candidate verification. Our method,
+\method, first constructs the usual bank of
+memory-conditioned drafts and then closes it under ten globally fixed,
+parameter-free mobile actions: \textsc{Home}, \textsc{Recent}, \textsc{Back}, \textsc{Complete},
+\textsc{Incomplete}, \textsc{Wait}, and four scroll directions. Closure is a
+local symbolic operation; it introduces neither a model call nor a
+benchmark-specific action selector. Generated and closure actions are
+scored through one candidate-conditioned verifier architecture. The matched
+comparison changes the candidates used for both fitting and evaluation while
+holding the training split role, feature families, classifier, and seeds fixed.
+
+Support closure produces a consistent realized gain. On 15,468 states from 935
+fresh GUIOdyssey episodes \citep{lu2025guiodyssey}, the grammar-closed verifier
+improves next-action success from 43.87\% to 48.53\%. The same intervention adds
+2.18 points on AndroidControl-High \citep{li2024androidcontrol} and 7.37 points
+on MobiBench \citep{im2025mobibench}, with positive paired episode-cluster
+intervals for every benchmark and seed. The effect is not confined to repairing
+two historically omitted navigation actions: removing all fresh states where
+\textsc{Home} or \textsc{Recent} succeeds retains a 3.73-point gain, and the
+MobiBench block contains no \textsc{Home} targets.
+
+A frozen cross-bank control sharpens the attribution. Retraining the verifier
+on the closed development bank barely changes its accuracy when evaluation is
+restricted to generated candidates, whereas exposing the closed bank to that
+same fitted verifier recovers most of the matched gain. A generated-only
+verifier does not benefit from grammar rows absent during fitting. Closure and
+candidate-conditioned training therefore form one intervention: the closed
+support must be present when the verifier learns how to rank it.
+
+Closing the cheap action space also changes how additional computation should
+be spent. The three atomic drafts and the fixed grammar form a low-cost bank;
+nine joint-memory drafts remain optional. We train a counterfactual expansion
+value (CEV) predictor from cheap-bank evidence to estimate when those joint
+drafts add unique support. CEV is an efficiency mechanism rather than the
+source of the main accuracy gain: at the prespecified 75\% operating point, it
+recovers nearly all full-bank accuracy with 18--19\% fewer model drafts, while
+simple matched allocation policies remain competitive.
+
+Our contributions are threefold. First, we make candidate-support
+incompleteness measurable in test-time GUI verification and formulate a
+support-before-scoring intervention. Second, we instantiate that intervention
+with a fixed mobile-action grammar and a unified verifier architecture, obtaining
+matched gains across three benchmarks and a frozen cross-bank attribution
+control. Third, we validate the resulting design principle for frozen mobile
+GUI policies and show how zero-decoding closure composes with conditional
+generation of expensive candidates.

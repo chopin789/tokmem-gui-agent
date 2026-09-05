@@ -1,0 +1,124 @@
+\section{Support-Closed Candidate Verification}
+\label{sec:method}
+
+\subsection{Candidate support precedes selection}
+
+Let $\state$ denote a GUI state, including the task instruction, current
+screenshot, and interaction context. A frozen policy produces a finite
+candidate bank $\mathcal{C}(\state)$. The benchmark evaluator supplies a binary
+outcome $y(\state,\action)\in\{0,1\}$ indicating whether action $\action$ is a
+successful next action. We define the bank support
+\begin{equation}
+    \support(\state,\mathcal{C})
+    = \max_{\action\in\mathcal{C}(\state)} y(\state,\action).
+    \label{eq:support}
+\end{equation}
+A verifier $\score(\state,\action)$ selects
+$\hat{\action}=\argmaxop_{\action\in\mathcal{C}(\state)}
+\score(\state,\action)$. Its realized success obeys the elementary bound
+\begin{equation}
+    y(\state,\hat{\action}) \leq \support(\state,\mathcal{C}).
+    \label{eq:support-bound}
+\end{equation}
+Equation~\ref{eq:support-bound} separates two failure modes. A bank can contain
+a successful action that the verifier ranks incorrectly, or it can contain no
+successful action at all. The first calls for better scoring; the second calls
+for changing support.
+
+\subsection{Memory-conditioned generated bank}
+
+The frozen policy is evaluated under three atomic memory conditions: no memory
+$A_0$, procedural memory $A_P$, and episodic memory $A_E$. Their outputs form
+\begin{equation}
+    \atomicbank(\state)=\{A_0(\state),A_P(\state),A_E(\state)\}.
+\end{equation}
+Nine fixed procedural--episodic gain pairs define a $3\times3$ joint lattice
+$\jointbank(\state)=\{J_1(\state),\ldots,J_9(\state)\}$. The full generated
+bank is
+\begin{equation}
+    \genbank(\state)=\atomicbank(\state)\cup\jointbank(\state).
+    \label{eq:generated-bank}
+\end{equation}
+Every member of $\genbank$ is an instantiated output of the same frozen policy;
+the bank contains no oracle-selected draft.
+
+\subsection{Finite primitive closure}
+
+Mobile interfaces expose several useful actions whose syntax is independent of
+screen content. We register the global, parameter-free grammar
+\begin{align}
+\grammar = \{&\mathrm{Home},\mathrm{Recent},\mathrm{Back},
+\mathrm{Complete},\mathrm{Incomplete},\mathrm{Wait},\nonumber\\
+&\mathrm{ScrollUp},\mathrm{ScrollDown},
+\mathrm{ScrollLeft},\mathrm{ScrollRight}\}.
+\label{eq:grammar}
+\end{align}
+The grammar and its serialization rules are fixed across all three mobile
+benchmarks. We append the same ten canonical candidates to every state without
+state-dependent filtering. A benchmark-normalized evaluator adapter supplies
+the cached outcome for each candidate, including cases where the action is not
+accepted in that state. The implementation concatenates the grammar after the
+generated bank and retains any generated copy of the same primitive:
+\begin{equation}
+    \closedbank(\state)
+    = \operatorname{concat}\!\left(\genbank(\state),\grammar\right).
+    \label{eq:closure}
+\end{equation}
+This operation expands the verifier's support without another policy decode.
+It also preserves the original generated actions, so closure never removes a
+candidate that the generated-bank verifier could have selected.
+
+\subsection{One verifier for the closed bank}
+
+A single candidate-conditioned model architecture scores every exposed action in
+$\closedbank$. Its input combines frozen state context, proposal semantics and
+instruction--image interactions, parsed action syntax, UI geometry, and
+candidate identity. Generated and grammar actions follow the same feature path;
+there is no grammar-specific head or post-hoc override. We instantiate
+$\score$ as a class-balanced ExtraTrees classifier
+\citep{geurts2006extremely} with 400 trees, feature fraction $0.05$, and minimum
+leaf size 2.
+
+For the OOF analysis, the load-bearing comparison separately fits two matched verifiers inside
+identical episode-disjoint folds: one over $\genbank$ and one over
+$\closedbank$. Both use the same feature families, classifier, outer folds, and
+random seeds. The fresh GUIOdyssey comparison instead freezes both verifiers on
+the preserved development bank before a one-shot evaluation of the remaining
+official episodes. In either case, the difference measures a closed-bank
+training-and-exposure intervention under a matched scoring family rather than a
+change in backbone or feature pipeline. Because the verifier is
+candidate-conditioned, each bank is fitted on its exposed candidates; the
+comparison is not a frozen-score decomposition of support alone.
+
+\subsection{Conditional joint expansion}
+\label{sec:cev}
+
+Closure also creates a strong cheap bank
+\begin{equation}
+    \cheapbank(\state)=\operatorname{concat}\!\left(\atomicbank(\state),\grammar\right),
+\end{equation}
+which uses three model drafts. The nine joint candidates remain expensive.
+Counterfactual expansion value predicts whether they contain success absent
+from the cheap bank:
+\begin{equation}
+ z_{\mathrm{CEV}}(\state)=
+ \mathbb{1}\!\left[
+ \support(\state,\cheapbank)=0
+ \ \wedge\ 
+ \support(\state,\jointbank)=1
+ \right].
+ \label{eq:cev-target}
+\end{equation}
+The predictor sees only information available before joint generation: atomic
+verifier scores, proposal agreement, action syntax, and UI features. A
+class-balanced 200-tree ExtraTrees model estimates CEV. A threshold
+$\tau_{75}$ is fixed on a disjoint calibration fold to realize a 75\% joint-
+expansion budget; the subscript denotes the budget, not a percentile of the
+score distribution. At test time, each state receives an independent decision
+$\mathbb{1}[\widehat z_{\mathrm{CEV}}(\state)>\tau_{75}]$. If expansion fires,
+the nine joint drafts are appended; otherwise the closed-bank verifier selects
+directly from $\cheapbank$. The CEV label captures unique joint-bank support;
+these labels are computed from cached joint outcomes on source/calibration
+episodes only. The target gate never observes joint candidates or target
+outcomes before making its decision, and the final verifier still determines
+whether an expanded candidate is ranked first.

@@ -1,0 +1,17 @@
+\section{Discussion}
+
+The central design lesson is a decomposition of action selection into support
+and ranking. A memory intervention can change the quality of generated actions,
+but it cannot repair a primitive that every intervention omits. The fixed
+grammar supplies that global structure, while model decoding remains reserved
+for state-dependent proposals. This asymmetry is what lets closure improve the
+zero-joint intercept before any additional generation is considered.
+
+The measured object is offline cached-state next-action selection for frozen
+policies on three mobile benchmarks. Within that scope, the small negative
+change on states without a successful grammar candidate is useful evidence:
+adding candidates is not automatically benign, so the candidate-conditioned
+verifier remains
+part of the intervention rather than a disposable final ranking step. The
+reported model-draft reduction should likewise be read as a language-model
+budget result; grammar candidates still incur parsing and verifier scoring.

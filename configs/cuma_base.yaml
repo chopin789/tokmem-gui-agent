@@ -1,0 +1,27 @@
+method:
+  name: cuma
+  sources: [none, procedural, episodic, composition]
+  source_dim: 768
+  hidden_dim: 256
+  num_heads: 4
+  dropout: 0.1
+  min_joint_gain: 0.25
+
+outcome_order:
+  criteria: [task_or_step_success, action_type_correct, grounding_correct, normalized_log_margin, negative_cost]
+  tolerances: [0.0, 0.0, 0.0, 0.05, 0.01]
+
+loss:
+  sign_weight: 1.0
+  gate_weight: 1.0
+  synergy_weight: 1.0
+  composition_action_weight: 1.0
+
+inference:
+  helpful_threshold: calibrated
+  utility_margin: calibrated
+
+data:
+  intervention_variants: [natural, shuffled, stale, near_miss, adversarial]
+  out_of_fold_splits: 5
+  joint_gain_lattice: [0.25, 0.5, 1.0]

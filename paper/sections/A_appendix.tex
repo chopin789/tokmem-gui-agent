@@ -1,0 +1,132 @@
+\section{Candidate-Bank Details}
+
+\paragraph{Generated candidates.}
+The atomic bank contains outputs from the frozen policy under null,
+procedural-memory, and episodic-memory conditions. The joint bank evaluates a
+fixed $3\times3$ lattice of procedural and episodic gains. Candidate strings are
+parsed into operation type and arguments before evaluation. No candidate is
+chosen by an outcome-aware teacher.
+
+\paragraph{Grammar serialization.}
+The mobile grammar contains ten parameter-free actions. Operation names are
+mapped to a benchmark-neutral canonical form, and the same list is appended
+without state-dependent filtering. Existing generated copies are retained.
+The fixed list is constructed without target-conditioned generation; accepted
+labels are consulted only by the offline evaluator adapter. Grammar candidates
+are counted by the verifier but contribute zero language-model drafts to the
+model-draft budget.
+
+\subsection{Evaluator mapping}
+\label{app:evaluator-mapping}
+
+The generated GUIOdyssey actions are parsed and scored with the preserved
+GUIOdyssey evaluation module, including its element matcher. Parameter-free
+grammar rows use exact benchmark-normalized action-type and direction mappings;
+AndroidControl and MobiBench use
+the same normalized action-dictionary rules. Scroll names describe content
+movement, whereas GUIOdyssey labels encode the opposite finger gesture.
+
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Outcome mapping for the fixed grammar. Android/Mobi aliases are
+    exact normalized \texttt{action\_type} values; scroll additionally requires
+    exact direction. No rule filters candidates before evaluation.}
+    \label{tab:evaluator-mapping}
+    \resizebox{\linewidth}{!}{%
+    \begin{tabular}{lll}
+        \toprule
+        Primitive & GUIOdyssey label & Android/Mobi normalized target \\
+        \midrule
+        Home & \texttt{PRESS\_HOME} & \texttt{home|press\_home|system} \\
+        Recent & \texttt{PRESS\_RECENT} & \texttt{recent|press\_recent|appselect} \\
+        Back & \texttt{PRESS\_BACK} & \texttt{navigate\_back} \\
+        Complete & \texttt{COMPLETE} & \texttt{complete} \\
+        Incomplete & \texttt{IMPOSSIBLE} & \texttt{incomplete|stop} \\
+        Wait & \texttt{WAIT} & \texttt{wait} \\
+        Scroll up & \texttt{SCROLL: DOWN} & \texttt{scroll, up} \\
+        Scroll down & \texttt{SCROLL: UP} & \texttt{scroll, down} \\
+        Scroll left & \texttt{SCROLL: RIGHT} & \texttt{scroll, left} \\
+        Scroll right & \texttt{SCROLL: LEFT} & \texttt{scroll, right} \\
+        \bottomrule
+    \end{tabular}
+    }
+\end{table}
+
+\section{Verifier and CEV Configuration}
+
+The unified verifier architecture is a class-balanced ExtraTrees model with 400
+estimators, feature fraction 0.05, minimum leaf size 2, and seeds 17, 29, and
+43. Features comprise frozen state context, proposal embeddings and their
+instruction/image interactions, parsed operation and argument structure, UI
+geometry, and candidate identity. Hand-designed cross-candidate disagreement
+features are excluded from the frozen configuration.
+
+CEV uses 200 balanced ExtraTrees, feature fraction 0.5, and minimum leaf size 5.
+Its input is restricted to evidence available from the atomic and grammar-
+closed bank. The threshold is fitted on complete calibration episodes to
+realize a 75\% joint-expansion budget and is then applied independently to each
+target state.
+
+\section{Additional Results}
+\label{app:additional-results}
+
+\subsection{Frozen cross-bank attribution}
+
+\input{generated_tables/cross_bank_2x2}
+
+The closed-trained verifier changes generated-bank success by only 0.03--0.30
+points across seeds relative to generated-bank training; two of the three
+episode-cluster intervals cross zero. With that verifier fixed, exposing the
+closed bank adds 4.46--4.54 points, with the conservative interval envelope
+$[3.98,5.07]$. The generated-trained verifier instead changes by
+$-0.38$--$-0.05$ points after grammar candidates are appended, and every
+interval crosses zero. Thus the matched headline gain reflects a closed-bank
+training-and-exposure intervention rather than zero-shot scoring of unseen
+grammar identities.
+
+As an identity-masked check, we refit both verifiers after removing the
+disagreement, source-identity, and primitive-identity columns, leaving a common
+5,885-dimensional state--candidate representation. The four cells are 43.67,
+43.80, 43.96, and 48.38\% in generated-trained/generated-test,
+generated-trained/closed-test, closed-trained/generated-test, and
+closed-trained/closed-test order. The closed-bank effect is $+4.43$ points
+($[3.94,4.98]$ across seed-wise interval bounds), while the
+generated-trained effect is $+0.13$ points and every interval crosses zero.
+The difference-in-differences interaction is $+4.30$ points with envelope
+$[3.79,4.80]$.
+
+\subsection{Fresh GUIOdyssey strata}
+
+The fresh evaluation contains 15,468 states in 935 episodes. The matched gain
+is 4.65 points over all states. It is 14.80 points on the 1,286 states where
+HOME or RECENT is accepted and 3.73 points on the remaining 14,182 states. All
+three seed-wise episode-cluster intervals for the non-HOME/RECENT stratum are
+positive: $[3.15,4.37]$, $[2.96,4.17]$, and $[3.31,4.52]$ points.
+
+\subsection{Per-seed development closure results}
+
+On the preserved 3,635-state GUIOdyssey development bank, the generated-to-
+closed gains are 4.21, 3.80, and 4.26 points for seeds 17, 29, and 43. On
+AndroidControl-High the corresponding gains are 2.15, 2.21, and 2.18 points;
+on the MobiBench extra block they are 7.42, 7.16, and 7.54 points. Every paired
+episode-cluster interval has a positive lower bound.
+
+\subsection{Support diagnostics}
+
+The closed-bank oracle expands substantially on all three preserved banks. On
+the 3,635-state GUIOdyssey bank it rises from 54.83\% to 75.08\% with 736 unique
+rescues. AndroidControl-High rises from 55.10\% to 70.77\% with 1,208 rescues,
+and MobiBench rises from 54.00\% to 67.36\% with 319 rescues. These values
+measure available support, not deployable verifier accuracy.
+
+\enlargethispage{3\baselineskip}
+\section{Reproducibility Checklist}
+
+The fresh comparison freezes two development-trained verifiers before scoring
+the disjoint 935-episode complement; the OOF comparisons keep complete episodes
+inside identical outer folds. All use the same three random seeds. Candidate
+files are checked for exact state-ID coverage before fitting. Every displayed main-table value is generated from a
+named JSON artifact by \texttt{scripts/build\_main\_table.py}; the LaTeX table
+is emitted by the same script. The main figure is generated from those frozen
+artifacts by \texttt{scripts/plot\_main\_story.py}.

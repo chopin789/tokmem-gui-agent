@@ -1,0 +1,20 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Fresh GUIOdyssey 2$\times$2 control crossing the verifier's
+    development bank with the candidates exposed at evaluation. Values are
+    next-action success (\%) over the held-out 935 episodes, mean $\pm$ sample
+    standard deviation across seeds. This table is the deterministic
+    truncation/zero-padding feature-schema control; the stricter common-schema
+    identity-masked replication is reported in Appendix~\ref{app:additional-results}.
+    No target fitting is performed.}
+    \label{tab:cross-bank-control}
+    \begin{tabular}{lcc}
+        \toprule
+        Verifier training bank & Generated test bank & Closed test bank \\
+        \midrule
+        Generated & 43.87 $\pm$ 0.09 & 43.69 $\pm$ 0.23 \\
+        Closed & 44.03 $\pm$ 0.14 & \textbf{48.53 $\pm$ 0.17} \\
+        \bottomrule
+    \end{tabular}
+\end{table}

@@ -1,0 +1,22 @@
+Test-time verification can only improve over the candidates it is given. In
+memory-augmented GUI agents, this condition is often violated: null,
+procedural-memory, episodic-memory, and joint-memory prompts may all omit the
+same simple interface action, leaving a verifier with no correct choice. We
+introduce support-closed candidate verification, which closes the generated
+bank under a small, globally fixed grammar of parameter-free mobile actions
+before scoring. The grammar adds no model decoding, and a single
+candidate-conditioned verifier
+scores generated and closure candidates through the same interface. Across
+three mobile-GUI benchmarks, this intervention improves offline cached-state
+next-action success over a matched generated-bank verifier by 4.65 percentage
+points on a
+fresh 935-episode GUIOdyssey split, 2.18 points on AndroidControl-High, and 7.37
+points on MobiBench. The gain remains 3.73 points after removing every fresh
+GUIOdyssey state for which \textsc{Home} or \textsc{Recent} is a successful
+target. A separate full-split OOF analysis localizes the effect to states where
+the generated bank lacks grammar support. We further use counterfactual
+expansion value to decide when to
+materialize nine expensive joint-memory drafts. At its 75\% operating point,
+this policy reaches near-full-bank accuracy while reducing model drafts by
+18--19\%. These results identify candidate support as a separate control knob
+from verifier quality for frozen mobile GUI policies.

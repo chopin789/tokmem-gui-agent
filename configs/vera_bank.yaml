@@ -1,0 +1,110 @@
+method:
+  name: VERA-Bank-v4
+  expansion: Verification-guided Experience and Rule Arbitration with a Candidate Bank
+  default_candidate: null
+  candidates:
+    atomic: ["0", P, E]
+    joint_gains:
+      - [0.25, 0.25]
+      - [0.25, 0.50]
+      - [0.25, 1.00]
+      - [0.50, 0.25]
+      - [0.50, 0.50]
+      - [0.50, 1.00]
+      - [1.00, 0.25]
+      - [1.00, 0.50]
+      - [1.00, 1.00]
+
+evidence:
+  state_context:
+    - task_clip
+    - screenshot_clip
+    - task_screenshot_interaction
+    - procedural_memory_state
+    - episodic_memory_state
+    - atomic_candidate_drafts
+  candidate_context:
+    - proposal_clip
+    - action_syntax
+    - accessibility_geometry
+    - source_and_gain_identity
+  optional:
+    - cross_candidate_agreement
+    - proposal_task_interaction
+    - proposal_screenshot_interaction
+
+verifier:
+  implementation: sklearn.ensemble.ExtraTreesClassifier
+  shared_across_candidates: true
+  target: exact_action_success
+  class_weight: balanced
+  n_estimators: 400
+  max_features: 0.05
+  min_samples_leaf: 2
+  selection: highest_success_score
+  feature_set: context-candidate
+  candidate_ablation: no-disagreement
+
+prior_transport:
+  enabled: true
+  scope: candidate_log_odds
+  smoothing: 1.0
+  mismatch_statistic: mean_absolute_candidate_logit_offset
+  trigger_threshold: 0.25
+  calibration_unit: complete_episodes
+  behavior_below_threshold: keep_flat_argmax
+  behavior_above_threshold: apply_candidate_prior_offsets_then_argmax
+
+counterfactual_expansion:
+  enabled: true
+  target: joint_oracle_unique_success_over_atomic_oracle
+  gate_inputs:
+    - atomic_verifier_scores
+    - pairwise_atomic_proposal_agreement
+    - atomic_action_syntax
+    - atomic_accessibility_geometry
+  joint_candidate_features_used_by_gate: false
+  implementation: sklearn.ensemble.ExtraTreesClassifier
+  n_estimators: 200
+  max_features: 0.5
+  min_samples_leaf: 5
+  class_weight: balanced
+  calibration_budget: 0.75
+  threshold: calibration_25th_percentile
+  decision_mode: independent_online_threshold
+  below_threshold: execute_atomic_argmax_without_generating_J
+  above_threshold: generate_nine_J_then_select_full_bank_argmax
+
+evaluation:
+  primary_metric: exact_action_success
+  baseline: strongest_fixed_candidate
+  main_protocol: five_fold_episode_disjoint_nested_oof
+  ordered_holdout: [0.60, 0.20, 0.20]
+  seeds: [17, 29, 43]
+
+artifacts:
+  androidcontrol_bank: artifacts/vera/ac_high_candidate_bank_2000.pt
+  androidcontrol_oof: artifacts/vera/r068/ac_no_disagreement_oof/seed{17,29,43}.json
+  androidcontrol_prospective: artifacts/vera/r064/prospective_combined326_results.json
+  odyssey_bank: artifacts/vera/r067/odyssey_full3635.pt
+  odyssey_oof: artifacts/vera/r068/odyssey_full_oof_no_disagreement/seed{17,29,43}.json
+  odyssey_ordered: artifacts/vera/r068/odyssey_full_ordered_ablations/no-disagreement*.json
+  odyssey_evaluator_audit: artifacts/vera/r067/odyssey_evaluator_parity_audit.json
+  multibench_training_bank: artifacts/vera/r068/multibench_train5635.pt
+  frozen_v2_verifier: artifacts/vera/r068/vera_v2_multibench_frozen.joblib
+  frozen_v2_protocol: docs/VERA_V2_FROZEN_PROTOCOL.md
+  mobibench_bank: artifacts/vera/r069/mobibench_base_canonical/candidate_bank.pt
+  mobibench_frozen_no_calibration: artifacts/vera/r069/mobibench_base_canonical/frozen_v2_results.json
+  mobibench_oof_v3: artifacts/vera/r071/mobibench_oof_shift/summary_vs_best_fixed.json
+  mobibench_frozen_v3: artifacts/vera/r071/mobibench_frozen_shift_results.json
+  androidcontrol_oof_v3: artifacts/vera/r071/ac_oof_shift/summary_vs_best_fixed.json
+  odyssey_oof_v3: artifacts/vera/r071/odyssey_oof_shift/summary_vs_best_fixed.json
+  odyssey_training_curve: artifacts/vera/r073/summary_fraction_{0p1,0p25,0p5,0p75,1p0}_vs_best_fixed.json
+  androidcontrol_oof_v4: artifacts/vera/r077/ac_online75_best.json
+  odyssey_oof_v4: artifacts/vera/r077/odyssey_online75_best.json
+  mobibench_oof_v4: artifacts/vera/r077/mobi_online75_best.json
+  frozen_v4_expansion_gate: artifacts/vera/r076/vera_v4_expansion_gate_ac_odyssey.joblib
+  mobibench_frozen_v4: artifacts/vera/r077/mobibench_frozen_online_v4.json
+  frozen_v4_protocol: docs/VERA_V4_FROZEN_PROTOCOL.md
+  final_evidence: artifacts/vera/r077/FINAL_EVIDENCE.json
+  report: docs/VERA_V4_METHOD_REPORT_2026-08-16.md

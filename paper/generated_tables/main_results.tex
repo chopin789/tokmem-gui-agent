@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Matched effectiveness and adaptive-compute results. In block A, the GUIOdyssey row is a frozen dev-200-to-held-out-935 evaluation, while AndroidControl and MobiBench are episode-disjoint OOF evaluations. Block B reports secondary OOF deployment operating points, including the official GUIOdyssey Task split. Rates are mean $\pm$ sample standard deviation across seeds 17/29/43; intervals are the conservative envelope of seed-wise paired episode-cluster intervals.}
+\label{tab:main-results}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\multicolumn{7}{l}{\textbf{A. Grammar-closure effectiveness}} \\
+Dataset / split & States (episodes) & Generated & Closed (ours) & Gain (pp) & \multicolumn{2}{c}{95\% CI envelope} \\
+\midrule
+GUIOdyssey Task (fresh held-out) & 15,468 (935) & $43.87 \pm 0.09$ & $48.53 \pm 0.17$ & $\mathbf{+4.65}$ & \multicolumn{2}{c}{$\left[+3.92,\,+5.37\right]$} \\
+AndroidControl-High (OOF) & 7,708 (1,412) & $50.47 \pm 0.01$ & $52.65 \pm 0.01$ & $\mathbf{+2.18}$ & \multicolumn{2}{c}{$\left[+1.75,\,+2.63\right]$} \\
+MobiBench extra (OOF) & 2,387 (375) & $43.67 \pm 0.36$ & $51.04 \pm 0.31$ & $\mathbf{+7.37}$ & \multicolumn{2}{c}{$\left[+5.97,\,+8.76\right]$} \\
+\midrule
+\multicolumn{7}{l}{\textbf{B. Adaptive-compute operating point}} \\
+Dataset / split & Cheap bank & CEV@75\% & Full bank & CEV--cheap (pp) & Drafts/state & Reduction \\
+\midrule
+GUIOdyssey Task (OOF) & $50.47 \pm 0.07$ & $51.41 \pm 0.12$ & $51.54 \pm 0.14$ & $\mathbf{+0.94}$ & 9.74 & 18.8\% \\
+AndroidControl-High (OOF) & $52.40 \pm 0.03$ & $52.56 \pm 0.01$ & $52.56 \pm 0.02$ & $\mathbf{+0.16}$ & 9.79 & 18.5\% \\
+MobiBench extra (OOF) & $49.13 \pm 0.19$ & $50.66 \pm 0.36$ & $50.82 \pm 0.38$ & $\mathbf{+1.54}$ & 9.71 & 19.1\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

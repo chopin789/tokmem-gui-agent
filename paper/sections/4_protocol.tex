@@ -1,0 +1,52 @@
+\section{Experimental Protocol}
+\label{sec:protocol}
+
+\paragraph{Benchmarks.}
+GUIOdyssey contains cross-application mobile trajectories
+\citep{lu2025guiodyssey}. Our primary effectiveness evaluation trains the two
+matched verifiers on a preserved 200-episode development bank and evaluates
+them once on the remaining 935 official Task episodes, totaling 15,468 states.
+The 200 episode identities are inherited from the preserved development bank;
+the held-out block is exactly the complement within the 1,135-episode Task
+split. No target outcome is used to construct either episode set.
+The full 1,135-episode Task split is used separately for episode-disjoint
+out-of-fold (OOF) mechanism and efficiency analyses. AndroidControl-High
+contributes 7,708 states from 1,412 episodes
+\citep{li2024androidcontrol}. The disjoint MobiBench extra-trajectory block
+contains 2,387 states from 375 episodes \citep{im2025mobibench}.
+
+\paragraph{Evaluation unit and metric.}
+The unit is a cached GUI state paired with the benchmark's accepted next
+actions. Exact action success requires the operation and all evaluated
+arguments to match; coordinate actions use each benchmark's official element
+matching rule. For parameter-free grammar rows, outcomes are computed by exact
+benchmark-normalized action-type and direction mappings; coordinate and text
+actions use the preserved benchmark evaluator (Appendix~\ref{app:evaluator-mapping}). The paper reports realized next-action success, not candidate
+oracle rate. Oracle support appears only as a mechanism diagnostic.
+
+\paragraph{Leakage control and uncertainty.}
+For the OOF mechanism and efficiency analyses, five outer folds keep complete
+episodes disjoint and calibration uses source episodes outside the target fold.
+The fresh GUIOdyssey headline instead freezes both verifiers on the preserved
+200-episode development bank and evaluates once on the remaining 935 official
+episodes. In both protocols, candidate construction, the fixed grammar list,
+serialization, thresholds, and feature fitting never use target-episode
+outcomes. We repeat each comparison with seeds 17, 29, and 43. Uncertainty for
+paired gains is estimated by resampling complete episodes; the main table gives
+the conservative envelope of the three seed-wise 95\% intervals.
+
+\paragraph{Comparisons.}
+The effectiveness block compares the 12-draft generated bank with the
+grammar-closed bank under matched verifiers. Mechanism analyses report
+HOME/RECENT and non-HOME/RECENT strata, grammar-applicable states, states with
+no successful grammar target, and oracle support. A fresh held-out 2$\times$2 control
+also crosses each frozen development-trained verifier with both target banks.
+Closed features are truncated for the generated-trained verifier, and generated
+features receive zero primitive-identity columns for the closed-trained
+verifier; neither operation fits target data. The efficiency block compares
+the cheap bank, full joint expansion, CEV, random expansion, uncertainty,
+generic difficulty, and uniform allocation of joint drafts at matched
+model-draft budgets. The budget counts language-model drafts; grammar
+candidates are zero-decoding but still pass through parsing and verifier
+scoring. Because effectiveness and efficiency use separately matched training
+protocols, values are compared within a block rather than across blocks.

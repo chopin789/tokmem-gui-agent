@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "current_round": 2,
+  "max_rounds": 2,
+  "agent_id": "/root/paper_draft_review",
+  "last_score": 6,
+  "last_score_label": "weak accept",
+  "round1_review_completed": true,
+  "round1_revision_compiled": true,
+  "round2_review_completed": true,
+  "round2_revision_compiled": true,
+  "artifacts": [
+    "artifacts/vera/r088/official_task/prospective/cross_bank_2x2_fresh935.json",
+    "artifacts/vera/r088/official_task/prospective/cross_bank_2x2_identity_masked_fresh935.json"
+  ]
+}

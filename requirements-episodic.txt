@@ -1,0 +1,5 @@
+# Exact API version used by the recovered Qwen3-VL CoMEM rewrite checklist.
+transformers==5.5.0
+peft==0.20.0
+qwen-vl-utils
+socksio

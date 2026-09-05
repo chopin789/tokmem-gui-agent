@@ -1,0 +1,20 @@
+{
+  "schema_version": "iclr-self-review-v1",
+  "active_round": 3,
+  "max_rounds": 4,
+  "review_mode": "local_self_review",
+  "agent_id": null,
+  "current_score": 6.0,
+  "recommendation": "weak_accept",
+  "status": "core_experiments_complete",
+  "active_experiment": null,
+  "completed_core_blocks": [
+    "R088_full_candidate_bank",
+    "R088_fresh935_matched_frozen_evaluation",
+    "R088_home_recent_mechanism_stratification",
+    "R088_full_task_generated_closed_oof",
+    "R088_staged_compute_matched_frontier",
+    "B7_feasibility_and_reviewer_decision"
+  ],
+  "next_review_after": "paper draft with external baseline table and limitations"
+}

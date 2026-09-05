@@ -1,0 +1,71 @@
+\section{Related Work}
+
+\paragraph{GUI action models and grounding.}
+Visual GUI agents must map an instruction and a screenshot to an executable
+action. CogAgent couples high- and low-resolution visual encoders to preserve
+small interface elements \citep{hong2024cogagent}, while SeeClick makes GUI
+grounding an explicit pretraining objective and introduces ScreenSpot
+\citep{cheng2024seeclick}. UGround scales synthetic referring expressions and
+separates planning from universal visual grounding \citep{gou2025uground}.
+OS-Atlas instead combines multi-platform grounding pretraining with a unified
+action space for generalist action prediction \citep{wu2025osatlas}. These
+methods improve the distribution from which an action is proposed. Our focus is
+complementary: given a frozen action model and its realized proposals, we ask
+whether the candidate bank covers a small set of parameter-free interface
+operations before applying a verifier.
+
+The distinction is practical because grounding and support enter the agent at
+different points. A grounding model can place a click more precisely once a
+click is proposed, whereas closure can introduce a back-navigation or
+completion operation that no grounding model could select from an empty bank.
+Conversely, closure does not alter visual representation or the policy's
+ability to describe a state. We keep these interfaces separate so that the
+generated-to-closed comparison tests candidate support without introducing a
+new action model.
+
+\paragraph{GUI benchmarks.}
+AndroidControl studies how UI-control performance scales with demonstrations
+across a large collection of Android applications \citep{li2024androidcontrol}.
+GUIOdyssey emphasizes long, cross-application mobile trajectories
+\citep{lu2025guiodyssey}, and MobiBench provides modular offline evaluation with
+multi-path-aware action matching \citep{im2025mobibench}. The three datasets
+expose different mixtures of navigation, completion, waiting, scrolling, and
+element-conditioned actions. This diversity is useful for testing whether one
+fixed grammar repairs a recurring support defect rather than a
+dataset-specific label omission.
+
+Their evaluation units also make a controlled bank comparison possible. Each
+cached state supplies a frozen screenshot, instruction context, and accepted
+next-action outcome. We retain that state and evaluator while materializing
+alternative candidates. The resulting metric is therefore a controlled
+intervention on action support, rather than a leaderboard comparison between
+agents with different planners, backbones, and execution budgets.
+
+\paragraph{Memory-augmented agents.}
+Past interaction can be reused as textual workflows, retrieved trajectories, or
+latent memory. Agent Workflow Memory induces reusable routines and retrieves
+them to guide later generations \citep{wang2025awm}. Such systems primarily ask
+what experience to store or retrieve. Our generated bank deliberately retains
+null, procedural, episodic, and joint-memory interventions, then addresses a
+downstream question: after memory has changed the policy distribution, which
+canonical primitive actions are still absent? Support closure does not replace memory; it
+prevents all memory conditions from sharing the same elementary omission.
+
+\paragraph{Test-time compute and verification.}
+Best-of-$N$ and verifier-guided search improve a model output by proposing
+alternatives and selecting a high-scoring candidate. The effectiveness of this
+compute depends on both problem difficulty and allocation strategy
+\citep{snell2025scaling}. GUI action verification inherits the same proposer--
+verifier decomposition, but its action space contains a small structured subset
+that need not be sampled. \method{} uses that structure in two stages: grammar
+closure deterministically repairs support, and CEV allocates optional model
+decodes. The distinction matters because no verifier or allocation rule can
+select an action outside its bank.
+
+The test-time-compute literature also shows why a cost result should be read as
+an operating point rather than a universal search ranking. The preferred
+procedure can change with the prompt and budget: stronger exploitation may help
+hard cases at one budget and amplify verifier errors at another
+\citep{snell2025scaling}. We adopt the same matched-budget discipline for CEV.
+Its role is to raise a cheap closed-bank intercept toward the full-bank region;
+the primary claim remains the support-closed versus generated comparison.
