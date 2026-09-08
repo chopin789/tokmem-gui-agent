@@ -104,6 +104,24 @@ distribution. That is the one improvement that needs fresh GPU experiments on
 the 8×H100 machine, not writing. All writing/positioning items round-2
 reviewers requested are now addressed.
 
+### Round 3 addendum — full allocation frontier appendix (planned by Claude, executed by Codex)
+
+Claude planned the edit; Codex (gpt-5.3-codex-spark via MCP; gpt-6-astra and
+gpt-5.6-sol were at capacity) executed it under a fixed-number, two-file-only
+constraint. Added `app:frontier-full` to the appendix with the complete R082
+compute-matched allocation frontier: the 9-allocator x 4-benchmark trapezoidal
+area table (`tab:frontier-full`, oracle row separated as non-deployable) and
+the paired CEV-vs-random budget-level gains (`tab:cev-paired`), plus an honest
+closing paragraph (12/12 positive means vs random; 32/36 positive seed-level;
+CEV vs uniform-J 5+/5-/2 tied, neither dominates; oracle 1.56 macro points of
+remaining headroom). One cross-reference sentence added in section 5. Claude
+independently verified every number against
+`docs/VERA_R082_CROSS_BENCHMARK_COMPUTE_FRONTIER_2026-08-16.md` (43/43 area
+numbers match; paired gains match; no unicode dashes), recompiled clean
+(14 pages, references begin on page 9, labels resolve, no undefined refs).
+This closes the R082 decision item "report both full curves without a
+universal dominance claim".
+
 ## Round 1 — ICLR-style review and revision
 
 Reviewer: `/root/paper_draft_review` (secondary Codex reviewer)  

@@ -68,6 +68,70 @@ closed bank. The threshold is fitted on complete calibration episodes to
 realize a 75\% joint-expansion budget and is then applied independently to each
 target state.
 
+\section{Full compute-matched allocation frontier}
+\label{app:frontier-full}
+
+These results repeat the allocation comparison on all four candidate banks
+(AndroidControl High 2K, full cached GUI-Odyssey, canonical MobiBench, and
+the disjoint MobiBench extra-trajectory block) with candidate verifiers,
+folds, seeds, and actual-draft accounting fixed; the only changed variable is
+how additional joint-memory (J) proposals are allocated. Each cell is the
+trapezoidal mean success over the 3-to-12 drafts/state frontier, averaged over
+seeds 17/29/43; the macro column gives equal weight to each benchmark block.
+
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Full compute-matched allocation frontier. Values are trapezoidal
+    mean success over the 3--12 drafts/state frontier; the hindsight oracle is
+    shown for reference and is not deployable.}
+    \label{tab:frontier-full}
+    \begin{tabular}{lrrrrr}
+        \toprule
+        Allocation & AC High 2K & GUI-Odyssey & Mobi canonical & Mobi extra & Macro \\
+        \midrule
+        Random states & 50.7021 & 44.3537 & 52.3843 & 42.0266 & 47.3667 \\
+        Top-two margin & 50.7687 & 44.2528 & 52.0477 & 42.2921 & 47.3403 \\
+        Top atomic score & 50.7521 & 44.6311 & 53.0476 & 42.7667 & 47.7994 \\
+        Binary entropy & 50.6604 & 44.1106 & 52.2577 & 41.3811 & 47.1025 \\
+        Learned atomic failure & 50.7521 & 44.6311 & 53.0792 & 42.7807 & 47.8108 \\
+        Uniform random J subset & \textbf{50.7938} & \textbf{44.7662} & 53.0800 & 42.8083 & \textbf{47.8621} \\
+        Calibration-selected uncertainty & 50.6979 & 44.5944 & 52.6587 & 42.7457 & 47.6742 \\
+        Online CEV (ours) & 50.7591 & 44.7029 & \textbf{53.1309} & \textbf{42.8084} & \textbf{47.8503} \\
+        \midrule
+        Hindsight oracle expansion & 51.0979 & 46.2889 & 55.6985 & 44.5535 & 49.4097 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Paired CEV gains over random state expansion at identical nominal budgets (percentage points).}
+    \label{tab:cev-paired}
+    \begin{tabular}{lrrrr}
+        \toprule
+        Benchmark & 25\% & 50\% & 75\% & Positive seed comparisons \\
+        \midrule
+        AC High 2K & +0.18 & +0.03 & +0.02 & 6/9 \\
+        GUI-Odyssey & +0.44 & +0.69 & +0.28 & 8/9 \\
+        Mobi canonical & +1.31 & +1.01 & +0.76 & 9/9 \\
+        Mobi extra & +1.15 & +1.12 & +0.84 & 9/9 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+All twelve benchmark--budget means are positive versus random. Across 36
+seed-level comparisons, 32 are positive, two tie, and two are negative.
+Against uniform-J, CEV has five positive, five negative, and two tied
+benchmark--budget means, so neither dominates -- uniform-J spends partial J
+computation on every state, whereas CEV preserves the operational property of
+making an independent binary expansion decision before any J candidate is
+generated. The hindsight oracle remains 1.56 macro area points above CEV,
+indicating remaining rescue-localization headroom. These results suggest that
+structured candidate generation and shared verification are the primary
+contribution, while allocator-to-allocator differences are second-order.
+
 \section{Additional Results}
 \label{app:additional-results}
 
