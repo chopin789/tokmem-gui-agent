@@ -7,11 +7,35 @@ grammar supplies that global structure, while model decoding remains reserved
 for state-dependent proposals. This asymmetry is what lets closure improve the
 zero-joint intercept before any additional generation is considered.
 
-The measured object is offline cached-state next-action selection for frozen
-policies on three mobile benchmarks. Within that scope, the small negative
-change on states without a successful grammar candidate is useful evidence:
-adding candidates is not automatically benign, so the candidate-conditioned
-verifier remains
-part of the intervention rather than a disposable final ranking step. The
-reported model-draft reduction should likewise be read as a language-model
-budget result; grammar candidates still incur parsing and verifier scoring.
+\subsection{Limitations}
+
+Our evidence is restricted to offline cached-state next-action selection for
+frozen policies on three mobile benchmarks. Within that scope, the small
+negative change on states without a successful grammar candidate is useful
+evidence: adding candidates is not automatically benign, so the
+candidate-conditioned verifier remains part of the intervention rather than a
+disposable final ranking step. The reported model-draft reduction should
+likewise be read as a language-model budget result; grammar candidates still
+incur parsing and verifier scoring.
+
+Several boundaries follow. First, the results come from one multimodal policy
+family (Qwen3-VL with retrieval-based memory conditioning); we do not know
+whether closure helps a family with a different proposal distribution, or one
+whose generated bank already covers most grammar actions. Second, the verifier
+is a single class-balanced ExtraTrees classifier; feature quality and coverage
+limit what the closed bank can exploit. Third, the grammar is mobile-specific:
+its ten actions are parameter-free mobile system primitives, so a web or
+desktop agent would require a different primitive list. Fourth, the negative
+no-grammar-target change ($-0.85$~pp) indicates that closure can perturb
+finite-sample ranking even without adding support, so the intervention is not
+universally benign. Finally, all outcomes are computed from cached benchmark
+evaluators; the method does not depend on live emulator execution, and the
+metric is next-action success rather than end-to-end task completion.
+
+The CEV result is a useful operating point, not a universal allocator. It
+shares a prompt-dependent property with optimal-scaling work
+\citep{snell2025scaling}: preferred allocation depends on budget and
+difficulty, so CEV does not dominate simple matched policies at every budget.
+A natural next step is a learned safe closure that adds grammar actions only
+when they are predicted to help, together with evaluation in live executable
+environments and across multiple policy architectures.

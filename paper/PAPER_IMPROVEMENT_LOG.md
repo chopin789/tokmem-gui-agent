@@ -1,5 +1,109 @@
 # Paper improvement log
 
+## Round 3 — ICLR-style review (Claude, 2026-09-07)
+
+Reviewer: Claude (local, no external model), calibrated against three
+ICLR 2025 Oral/Spotlight references re-downloaded to
+`literature/iclr_method_refs/` (Snell test-time compute; UGround; OS-Atlas).
+
+**Score at round start: 6/10 (weak accept), confidence 4/5.**
+
+### Weaknesses identified (priority order)
+
+- **W1 — No external positioning block.** Every number in the paper is an
+  internal matched comparison. A reviewer cannot anchor 48.53% against the
+  published state of the art on the same underlying datasets. UGround and
+  OS-Atlas both put published baselines in every results table with explicit
+  input/protocol columns; OS-Atlas Table 5 reports step-SR on GUI-Odyssey
+  (SeeClick 53.92, Qwen2-VL-7B 60.23, OS-Atlas-7B 61.98) and
+  AndroidControl-High (59.11 / 69.72 / 71.17) under its own re-split and
+  matcher. The paper needs a clearly-caveated context table plus one honest
+  paragraph on where frozen-policy verification sits relative to SFT agents.
+- **W2 — References too thin (10 entries).** Missing: verifier line (Cobbe
+  2021; Lightman ICLR 2024; self-consistency ICLR 2023), repeated-sampling
+  coverage (Large Language Monkeys), grammar-constrained decoding (PICARD;
+  Geng 2023), GUI agent context (SeeAct, Set-of-Mark, Mind2Web, AitW,
+  AndroidWorld), agent memory (Reflexion, Voyager/ExpeL). Round 2 reviewer
+  already asked for "more positioning citations".
+- **W3 — Limitations not a visible unit.** Scope constraints are scattered in
+  one Discussion paragraph. ICLR reviewers expect an explicit limitations
+  treatment: offline next-action vs end-to-end, one policy family, one
+  verifier family (ExtraTrees), mobile-specific grammar, the −0.85 pp
+  boundary, dependence on cached benchmark evaluators.
+- **W4 — Grammar design rationale missing.** Why exactly these ten actions?
+  The selection principle (parameter-free, benchmark-normalizable, fixed
+  serialization) is implicit in the appendix but never stated as a design
+  rule in §3.3; a reviewer will ask what happens on other platforms and why
+  closure should not grow.
+- **W5 — Frozen policy identity never stated.** The policy family
+  (Qwen3-VL with memory-conditioned prompting, per
+  `docs/VERA_METHOD_REPORT_2026-08-15.md`) does not appear anywhere in the
+  paper. Reviewers will ask; it also matters for the single-backbone
+  limitation.
+- **W6 — Conclusion 12 lines, no future-work signal.**
+- **W7 — Local artifacts absent.** The result JSONs live on the original
+  8×H100 machine; experiments that need candidate banks cannot be re-run
+  here. Round 3 therefore adds analysis/positioning/writing work; no new
+  bank-level numbers are fabricated.
+
+### Round 3 revision plan
+
+1. External context table + positioning paragraph (W1).
+2. Related-work expansion + verified bib entries (W2).
+3. Explicit limitations paragraph block in Discussion (W3).
+4. Grammar design-principle sentences in §3.3 (W4).
+5. Policy identity sentence in §4 protocol + appendix (W5).
+6. Conclusion expansion (W6).
+7. Recompile with tectonic; check 9-page main-text budget.
+
+### Round 3 result (all seven applied)
+
+The round-3 revision applied all seven items and recompiled with `tectonic`;
+the PDF builds cleanly at 13 pages — main text 1–9 (exactly at the ICLR
+9-page limit before references), references 10–11, appendix 12–13. All 22
+bibliography entries are now cited and resolve with no undefined-reference
+warnings.
+
+1. **External positioning table** — a new `sec:external-positioning` block in
+   §5 places three published agents (GPT-4o, OS-Atlas-4B/7B, SeeClick) beside
+   our generated and closed-bank rows on the same underlying datasets, with an
+   explicit "not comparable in-evaluator" caveat and the claim that we do not
+   compete for the SFT leaderboard.
+2. **Related work expanded** — new/intensified paragraphs for GUI grounding &
+   action selection (Set-of-Mark, SeeAct, Mind2Web), memory (Reflexion),
+   verifier/test-time-compute (Cobbe, self-consistency, Lightman, Monkeys),
+   and constrained decoding (PICARD, grammar decoding). Bibliography grew
+   10 → 22 entries, each key verified against a real record.
+3. **Limitations** — explicit `\subsection{Limitations}` in §6 covering frozen
+   policy family, one verifier, mobile-specific grammar, the −0.85 pp boundary,
+   and next-action-not-end-to-end scope; plus a CEV non-dominance caveat.
+4. **Grammar design rule** — §3.3 now states the two-property inclusion rule
+   (parameter-free + benchmark-normalizable serialization), why element
+   actions are excluded, and that transferring to web/desktop is a
+   grammar-substitution change.
+5. **Policy identity** — §4 states the frozen Qwen3-VL policy family and the
+   single-family rationale for isolating candidate support from capacity.
+6. **Conclusion expanded** to two paragraphs with a forward-looking sentence.
+7. **Recompile clean.**
+
+### Self-score after round 3 (Claude as ICLR reviewer)
+
+| Criterion | Round 2 | Round 3 |
+|---|---:|---:|
+| Problem / method clarity | 6 | 7 |
+| Empirical validity | 7 | 7 |
+| Positioning vs published work | 4 | 6 |
+| Limitations / honesty | 5 | 7 |
+| Citation breadth | 4 | 6 |
+| Venue readiness (as-is) | 6 | 6.5 |
+| **Overall** | **6.0 (weak accept)** | **6.5 (weak accept, leaning accept)** |
+
+**Remaining blocker to a clear accept:** a single policy/backbone family
+(Qwen3-VL). A reviewer will ask whether closure survives a different proposal
+distribution. That is the one improvement that needs fresh GPU experiments on
+the 8×H100 machine, not writing. All writing/positioning items round-2
+reviewers requested are now addressed.
+
 ## Round 1 — ICLR-style review and revision
 
 Reviewer: `/root/paper_draft_review` (secondary Codex reviewer)  

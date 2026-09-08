@@ -68,6 +68,23 @@ This operation expands the verifier's support without another policy decode.
 It also preserves the original generated actions, so closure never removes a
 candidate that the generated-bank verifier could have selected.
 
+The grammar is chosen by a single design rule rather than per-dataset tuning:
+an action enters $\grammar$ exactly when it is (i) parameter-free and therefore
+independent of the state-dependent proposal model, and (ii) serializable
+through the benchmark-normalized action dictionaries we expose in
+Appendix~\ref{app:evaluator-mapping}, so that its cached outcome is defined on
+every state. These two properties explain why the list is short and fixed. A
+parameter-free navigation, completion, waiting, or scroll action is a genuine
+interface primitive that a memory-conditioned generator can omit; an
+element-conditioned click cannot be enumerated without the state, so it is
+deliberately excluded. The same rule is why we do not grow the grammar across
+benchmarks: any action satisfying the two properties would already be a
+candidate for inclusion, and extending the fixed list is equivalent to
+substituting a different grammar rather than to a new mechanism. We note that
+all ten primitives are mobile-system actions; transferring closure to a web or
+desktop agent is an architectural change to $\grammar$, not a re-use of these
+ten rows.
+
 \subsection{One verifier for the closed bank}
 
 A single candidate-conditioned model architecture scores every exposed action in

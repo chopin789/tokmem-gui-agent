@@ -79,6 +79,17 @@ artifacts/
 legacy/
 external/
 literature/iclr_method_refs/*.pdf
+literature/iclr_method_refs/*.txt
+
+# LaTeX build intermediates (keep committed PDF only)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out
+paper/*.xdv
+paper/*.log
 
 # Small episodic index fixture required by the unit test
 !legacy/

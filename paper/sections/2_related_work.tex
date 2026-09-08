@@ -25,14 +25,18 @@ new action model.
 
 \paragraph{GUI benchmarks.}
 AndroidControl studies how UI-control performance scales with demonstrations
-across a large collection of Android applications \citep{li2024androidcontrol}.
+across a large collection of Android applications \citep{li2024androidcontrol},
+building on the in-the-wild Android trajectory corpus of \citet{rawles2023aitw}.
 GUIOdyssey emphasizes long, cross-application mobile trajectories
 \citep{lu2025guiodyssey}, and MobiBench provides modular offline evaluation with
-multi-path-aware action matching \citep{im2025mobibench}. The three datasets
-expose different mixtures of navigation, completion, waiting, scrolling, and
-element-conditioned actions. This diversity is useful for testing whether one
-fixed grammar repairs a recurring support defect rather than a
-dataset-specific label omission.
+multi-path-aware action matching \citep{im2025mobibench}. Together with the
+online AndroidWorld environment \citep{rawles2025androidworld} and the web
+trajectory corpus of Mind2Web \citep{deng2023mind2web}, these benchmarks define
+the agent-side units that our method operates on. The three datasets used in
+our evaluation expose different mixtures of navigation, completion, waiting,
+scrolling, and element-conditioned actions. This diversity is useful for
+testing whether one fixed grammar repairs a recurring support defect rather
+than a dataset-specific label omission.
 
 Their evaluation units also make a controlled bank comparison possible. Each
 cached state supplies a frozen screenshot, instruction context, and accepted
@@ -41,26 +45,54 @@ alternative candidates. The resulting metric is therefore a controlled
 intervention on action support, rather than a leaderboard comparison between
 agents with different planners, backbones, and execution budgets.
 
+\paragraph{GUI grounding and action selection.}
+Grounding models convert a plan into coordinates, and agents often use
+Set-of-Mark labels or a short candidate list before a planner commits
+\citep{yang2023setofmark,deng2023mind2web}. A planner that selects from
+Set-of-Mark annotations or from a list of grounded UI elements operates on the
+same proposer--verifier structure that we study, but the candidates there are
+elements, and selection is confidence-based. SeeAct assigns element candidates
+from a filtered list before the planner commits \citep{zheng2024seeact}. Our
+intervention occupies the analogous slot for actions: rather than improving
+the distribution from which candidates are proposed, it enriches the candidate
+set with canonical parameter-free actions that the proposal model can omit.
+
 \paragraph{Memory-augmented agents.}
 Past interaction can be reused as textual workflows, retrieved trajectories, or
 latent memory. Agent Workflow Memory induces reusable routines and retrieves
-them to guide later generations \citep{wang2025awm}. Such systems primarily ask
-what experience to store or retrieve. Our generated bank deliberately retains
-null, procedural, episodic, and joint-memory interventions, then addresses a
-downstream question: after memory has changed the policy distribution, which
-canonical primitive actions are still absent? Support closure does not replace memory; it
-prevents all memory conditions from sharing the same elementary omission.
+them to guide later generations \citep{wang2025awm}; Reflexion instead keeps a
+verbal self-critique in a short-term buffer to steer a subsequent trial
+\citep{shinn2023reflexion}. Such systems primarily ask what experience to store
+or retrieve. Our generated bank deliberately retains null, procedural,
+episodic, and joint-memory interventions, then addresses a downstream question:
+after memory has changed the policy distribution, which canonical primitive
+actions are still absent? Support closure does not replace memory; it prevents
+all memory conditions from sharing the same elementary omission.
 
 \paragraph{Test-time compute and verification.}
 Best-of-$N$ and verifier-guided search improve a model output by proposing
-alternatives and selecting a high-scoring candidate. The effectiveness of this
+alternatives and selecting a high-scoring candidate
+\citep{cobbe2021verifiers,wang2023selfconsistency}. Scaffolding a verifier at
+the step level, rather than only at the final answer, further improves
+selection \citep{lightman2024letsverify}. The effectiveness of this
 compute depends on both problem difficulty and allocation strategy
-\citep{snell2025scaling}. GUI action verification inherits the same proposer--
-verifier decomposition, but its action space contains a small structured subset
-that need not be sampled. \method{} uses that structure in two stages: grammar
-closure deterministically repairs support, and CEV allocates optional model
-decodes. The distinction matters because no verifier or allocation rule can
-select an action outside its bank.
+\citep{snell2025scaling}, and coverage grows with the number of sampled
+candidates even when a verifier is weak \citep{brown2024monkeys}. GUI action
+verification inherits the same proposer--verifier decomposition, but its
+action space contains a small structured subset that need not be sampled.
+\method{} uses that structure in two stages: grammar closure deterministically
+repairs support, and CEV allocates optional model decodes. The distinction
+matters because no verifier or allocation rule can select an action outside its
+bank.
+
+The link to constrained decoding is worth making explicit because closure is
+the verification analogue of a generation constraint. Grammar-constrained
+decoding at generation time restricts the output language model to a grammar
+\citep{scholak2022picard,geng2023grammar}; that is a constraint on the proposal
+distribution. Our grammar acts after generation, on the candidate bank, and is
+therefore a constraint on the set a verifier may choose from. The two are not
+competing interventions but operate on different stages: one shapes what is
+proposed, the other shapes what can be verified.
 
 The test-time-compute literature also shows why a cost result should be read as
 an operating point rather than a universal search ranking. The preferred

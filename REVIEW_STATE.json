@@ -6,7 +6,7 @@
   "agent_id": null,
   "current_score": 6.0,
   "recommendation": "weak_accept",
-  "status": "core_experiments_complete",
+  "status": "round3_submitted",
   "active_experiment": null,
   "completed_core_blocks": [
     "R088_full_candidate_bank",
@@ -16,5 +16,14 @@
     "R088_staged_compute_matched_frontier",
     "B7_feasibility_and_reviewer_decision"
   ],
-  "next_review_after": "paper draft with external baseline table and limitations"
+  "round3_submission": [
+    "sec:external-positioning (external SFT-agent context table + not-comparable caveat)",
+    "related_work: benchmarks/grounding/memory/test-time expanded + 22 verified bib entries",
+    "discussion: explicit Limitations subsection + CEV non-dominance + scope",
+    "method 3.3: grammar design principle (two-property rule) + mobile-scope note",
+    "protocol: Frozen policy identity (Qwen3-VL) + single-family rationale",
+    "conclusion: expanded to 2 paragraphs + future work",
+    "recompiled with tectonic: 13 pages, 22 citations, no undefined refs"
+  ],
+  "next_review_after": "second backbone or live-environment extension"
 }

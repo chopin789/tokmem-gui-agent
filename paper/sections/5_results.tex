@@ -18,6 +18,63 @@
 
 \input{generated_tables/main_results}
 
+\subsection{Positioning against published agents}
+\label{sec:external-positioning}
+
+Our numbers are controlled comparisons inside one frozen-policy family, and the
+absolute values they attain are lower than those of fully supervised
+agents. To make the scope explicit, Table~\ref{tab:external} places three
+published mobile agents alongside our closed-bank result on the same underlying
+datasets, with the split and metric identifiers that each source reports.
+OS-Atlas \citep{wu2025osatlas} trains a foundation action model on GUI
+grounding and action data; its ``supervised fine-tuning'' rows are
+backbones fine-tuned on cross-platform agent data and report step-wise success
+on AndroidControl and GUI-Odyssey. SeeClick \citep{cheng2024seeclick} is a
+dedicated GUI grounding model used as a grounding module in an agent.
+
+These published numbers are listed solely to anchor the reader on where an
+end-to-end trained agent stands; they are not directly comparable to our
+results. The splits and evaluators differ: OS-Atlas uses its own
+GUI-Odyssey and AndroidControl re-splitting and preserves its own
+benchmark-specific evaluator, whereas we re-evaluate cached states under the
+official evaluators and restrict the action set to a single frozen policy. We
+therefore make no claim of beating an SFT agent. The relevant contrast in this
+paper is the graded one within a matched protocol: generated bank versus
+grammar-closed bank, under identical verifier fitting, splits, and seeds.
+
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Step-wise success of published agents and of our closed bank on
+    the same underlying datasets. Published rows cite the split and metric
+    reported by the source; they are not comparable in-evaluator to our result.
+    Our GUI-Odyssey row is the fresh 935-episode held-out block and the
+    Android-Control row is our re-evaluated OOF block; both use a single frozen
+    policy, so we do not compete for the SFT leaderboard.}
+    \label{tab:external}
+    \begin{tabular}{lccc}
+        \toprule
+        Model & AndroidControl & GUI-Odyssey & Source \\
+        \midrule
+        GPT-4o (zero-shot OOD) & 21.17 & 5.36 & OS-Atlas \\
+        OS-Atlas-4B (SFT)        & 67.54 & 56.39 & OS-Atlas \\
+        OS-Atlas-7B (SFT)        & 71.17 & 61.98 & OS-Atlas \\
+        SeeClick (SFT grounding) & 59.11 & 53.92 & OS-Atlas \\
+        \midrule
+        Ours (generated, frozen) & 50.47 & 43.87 & This paper \\
+        Ours (grammar-closed)     & 52.65 & 48.53 & This paper \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The breadth protocol also differs. Published agents are trained on the
+target benchmarks or large cross-platform corpora and evaluated online or on
+their own re-splits; our bank comparison holds the policy, feature pipeline,
+and verifier architecture fixed. Gradient from a generated bank to a
+grammar-closed bank is therefore not the same quantity as the gap between
+zero-shot and fine-tuned agents, which is why the table makes the
+not-comparable caveat explicit rather than implying a single ranking.
+
 \subsection{Closing the bank improves realized accuracy}
 
 Grammar closure improves the matched verifier on every benchmark
