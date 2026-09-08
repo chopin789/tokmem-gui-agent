@@ -97,11 +97,12 @@ raises success to 48.53\%, a 4.50-point gain whose three seed-wise clustered
 intervals are positive. Conversely, the generated-trained verifier changes
 from 43.87\% to 43.69\% when given grammar actions it never saw during fitting,
 with all three intervals crossing zero. The intervention is therefore not
-test-time candidate appending alone: the verifier must be trained on the closed
-support it will rank. A common-schema replication that removes disagreement,
-source-identity, and primitive-identity columns preserves the pattern: the
-closed-trained bank effect is 4.43 points, whereas the generated-trained effect
-is 0.13 points with all three intervals crossing zero.
+test-time candidate appending alone: for the ExtraTrees candidate-conditioned
+verifier family we use, the closed support must be present during fitting for
+the gain to be realized. A common-schema replication that removes
+disagreement, source-identity, and primitive-identity columns preserves the
+pattern: the closed-trained bank effect is 4.43 points, whereas the
+generated-trained effect is 0.13 points with all three intervals crossing zero.
 
 \subsection{The gain tracks missing support}
 
@@ -126,11 +127,11 @@ perturbing ranking elsewhere (Figure~\ref{fig:main-story}, lower left).
 
 The cheap bank already benefits from grammar actions at zero decode cost; CEV
 recovers the residual value of joint-memory proposals (Table~\ref{tab:main-results},
-block B). On official GUIOdyssey OOF, CEV reaches 51.41\% compared with 50.47\%
-for the cheap bank and 51.54\% for full expansion. It uses 9.74 rather than 12
-model drafts per state, an 18.8\% model-draft reduction. AndroidControl reaches the same
-rounded success as full expansion with an 18.5\% reduction, and MobiBench stays
-within 0.16 points of full expansion while reducing drafts by 19.1\%.
+block B). On official GUIOdyssey OOF, CEV reaches 51.41\%, between the cheap
+bank's 50.47\% and full expansion's 51.54\%, while using 9.74 rather than 12
+model drafts per state (an 18.8\% reduction). AndroidControl attains the same
+rounded success as full expansion and MobiBench stays within 0.16 points, each
+with a comparable draft reduction.
 
 Allocation quality matters less than bank construction at this operating
 point. On GUIOdyssey, generic difficulty reaches 51.55\% at the same budget,
@@ -149,7 +150,6 @@ The effect does not require a specialized primitive selector. A separate
 grammar gate improves the original GUIOdyssey development result only 0.49
 points beyond the unified verifier on average, with paired intervals that
 mostly cross zero. A calibrated typed override adds 0.75 points on that
-development block but loses 0.42 points on its first MobiBench replication.
-Keeping one verifier is therefore both simpler and more stable across datasets.
-Additional grammar-family, seed, and allocation results are reported in
-Appendix~\ref{app:additional-results}.
+development block but loses 0.42 points on its first MobiBench replication;
+keeping one verifier is therefore both simpler and more stable across
+datasets. Additional results are in Appendix~\ref{app:additional-results}.

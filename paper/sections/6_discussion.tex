@@ -1,11 +1,11 @@
 \section{Discussion}
 
 The central design lesson is a decomposition of action selection into support
-and ranking. A memory intervention can change the quality of generated actions,
-but it cannot repair a primitive that every intervention omits. The fixed
-grammar supplies that global structure, while model decoding remains reserved
-for state-dependent proposals. This asymmetry is what lets closure improve the
-zero-joint intercept before any additional generation is considered.
+and ranking: a memory intervention can change the quality of generated actions
+but cannot repair a primitive that every intervention omits. The fixed grammar
+supplies that global structure while model decoding remains reserved for
+state-dependent proposals, which lets closure improve the zero-joint intercept
+before any additional generation is considered.
 
 \subsection{Limitations}
 
@@ -32,10 +32,19 @@ universally benign. Finally, all outcomes are computed from cached benchmark
 evaluators; the method does not depend on live emulator execution, and the
 metric is next-action success rather than end-to-end task completion.
 
+Because the root cause is a support hole, the problem could in principle also
+be attacked by equal-count resampling, grammar-constrained decoding during
+generation, or re-prompting the frozen policy. We do not compare against these
+alternatives; closure is the lowest-decode intervention we chose, and we claim
+only the graded closed-versus-generated comparison. A same-bank control across
+these alternatives would be needed to attribute the gain to closure rather
+than to candidate count, which is beyond this paper's scope. We note also that
+grammar rows are scored by benchmark-normalized type-and-direction rules
+(Appendix~\ref{app:evaluator-mapping}), whereas generated rows use each
+benchmark's own element matcher, so the two families do not share an
+identical action-matching procedure.
+
 The CEV result is a useful operating point, not a universal allocator. It
 shares a prompt-dependent property with optimal-scaling work
 \citep{snell2025scaling}: preferred allocation depends on budget and
 difficulty, so CEV does not dominate simple matched policies at every budget.
-A natural next step is a learned safe closure that adds grammar actions only
-when they are predicted to help, together with evaluation in live executable
-environments and across multiple policy architectures.

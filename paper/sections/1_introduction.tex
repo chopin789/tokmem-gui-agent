@@ -12,10 +12,10 @@ That premise fails in a simple but consequential way. Consider a mobile state
 whose correct action is \textsc{Back}. A frozen policy may produce different
 clicks under null, procedural, episodic, and joint-memory conditions, yet omit
 \textsc{Back} in every draft. A stronger verifier can reorder those clicks but
-cannot recover the missing action. More sampling may eventually repair the
-bank, but it spends model calls without guaranteeing coverage of even the
-small, parameter-free portion of the interface action space. The omission is
-not a corner case: on the official GUIOdyssey Task split, the generated bank
+cannot recover the missing action; more sampling spends model calls without
+guaranteeing coverage of even the parameter-free portion of the action space.
+The omission is not a corner case: on the official GUIOdyssey Task split, the
+generated bank
 contains no successful action on 46.6\% of 19,103 states, and 3,332 of those
 states are covered by ten parameter-free primitives (\Cref{sec:results}).
 
