@@ -18,14 +18,12 @@ contains 2,387 states from 375 episodes \citep{im2025mobibench}.
 \paragraph{Frozen policy.}
 All generated candidates in every bank come from one frozen multimodal policy
 (a Qwen3-VL vision-language model) prompted under three memory conditions and
-nine gain-conditioned joint variants, following the intervention-bank
-construction of \citet{wang2025awm}. The policy weights, prompts, and retrieval
-manifest are fixed; nothing is tuned with target outcomes, and closure adds no
-additional policy decode. This is the policy family that defines both the
-generated bank and the upper bound of support before closure. Restricting
-validation to one policy/checkpoint family is deliberate: it isolates candidate
-support from model capacity, so the comparison tests the intervention rather
-than a new backbone.
+nine gain-conditioned joint variants. The policy weights, prompts, and
+retrieval manifest are fixed; nothing is tuned with target outcomes, and
+closure adds no additional policy decode. Restricting validation to one
+policy/checkpoint family is deliberate: it isolates candidate support from
+model capacity, so the comparison tests the intervention rather than a new
+backbone.
 
 \paragraph{Evaluation unit and metric.}
 The unit is a cached GUI state paired with the benchmark's accepted next

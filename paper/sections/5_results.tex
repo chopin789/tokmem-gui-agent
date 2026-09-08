@@ -84,12 +84,10 @@ are 4.68, 4.49, and 4.79 points, and the conservative cluster-bootstrap envelope
 is $[3.92,5.37]$. AndroidControl-High gains 2.18 points, while MobiBench gains
 7.37 points. All nine benchmark--seed intervals are positive.
 
-The fixed grammar transfers across the benchmarks' different action
-mixtures. GUIOdyssey contains long cross-application trajectories,
-AndroidControl spans a broad set of applications, and the MobiBench block uses
-an independently assembled trajectory set. A single fixed grammar covers
-recurring interface operations across these settings without changing the
-frozen proposal model.
+The fixed grammar transfers across the benchmarks' different action mixtures:
+the long cross-application trajectories of GUIOdyssey, the broad application
+set of AndroidControl, and the independently assembled MobiBench block are all
+covered by one list without changing the frozen proposal model.
 
 The fresh cross-bank control separates candidate exposure from verifier
 training. Restricting the closed-trained verifier to generated candidates gives
@@ -116,7 +114,9 @@ largest aggregate gain.
 
 Full official GUIOdyssey OOF analysis further localizes the mechanism. The
 generated-bank oracle rises from 53.42\% to 70.86\% after closure, corresponding
-to 3,332 states with unique grammar support. Realized success increases by
+to 3,332 states with unique grammar support. This is also the ceiling: closure
+repairs at most 3,332 of the 8,898 unsupported states (37.4\%); the rest
+require element-conditioned actions that no fixed grammar supplies. Realized success increases by
 29.10 points on grammar-applicable states. On states with no successful grammar
 candidate, the change is $-0.85$ points. Closure therefore converts a fraction
 of genuine support holes into correct selections while only slightly
